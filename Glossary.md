@@ -1,19 +1,19 @@
 # Glossary
 
-Alignment
+Alignment (Faction)
 Hero
 Town
 Dwelling
 Army
-Troop (Stack)
-Creature
+Troop (Stack / Unit)
+Creature (Monster)
 Hero Class
 Resource
 Item/Artifact
 Map
 Scenario
 Spell
-Structure
+Structure (Building)
 Terrain
 Game Date (Date)
 Game Type (Standard / Campaign)
