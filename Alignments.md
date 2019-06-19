@@ -7,7 +7,7 @@
 | Red | Knight |
 | Yellow | Sorceress |
 
-### Crests
+## Crests
 
 | Alignment | Crest |
 | - | - |
