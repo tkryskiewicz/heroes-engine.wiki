@@ -42,4 +42,15 @@
 | Fireplace (Campfire) | (4-6) * (100 Gold + 1 Other Resource) | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/fireplace/large.png]] |
 | Treasure Chest | 1000 Gold or 500 Experience, 1500 Gold or 1000 Experience, 2000 Gold or 1500 Experience | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/treasure-chest/large.png]] |
 
+## Dwellings
+
+| Name | Creature | Population | Growth | Cost Per Unit(?) | Image |
+| - | - | - | - | - | - |
+| Tatched Hut (House/Log Cabin) | Peasant | 20-50 | 5-10 | None | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/thatched-hut/grass/large.png]] [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/cottage/snow/large.png]] |
+| Cottage (Cabin) | Archer | 1-4 | 1-4 | None | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/cottage/grass/large.png]] |
+| Hut (Straw Hut) | Goblin | 10-30 | 3-6 | None | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/hut/large.png]] |
+| Log Cabin(?) | Dwarf | 1-3 | 1-3 | None | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/thatched-hut/snow/large.png]] |
+| Wagon Camp | Rogue | 30-50 | 3-6 | 50 Gold | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/wagon-camp/large.png]] |
+| Desert Tent (Tent) | Nomad | 10-20 | 1-3 | 200 Gold | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/desert-tent/large.png]] |
+
 ## Other
