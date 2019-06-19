@@ -53,6 +53,14 @@
 | Wagon Camp | Rogue | 30-50 | 3-6 | 50 Gold | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/wagon-camp/large.png]] |
 | Desert Tent (Tent) | Nomad | 10-20 | 1-3 | 200 Gold | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/desert-tent/large.png]] |
 
+## Creature Banks(?)
+
+| Name | Chance/Army/Reward | Image |
+| - | - | - |
+| Graveyard (Cemetery) | 30%/5x2 Ghost/1000 Gold, 30%/5x3 Ghost/2000 Gold, 30%/5x5 Ghost/5000Gold, 10%/5x10 Ghost/2000 + Artifact | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/graveyard/large.png]] |
+| Shipwreck | 100%/5x10 Ghost/2000 Gold + Artifact | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/shipwreck/large.png]] |
+| Dragon City | 100%/5 Dragon/1000/day | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/dragon-city/large.png]] |
+
 ## Static/Obstacles
 
 ### Mountains
