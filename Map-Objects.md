@@ -53,4 +53,21 @@
 | Wagon Camp | Rogue | 30-50 | 3-6 | 50 Gold | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/wagon-camp/large.png]] |
 | Desert Tent (Tent) | Nomad | 10-20 | 1-3 | 200 Gold | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/desert-tent/large.png]] |
 
+## Static/Obstacles
+
+### Mountains
+
+| Set | Image 1 | Image 2 | Image 3 | Image 4 |
+| - | - | - | - | - |
+| Common | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/mountain1/large.png]] | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/mountain2/large.png]] | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/mountain3/large.png]] | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/mountain4/large.png]] |
+| Grass | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/mountain5/grass/large.png]] | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/mountain6/grass/large.png]] | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/mountain7/grass/large.png]] | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/mountain8/grass/large.png]] |
+| Snow | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/mountain5/snow/large.png]] | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/mountain6/snow/large.png]] | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/mountain7/snow/large.png]] | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/mountain8/snow/large.png]] |
+| Swamp | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/mountain5/swamp/large.png]] | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/mountain6/swamp/large.png]] | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/mountain7/swamp/large.png]] | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/mountain8/swamp/large.png]] |
+| Desert | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/mountain5/desert/large.png]] | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/mountain6/desert/large.png]] | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/mountain7/desert/large.png]] | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/mountain8/desert/large.png]] |
+| Dirt | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/mountain5/dirt/large.png]] | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/mountain6/dirt/large.png]] | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/mountain7/dirt/large.png]] | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/mountain8/dirt/large.png]] |
+
+### Trees
+
+### Grass
+
 ## Other
