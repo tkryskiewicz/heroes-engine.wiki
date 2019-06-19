@@ -23,4 +23,23 @@
 
 ## Treasures
 
+### Resources
+
+| Name | Resource | Amount | Image |
+| - | - | - | - |
+| Wood | Wood | 8-16 | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/resources/wood/mapObject/large.png]] |
+| Mercury | Mercury | 3-7 | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/resources/mercury/mapObject/large.png]] |
+| Ore | Ore | 8-16 | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/resources/ore/mapObject/large.png]] |
+| Sulfur | Sulfur | 3-7 | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/resources/sulfur/mapObject/large.png]] |
+| Crystal | Crystal | 3-7 | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/resources/crystal/mapObject/large.png]] |
+| Gems | Gems | 3-7 | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/resources/gems/mapObject/large.png]] |
+| Gold | Gold | 600-1000 | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/resources/gold/mapObject/large.png]] |
+
+### Other
+
+| Name | Amounts | Image |
+| - | - | - |
+| Fireplace (Campfire) | (4-6) * (100 Gold + 1 Other Resource) | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/fireplace/large.png]] |
+| Treasure Chest | 1000 Gold or 500 Experience, 1500 Gold or 1000 Experience, 2000 Gold or 1500 Experience | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/treasure-chest/large.png]] |
+
 ## Other
