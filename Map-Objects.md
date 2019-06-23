@@ -61,6 +61,29 @@
 | Shipwreck | 100%/5x10 Ghost/2000 Gold + Artifact | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/shipwreck/large.png]] |
 | Dragon City | 100%/5 Dragon/1000/day | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/dragon-city/large.png]] |
 
+## Various
+
+| Name | Effect | Image |
+| - | - | - |
+| Gazebo | 1000 Experience/Hero | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/gazebo/grass/large.png]] |
+| Windmill | 2 random resource per week | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/windmill/large.png]] |
+| Waterwheel | 1000 Gold per week (500 Gold in first week) | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/waterwheel/large.png]] |
+| Cave (Daemon Cave) | 30%/pay 2500 Gold or lose hero, 30%/1000 Experience, 30%/2500 Gold and 1000 Experience, 10%/random Artifact and 1000 Experience | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/cave/swamp/large.png]] |
+| Skeleton | 10%/random Artifact | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/skeleton/large.png]] |
+| Lighthouse | 20 movement points per turn for all heroes on ships | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/lighthouse/large.png]] |
+| Travel Gate (Stone Lith) | teleports hero to next Travel Gate | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/travel-gate/large.png]] |
+| Whirlpool | teleports hero to next Whirlpool, 1/3 chance of losing 50% of weakest troop (rounded down) | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/whirlpool/large.png]] |
+| Obelisk | uncovers part of puzzle | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/obelisk/grass/large.png]] |
+| Shrine 2 | Teaches a random spell | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/shrine2/grass/large.png]] |
+| Shrine (Oracle) | shows player ratings (same as four Thieves' Guild) | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/shrine/grass/large.png]] |
+| Signpost | Shows a message | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/signpost/grass/large.png]] |
+| Hole | Someone was digging for an Ultimate Artifact here | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/hole/large.png]] |
+| Buoy | +1 Morale (?) | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/bouy/large.png]] |
+| Oasis | + 1 Morale (?) | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/oasis/large.png]] |
+| Statue | + 2 Morale (?) | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/statue/large.png]] |
+| Fountain | +1 Luck (?) | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/fountain/large.png]] |
+| Faerie Ring | +1 Luck (?) | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/faerie-ring/grass/large.png]] |
+
 ## Static/Obstacles
 
 ### Mountains
