@@ -39,7 +39,33 @@ TODO
 
 ## Towns
 
-TODO
+### Farm
+
+| | Image |
+| - | - |
+| Town | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/towns/farm/mapObject/town/large.png]] |
+| Castle | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/towns/farm/mapObject/castle/large.png]] |
+
+### Plains
+
+| | Image |
+| - | - |
+| Town | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/towns/plains/mapObject/town/large.png]] |
+| Castle | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/towns/plains/mapObject/castle/large.png]] |
+
+### Forest
+
+| | Image |
+| - | - |
+| Town | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/towns/forest/mapObject/town/large.png]] |
+| Castle | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/towns/forest/mapObject/castle/large.png]] |
+
+### Mountain
+
+| | Image |
+| - | - |
+| Town | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/towns/mountains/mapObject/town/large.png]] |
+| Castle | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/towns/mountains/mapObject/castle/large.png]] |
 
 ## Mines
 
@@ -74,7 +100,7 @@ TODO
 | Sulfur | Sulfur | 3-7 | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/resources/sulfur/mapObject/large.png]] |
 | Crystal | Crystal | 3-7 | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/resources/crystal/mapObject/large.png]] |
 | Gems | Gems | 3-7 | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/resources/gems/mapObject/large.png]] |
-| Gold | Gold | 600-1000 | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/resources/gold/mapObject/large.png]] |
+| Gold | Gold | 600-1000 (6-10 x 100 ??) | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/resources/gold/mapObject/large.png]] |
 
 ### Other
 
