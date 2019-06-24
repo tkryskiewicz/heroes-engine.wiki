@@ -1,5 +1,46 @@
 # Map Objects
 
+## Creatures
+
+| Name | Image |
+| - | - |
+| Peasant | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/creatures/peasant/icon-small.png]] |
+| Archer | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/creatures/archer/icon-small.png]] |
+| Pikeman | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/creatures/pikeman/icon-small.png]] |
+| Swordsman | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/creatures/swordsman/icon-small.png]] |
+| Cavalry | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/creatures/cavalry/icon-small.png]] |
+| Paladin | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/creatures/paladin/icon-small.png]] |
+| Goblin | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/creatures/goblin/icon-small.png]] |
+| Orc | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/creatures/orc/icon-small.png]] |
+| Wolf | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/creatures/wolf/icon-small.png]] |
+| Ogre | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/creatures/ogre/icon-small.png]] |
+| Troll | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/creatures/troll/icon-small.png]] |
+| Cyclops | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/creatures/cyclops/icon-small.png]] |
+| Sprite | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/creatures/sprite/icon-small.png]] |
+| Dwarf | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/creatures/dwarf/icon-small.png]] |
+| Elf | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/creatures/elf/icon-small.png]] |
+| Druid | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/creatures/druid/icon-small.png]] |
+| Unicorn | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/creatures/unicorn/icon-small.png]] |
+| Phoenix | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/creatures/phoenix/icon-small.png]] |
+| Centaur | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/creatures/centaur/icon-small.png]] |
+| Gargoyle | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/creatures/gargoyle/icon-small.png]] |
+| Griffin | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/creatures/griffin/icon-small.png]] |
+| Minotaur | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/creatures/minotaur/icon-small.png]] |
+| Hydra | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/creatures/hydra/icon-small.png]] |
+| Dragon | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/creatures/dragon/icon-small.png]] |
+| Rogue | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/creatures/rogue/icon-small.png]] |
+| Nomad | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/creatures/nomad/icon-small.png]] |
+| Ghost | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/creatures/ghost/icon-small.png]] |
+| Genie | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/creatures/genie/icon-small.png]] |
+
+## Artifacts
+
+TODO
+
+## Towns
+
+TODO
+
 ## Mines
 
 ### Generic
