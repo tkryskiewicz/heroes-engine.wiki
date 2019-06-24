@@ -6,7 +6,7 @@
 
 [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/mine/grass/large.png]]
 
-| Name | Resource | Amount | Image |
+| Name | Resource | Amount | Wagon Image |
 | - | - | - | - |
 | Ore Mine | Ore | 2/day | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/resources/ore/mine-wagon/large.png]] |
 | Sulfur Mine | Sulfur | 1/day | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/resources/sulfur/mine-wagon/large.png]] |
@@ -40,16 +40,17 @@
 | Name | Amounts | Image |
 | - | - | - |
 | Fireplace (Campfire) | (4-6) * (100 Gold + 1 Other Resource) | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/fireplace/large.png]] |
-| Treasure Chest | 1000 Gold or 500 Experience, 1500 Gold or 1000 Experience, 2000 Gold or 1500 Experience | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/treasure-chest/large.png]] |
+| Treasure Chest | 1000 Gold or 500 Experience,<br/>1500 Gold or 1000 Experience,<br/>2000 Gold or 1500 Experience, | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/treasure-chest/large.png]] |
 
 ## Dwellings
 
 | Name | Creature | Population | Growth | Cost Per Unit(?) | Image |
 | - | - | - | - | - | - |
-| Tatched Hut (House/Log Cabin) | Peasant | 20-50 | 5-10 | None | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/thatched-hut/grass/large.png]] [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/cottage/snow/large.png]] |
+| Tatched Hut (House) | Peasant | 20-50 | 5-10 | None | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/thatched-hut/grass/large.png]] |
+| Tatched Hut (Log Cabin) | Peasant | 20-50 | 5-10 | None | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/cottage/snow/large.png]] |
 | Cottage (Cabin) | Archer | 1-4 | 1-4 | None | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/cottage/grass/large.png]] |
 | Hut (Straw Hut) | Goblin | 10-30 | 3-6 | None | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/hut/large.png]] |
-| Log Cabin(?) | Dwarf | 1-3 | 1-3 | None | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/thatched-hut/snow/large.png]] |
+| Cottage (Log Cabin) | Dwarf | 1-3 | 1-3 | None | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/thatched-hut/snow/large.png]] |
 | Wagon Camp | Rogue | 30-50 | 3-6 | 50 Gold | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/wagon-camp/large.png]] |
 | Desert Tent (Tent) | Nomad | 10-20 | 1-3 | 200 Gold | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/desert-tent/large.png]] |
 
@@ -57,7 +58,7 @@
 
 | Name | Chance/Army/Reward | Image |
 | - | - | - |
-| Graveyard (Cemetery) | 30%/5x2 Ghost/1000 Gold, 30%/5x3 Ghost/2000 Gold, 30%/5x5 Ghost/5000Gold, 10%/5x10 Ghost/2000 + Artifact | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/graveyard/large.png]] |
+| Graveyard (Cemetery) | 30%/5x2 Ghost/1000 Gold,<br/>30%/5x3 Ghost/2000 Gold,<br/>30%/5x5 Ghost/5000Gold,<br/>10%/5x10 Ghost/2000 + Artifact, | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/graveyard/large.png]] |
 | Shipwreck | 100%/5x10 Ghost/2000 Gold + Artifact | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/shipwreck/large.png]] |
 | Dragon City | 100%/5 Dragon/1000/day | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/dragon-city/large.png]] |
 
@@ -68,7 +69,7 @@
 | Gazebo | 1000 Experience/Hero | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/gazebo/grass/large.png]] |
 | Windmill | 2 random resource per week | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/windmill/large.png]] |
 | Waterwheel | 1000 Gold per week (500 Gold in first week) | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/waterwheel/large.png]] |
-| Cave (Daemon Cave) | 30%/pay 2500 Gold or lose hero, 30%/1000 Experience, 30%/2500 Gold and 1000 Experience, 10%/random Artifact and 1000 Experience | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/cave/swamp/large.png]] |
+| Cave (Daemon Cave) | 30%/pay 2500 Gold or lose hero,<br/>30%/1000 Experience,<br/>30%/2500 Gold and 1000 Experience,<br/>10%/random Artifact and 1000 Experience, | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/cave/swamp/large.png]] |
 | Skeleton | 10%/random Artifact | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/skeleton/large.png]] |
 | Lighthouse | 20 movement points per turn for all heroes on ships | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/lighthouse/large.png]] |
 | Travel Gate (Stone Lith) | teleports hero to next Travel Gate | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/travel-gate/large.png]] |
