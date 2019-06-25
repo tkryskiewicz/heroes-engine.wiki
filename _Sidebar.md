@@ -28,6 +28,10 @@
 
 ## UI
 
+[Game Options](Game-Options)
+
+[Adventure Options](Adventure-Options)
+
 [Hero Window](Hero-Window)
 
 [Hero Trading Window](Hero-Trading-Window)
