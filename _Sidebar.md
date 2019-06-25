@@ -1,5 +1,9 @@
 # HoMM1
 
+[Glossary](Glossary)
+
+## Data
+
 [Terrains](Terrains)
 
 [Resources](Resources)
@@ -12,6 +16,8 @@
 
 [Heroes](Heroes)
 
+[Towns](Towns)
+
 [Creatures](Creatures)
 
 [Artifacts](Artifacts)
@@ -19,3 +25,15 @@
 [Spells](Spells)
 
 [Map Objects](Map-Objects)
+
+## UI
+
+[Hero Window](Hero-Window)
+
+[Hero Trading Window](Hero-Trading-Window)
+
+[Town Window](Town-Window)
+
+[Kingdom Overview](Kingdom-Overview)
+
+[Status Window](Status-Window)
