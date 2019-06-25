@@ -1,12 +1,14 @@
 # HoMM1
 
+[Terrains](Terrains)
+
 [Resources](Resources)
 
 [Alignments](Alignments)
 
 [Skills](Skills)
 
-[Hero Classes](Hero Classes)
+[Hero Classes](Hero-Classes)
 
 [Heroes](Heroes)
 
@@ -16,4 +18,4 @@
 
 [Spells](Spells)
 
-[Map Objects](Map Objects)
+[Map Objects](Map-Objects)
