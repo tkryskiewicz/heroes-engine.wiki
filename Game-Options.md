@@ -2,11 +2,19 @@
 
 ## New Game
 
+[[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react/src/GameOptions/assets/new-game/enabled.png]] [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react/src/GameOptions/assets/new-game/disabled.png]]
+
 ## Load Game
+
+[[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react/src/GameOptions/assets/load-game/enabled.png]] [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react/src/GameOptions/assets/load-game/disabled.png]]
 
 ## Save Game
 
+[[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react/src/GameOptions/assets/save-game/enabled.png]] [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react/src/GameOptions/assets/save-game/disabled.png]]
+
 ## Quit
+
+[[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react/src/GameOptions/assets/quit/enabled.png]] [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react/src/GameOptions/assets/quit/disabled.png]]
 
 ## Music
 
@@ -57,8 +65,12 @@
 
 ## Okay
 
+[[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react/src/GameOptions/assets/okay/enabled.png]] [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react/src/GameOptions/assets/okay/disabled.png]]
+
 Saves settings and closes window.
 
 ## Info
+
+[[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react/src/GameOptions/assets/info/enabled.png]] [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react/src/GameOptions/assets/info/disabled.png]]
 
 Opens scenario information.
