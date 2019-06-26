@@ -1,0 +1,1 @@
+# Standard Scenario Info Window
