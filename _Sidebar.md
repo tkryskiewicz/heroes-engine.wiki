@@ -41,3 +41,13 @@
 [Kingdom Overview](Kingdom-Overview)
 
 [Status Window](Status-Window)
+
+[Campaign Scenario Info Window](Campaign-Scenario-Info-Window)
+
+[High Scores Window](High-Scores-Window)
+
+[New Game Window](New-Game-Window)
+
+[Standard Scenario Info Window](Standard-Scenario-Info-Window)
+
+[Thieves' Guild Window](Thieves'-Guild-Window)
