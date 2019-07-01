@@ -6,7 +6,7 @@ Contains various game options.
 
 ## Background
 
-[BACKGROUND]
+[[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react/src/GameOptions/assets/background.jpg]]
 
 ## New Game
 
