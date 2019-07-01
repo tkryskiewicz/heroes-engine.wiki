@@ -1,5 +1,13 @@
 # Game Options
 
+[SCREENSHOT]
+
+Contains various game options.
+
+## Background
+
+[BACKGROUND]
+
 ## New Game
 
 [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react/src/GameOptions/assets/new-game/enabled.png]] [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react/src/GameOptions/assets/new-game/disabled.png]]
