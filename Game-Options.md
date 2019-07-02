@@ -50,7 +50,7 @@ Opens a prompt to confirm quitting the game. Confirming quits the game, cancelin
 
 ### Prompt
 
-[[/assets/ui/game-options/quit-screenshot.jpg]]
+[[/assets/ui/game-options/quit-prompt-screenshot.jpg]]
 
 | Type | Text |
 | - | - |
