@@ -14,11 +14,27 @@ Contains various game options. Changes are automatically applied and saved.
 
 Opens a prompt to confirm starting a new game. Confirming opens new game menu, canceling closes the prompt.
 
+### Prompt
+
+[SCREENSHOT]
+
+| Type | Text |
+| - | - |
+| Yes/No | Are you sure you want to restart? (Your current game will be lost) |
+
 ## Load Game
 
 [[/assets/ui/game-options/load-game/enabled.png]] [[/assets/ui/game-options/load-game/disabled.png]]
 
 Opens a prompt to confirm loading a game. Confirming opens load game menu, canceling closes the prompt.
+
+### Prompt
+
+[SCREENSHOT]
+
+| Type | Text |
+| - | - |
+| Yes/No | Are you sure you want to load a new game? (Your current game will be lost) |
 
 ## Save Game
 
@@ -31,6 +47,14 @@ Closes options and opens window to save game.
 [[/assets/ui/game-options/quit/enabled.png]] [[/assets/ui/game-options/quit/disabled.png]]
 
 Opens a prompt to confirm quitting the game. Confirming quits the game, canceling closes the prompt.
+
+### Prompt
+
+[SCREENSHOT]
+
+| Type | Text |
+| - | - |
+| Yes/No | Are you sure you want to quit? (Your current game will be lost) |
 
 ## Music
 
