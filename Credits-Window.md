@@ -4,8 +4,8 @@
 
 Shows a list of people that created the game.
 
-Clicking anywhere or pressing any key closes window and returns to main menu.
-
 ## Background
 
 [[/assets/ui/credits-window/background.jpg]]
+
+Clicking anywhere or pressing any key closes window and returns to main menu.
