@@ -28,6 +28,8 @@
 
 ## UI
 
+[Credits Window](Credits-Window)
+
 [Game Options](Game-Options)
 
 [Adventure Options](Adventure-Options)
