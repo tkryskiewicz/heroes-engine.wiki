@@ -2,7 +2,7 @@
 
 [[/assets/ui/game-options/screenshot.jpg]]
 
-Contains various game options.
+Contains various game options. Changes are automatically applied and saved.
 
 ## Background
 
@@ -12,13 +12,13 @@ Contains various game options.
 
 [[/assets/ui/game-options/new-game/enabled.png]] [[/assets/ui/game-options/new-game/disabled.png]]
 
-Opens prompt to confirm starting a new game. Confirming opens new game menu, canceling closes prompt.
+Opens a prompt to confirm starting a new game. Confirming opens new game menu, canceling closes the prompt.
 
 ## Load Game
 
 [[/assets/ui/game-options/load-game/enabled.png]] [[/assets/ui/game-options/load-game/disabled.png]]
 
-Opens prompt to confirm loading a game. Confirming opens load game menu, canceling closes prompt.
+Opens a prompt to confirm loading a game. Confirming opens load game menu, canceling closes the prompt.
 
 ## Save Game
 
@@ -30,7 +30,7 @@ Closes options and opens window to save game.
 
 [[/assets/ui/game-options/quit/enabled.png]] [[/assets/ui/game-options/quit/disabled.png]]
 
-Opens prompt to confirm quitting the game. Confirming quits the game, canceling closes prompt.
+Opens a prompt to confirm quitting the game. Confirming quits the game, canceling closes the prompt.
 
 ## Music
 
@@ -66,7 +66,7 @@ Changes hero movement speed.
 
 ## Auto Save
 
-Toggles auto-saving on turn end.
+Toggles auto-saving when ending turn.
 
 | Value | Image |
 | - | - |
@@ -95,7 +95,7 @@ Toggles viewing enemy movement.
 
 [[/assets/ui/game-options/okay/enabled.png]] [[/assets/ui/game-options/okay/disabled.png]]
 
-Saves and closes options.
+Closes options.
 
 ## Info
 
