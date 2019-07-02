@@ -1,6 +1,6 @@
 # Game Options
 
-[SCREENSHOT]
+[[/assets/ui/game-options/screenshot.jpg]]
 
 Contains various game options.
 
