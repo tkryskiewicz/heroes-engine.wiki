@@ -16,7 +16,7 @@ Opens a prompt to confirm starting a new game. Confirming opens new game menu, c
 
 ### Prompt
 
-[SCREENSHOT]
+[[/assets/ui/game-options/new-game-prompt-screenshot.jpg]]
 
 | Type | Text |
 | - | - |
@@ -30,7 +30,7 @@ Opens a prompt to confirm loading a game. Confirming opens load game menu, cance
 
 ### Prompt
 
-[SCREENSHOT]
+[[/assets/ui/game-options/load-game-prompt-screenshot.jpg]]
 
 | Type | Text |
 | - | - |
@@ -50,7 +50,7 @@ Opens a prompt to confirm quitting the game. Confirming quits the game, cancelin
 
 ### Prompt
 
-[SCREENSHOT]
+[[/assets/ui/game-options/quit-screenshot.jpg]]
 
 | Type | Text |
 | - | - |
