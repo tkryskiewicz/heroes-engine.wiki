@@ -2,7 +2,7 @@
 
 [[/assets/ui/game-options/screenshot.jpg]]
 
-Contains various game options. Changes are automatically applied and saved.
+Contains various game options. Changes are automatically applied and saved. Available using **G** key.
 
 ## Background
 
