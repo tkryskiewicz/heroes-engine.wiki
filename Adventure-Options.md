@@ -1,23 +1,35 @@
 # Adventure Options
 
+[[/assets/ui/adventure-options/screenshot.jpg]]
+
+Contains various actions to perform in game.
+
 ## View World
 
-[[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react/src/AdventureOptions/assets/view-world/enabled.png]] [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react/src/AdventureOptions/assets/view-world/disabled.png]]
+[[/assets/ui/adventure-options/view-world/enabled.png]] [[/assets/ui/adventure-options/view-world/disabled.png]]
+
+Displays the world map. Available using **V** key.
 
 ## View Puzzle
 
-[[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react/src/AdventureOptions/assets/view-puzzle/enabled.png]] [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react/src/AdventureOptions/assets/view-puzzle/disabled.png]]
+[[/assets/ui/adventure-options/view-puzzle/enabled.png]] [[/assets/ui/adventure-options/view-puzzle/disabled.png]]
+
+Opens the puzzle window. Available using **P** key.
 
 ## Cast Spell
 
-[[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react/src/AdventureOptions/assets/cast-spell/enabled.png]] [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react/src/AdventureOptions/assets/cast-spell/disabled.png]]
+[[/assets/ui/adventure-options/cast-spell/enabled.png]] [[/assets/ui/adventure-options/cast-spell/disabled.png]]
 
+Opens the spell book and allows to cast an adventure spell. Available using **C** key.
 
-## Dig
+## Dig/Search
 
-[[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react/src/AdventureOptions/assets/dig/enabled.png]] [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react/src/AdventureOptions/assets/dig/disabled.png]]
+[[/assets/ui/adventure-options/dig-search/enabled.png]] [[/assets/ui/adventure-options/dig-search/disabled.png]]
 
+Searches at the active heroes position for the ultimate artifact. Available using **D** key.
 
 ## Okay
 
-[[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react/src/AdventureOptions/assets/okay/enabled.png]] [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react/src/AdventureOptions/assets/okay/disabled.png]]
+[[/assets/ui/adventure-options/okay/enabled.png]] [[/assets/ui/adventure-options/okay/disabled.png]]
+
+Closes options.
