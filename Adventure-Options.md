@@ -4,6 +4,10 @@
 
 Contains various actions to perform in game.
 
+## Background
+
+[[/assets/ui/adventure-options/background.jpg]]
+
 ## View World
 
 [[/assets/ui/adventure-options/view-world/enabled.png]] [[/assets/ui/adventure-options/view-world/disabled.png]]
@@ -26,7 +30,38 @@ Opens the spell book and allows to cast an adventure spell. Available using **C*
 
 [[/assets/ui/adventure-options/dig-search/enabled.png]] [[/assets/ui/adventure-options/dig-search/disabled.png]]
 
-Searches at the active heroes position for the ultimate artifact. Available using **D** key.
+Searches at the active heroes position for the ultimate artifact. 
+
+* If heroes mobility is not full, then the full mobility prompt is displayed,
+* If hero is not on clear grounds (no map objects), then the clear grounds prompt is displayed,
+* If the ultimate artifact is not burried at this position, then the nothing found prompt is displayed,
+* [TODO - ultimate artifact found]
+
+Available using **D** key.
+
+### Full Mobility Prompt
+
+[[/assets/ui/adventure-options/full-mobility-prompt-screenshot.jpg]]
+
+| Type | Text                                                           |
+| ---- | -------------------------------------------------------------- |
+| Okay | Digging for artifacts requires a full day, try again tomorrow. |
+
+### Clear Grounds Prompt
+
+[[/assets/ui/adventure-options/full-mobility-prompt-screenshot.jpg]]
+
+| Type | Text                            |
+| ---- | ------------------------------- |
+| Okay | Try searching on clear grounds. |
+
+### Nothing Found Prompt
+
+[[/assets/ui/adventure-options/nothing-found-prompt-screenshot.jpg]]
+
+| Type | Text                                 |
+| ---- | ------------------------------------ |
+| Okay | Nothing here.<br/>Where could it be? |
 
 ## Okay
 
