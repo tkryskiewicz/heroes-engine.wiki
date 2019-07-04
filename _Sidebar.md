@@ -30,7 +30,7 @@
 
 [Credits Window](Credits-Window)
 
-[Game Options](Game-Options)
+[Game Options Window](Game-Options-Window)
 
 [Adventure Options](Adventure-Options)
 
