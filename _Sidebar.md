@@ -28,6 +28,8 @@
 
 ## UI
 
+[Campaign Scenario Info Window](Campaign-Scenario-Info-Window)
+
 [Credits Window](Credits-Window)
 
 [Game Options Window](Game-Options-Window)
@@ -45,8 +47,6 @@
 [Kingdom Overview](Kingdom-Overview)
 
 [Status Window](Status-Window)
-
-[Campaign Scenario Info Window](Campaign-Scenario-Info-Window)
 
 [High Scores Window](High-Scores-Window)
 
