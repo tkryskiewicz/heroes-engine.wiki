@@ -32,6 +32,8 @@
 
 [Game Options Window](Game-Options-Window)
 
+[Recruit Hero Window](Recruit-Hero-Window)
+
 [Adventure Options](Adventure-Options)
 
 [Hero Window](Hero-Window)
