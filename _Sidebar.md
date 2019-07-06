@@ -28,6 +28,8 @@
 
 ## UI
 
+[Adventure Options Window](Adventure-Options-Window)
+
 [Campaign Scenario Info Window](Campaign-Scenario-Info-Window)
 
 [Credits Window](Credits-Window)
@@ -35,8 +37,6 @@
 [Game Options Window](Game-Options-Window)
 
 [Recruit Hero Window](Recruit-Hero-Window)
-
-[Adventure Options](Adventure-Options)
 
 [Hero Window](Hero-Window)
 
