@@ -4,6 +4,8 @@
 
 Contains various actions to perform in game.
 
+Closable using **ESC** key.
+
 ## Background
 
 [[/assets/ui/adventure-options-window/background.jpg]]
@@ -81,4 +83,4 @@ Available using **D** key.
 
 [[/assets/ui/adventure-options-window/okay/enabled.png]] [[/assets/ui/adventure-options-window/okay/disabled.png]]
 
-Closes options.
+Closes the window.
