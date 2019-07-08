@@ -48,6 +48,6 @@ Scenario description.
 
 ## Okay
 
-[[/assets/ui/standard-scenario-info-window/okay/enabled.jpg]] [[/assets/ui/standard-scenario-info-window/okay/disabled.jpg]]
+[[/assets/ui/standard-scenario-info-window/okay/enabled.png]] [[/assets/ui/standard-scenario-info-window/okay/disabled.png]]
 
 Closes the window.
