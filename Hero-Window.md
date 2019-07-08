@@ -66,9 +66,9 @@ Displays hero's spell power value. Hovering changes status text to "View Spell P
 
 [[/assets/ui/hero-window/spell-power-prompt-screenshot.jpg]]
 
-| Type |                                           Text                                            |
-| ---- | :---------------------------------------------------------------------------------------: |
-| Okay | Spell Power<br/><br/>Your knowledge is the number of each spell you are able to memorize. |
+| Type |                                       Text                                       |
+| ---- | :------------------------------------------------------------------------------: |
+| Okay | Spell Power<br/><br/>Your spell power determines the length or power of a spell. |
 
 ### Knowledge
 
@@ -82,9 +82,9 @@ Displays hero's knowledge value. Hovering changes status text to "View Knowledge
 
 [[/assets/ui/hero-window/knowledge-prompt-screenshot.jpg]]
 
-| Type |                                      Text                                      |
-| ---- | :----------------------------------------------------------------------------: |
-| Okay | Knowledge<br/><br/>Your spell power determines the length or power of a spell. |
+| Type |                                          Text                                           |
+| ---- | :-------------------------------------------------------------------------------------: |
+| Okay | Knowledge<br/><br/>Your knowledge is the number of each spell you are able to memorize. |
 
 ### Additional Characteristics
 
@@ -92,7 +92,7 @@ Hovering changes status text to "Additional hero characteristics".
 
 #### Morale
 
-[[/assets/hero-window/neutral-morale-prompt-screenshot.jpg]]
+[[/assets/ui/hero-window/neutral-morale-prompt-screenshot.jpg]]
 
 Hovering changes status text to "View [Bad/Neutral/Good] Morale Info".
 
@@ -108,7 +108,7 @@ Hovering changes status text to "View [Bad/Neutral/Good] Luck Info".
 
 #### Prompt
 
-[[/assets/hero-window/neutral-luck-prompt-screenshot.jpg]]
+[[/assets/ui/hero-window/neutral-luck-prompt-screenshot.jpg]]
 
 | Type |                                                                               Text                                                                               |
 | ---- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------: |
@@ -120,7 +120,7 @@ Hovering changes status text to "View Experience Info".
 
 ##### Prompt
 
-[[/assets/hero-window/experience-prompt-screenshot.jpg]]
+[[/assets/ui/hero-window/experience-prompt-screenshot.jpg]]
 
 | Type |                                                     Text                                                      |
 | ---- | :-----------------------------------------------------------------------------------------------------------: |
