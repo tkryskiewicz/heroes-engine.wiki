@@ -24,6 +24,8 @@ Shows various hero statistics. Clicking on any of them opens a prompt with its d
 
 ### Attack Skill
 
+[[/assets/ui/hero-window/attack-skill-screenshot.jpg]]
+
 Displays hero's attack skill value. Hovering changes status text to "View Attack Skill Info".
 
 #### Background
@@ -39,6 +41,8 @@ Displays hero's attack skill value. Hovering changes status text to "View Attack
 | Okay | Attack Skill<br/><br/>Your attack skill is a bonus added to each creature's attack skill. |
 
 ### Defense Skill
+
+[[/assets/ui/hero-window/defense-skill-screenshot.jpg]]
 
 Displays hero's defense skill value. Hovering changes status text to "View Defense Skill Info".
 
@@ -56,6 +60,8 @@ Displays hero's defense skill value. Hovering changes status text to "View Defen
 
 ### Spell Power
 
+[[/assets/ui/hero-window/spell-power-screenshot.jpg]]
+
 Displays hero's spell power value. Hovering changes status text to "View Spell Power Info".
 
 #### Background
@@ -71,6 +77,8 @@ Displays hero's spell power value. Hovering changes status text to "View Spell P
 | Okay | Spell Power<br/><br/>Your spell power determines the length or power of a spell. |
 
 ### Knowledge
+
+[[/assets/ui/hero-window/knowledge-screenshot.jpg]]
 
 Displays hero's knowledge value. Hovering changes status text to "View Knowledge Info".
 
