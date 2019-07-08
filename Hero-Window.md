@@ -2,7 +2,7 @@
 
 [[/assets/ui/hero-window/screenshot.png]]
 
-Shows hero information.
+Shows information about a hero.
 
 Closable using **ESC** key.
 
@@ -18,37 +18,37 @@ Shows hero portrait.
 
 Shows various hero statistics. Clicking on any of them opens a prompt with its description.
 
-### Attack
+### Attack Skill
 
 Displays hero's attack skill value.
 
 #### Background
 
-[[/assets/ui/hero-window/attack-background.jpg]]
+[[/assets/ui/hero-window/attack-skill-background.jpg]]
 
 #### Prompt
 
-[[/assets/ui/hero-window/attack-prompt-screenshot.jpg]]
+[[/assets/ui/hero-window/attack-skill-prompt-screenshot.jpg]]
 
 | Type |                                           Text                                            |
 | ---- | :---------------------------------------------------------------------------------------: |
 | Okay | Attack Skill<br/><br/>Your attack skill is a bonus added to each creature's attack skill. |
 
-### Defense
+### Defense Skill
 
 Displays hero's defense skill value.
 
 #### Background
 
-[[/assets/ui/hero-window/defense-background.jpg]]
+[[/assets/ui/hero-window/defense-skill-background.jpg]]
 
 #### Prompt
 
-[[/assets/ui/hero-window/defense-prompt-screenshot.jpg]]
+[[/assets/ui/hero-window/defense-skill-prompt-screenshot.jpg]]
 
 | Type |                                          Text                                          |
 | ---- | :------------------------------------------------------------------------------------: |
-| Okay | Defense<br/><br/>Your defense skill is a bonus added to each creature's defense skill. |
+| Okay | Defense Skill<br/><br/>Your defense skill is a bonus added to each creature's defense skill. |
 
 ### Spell Power
 
