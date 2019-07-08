@@ -2,13 +2,17 @@
 
 [[/assets/ui/hero-window/screenshot.png]]
 
-Shows information about a hero.
+Shows information about a hero. Default status text is "Hero Screen".
 
 Closable using **ESC** key.
 
 ## Background
 
 [[/assets/ui/hero-window/background.jpg]]
+
+## Title
+
+Displays hero title.
 
 ## Hero Portrait
 
@@ -20,7 +24,7 @@ Shows various hero statistics. Clicking on any of them opens a prompt with its d
 
 ### Attack Skill
 
-Displays hero's attack skill value.
+Displays hero's attack skill value. Hovering changes status text to "View Attack Skill Info".
 
 #### Background
 
@@ -36,7 +40,7 @@ Displays hero's attack skill value.
 
 ### Defense Skill
 
-Displays hero's defense skill value.
+Displays hero's defense skill value. Hovering changes status text to "View Defense Skill Info".
 
 #### Background
 
@@ -46,13 +50,13 @@ Displays hero's defense skill value.
 
 [[/assets/ui/hero-window/defense-skill-prompt-screenshot.jpg]]
 
-| Type |                                          Text                                          |
-| ---- | :------------------------------------------------------------------------------------: |
+| Type |                                             Text                                             |
+| ---- | :------------------------------------------------------------------------------------------: |
 | Okay | Defense Skill<br/><br/>Your defense skill is a bonus added to each creature's defense skill. |
 
 ### Spell Power
 
-Displays hero's spell power value.
+Displays hero's spell power value. Hovering changes status text to "View Spell Power Info".
 
 #### Background
 
@@ -68,7 +72,7 @@ Displays hero's spell power value.
 
 ### Knowledge
 
-Displays hero's knowledge value.
+Displays hero's knowledge value. Hovering changes status text to "View Knowledge Info".
 
 #### Background
 
@@ -82,23 +86,59 @@ Displays hero's knowledge value.
 | ---- | :----------------------------------------------------------------------------: |
 | Okay | Knowledge<br/><br/>Your spell power determines the length or power of a spell. |
 
-### Morale
+### Additional Characteristics
 
-### Luck
+Hovering changes status text to "Additional hero characteristics".
 
-### Experience
+#### Morale
+
+[[/assets/hero-window/neutral-morale-prompt-screenshot.jpg]]
+
+Hovering changes status text to "View [Bad/Neutral/Good] Morale Info".
+
+##### Prompt
+
+| Type |                                                                                       Text                                                                                       |
+| ---- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
+| Okay | Neutral Morale<br/><br/>Neutral morale means your armies will never be blessed with extra attacks or freeze in combat.<br/><br/>Current Morale Modifiers:<br/>[Morale Modifiers] |
+
+#### Luck
+
+Hovering changes status text to "View [Bad/Neutral/Good] Luck Info".
+
+#### Prompt
+
+[[/assets/hero-window/neutral-luck-prompt-screenshot.jpg]]
+
+| Type |                                                                               Text                                                                               |
+| ---- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------: |
+| Okay | Neutral Luck<br/><br/>Neutral luck means your armies will never get lucky or unlucky attacks on the enemy.<br/><br/>Current Luck Modifiers:<br/>[Luck Modifiers] |
+
+#### Experience
+
+Hovering changes status text to "View Experience Info".
+
+##### Prompt
+
+[[/assets/hero-window/experience-prompt-screenshot.jpg]]
+
+| Type |                                                     Text                                                      |
+| ---- | :-----------------------------------------------------------------------------------------------------------: |
+| Okay | Level [Current Level]<br/><br/>Current experience [Current Experience]<br/>Next level [Next Level Experience] |
 
 ## Crest
 
-Opens kingdom overview.
+Opens kingdom overview. Hovering changes status text to "Kingdom Overview".
 
 ## Army
+
+## Artifacts
 
 ## Dismiss
 
 [[/assets/ui/hero-window/dismiss/enabled.png]] [[/assets/ui/hero-window/dismiss/disabled.png]]
 
-Opens a prompt to dismiss the hero. Confirming closes the window and dismisses the hero, canceling closes the prompt.
+Opens a prompt to dismiss the hero. Confirming closes the window and dismisses the hero, canceling closes the prompt. Hovering changes status text to "Dismiss [Hero Title]".
 
 ### Prompt
 
@@ -112,4 +152,4 @@ Opens a prompt to dismiss the hero. Confirming closes the window and dismisses t
 
 [[/assets/ui/hero-window/exit/enabled.png]] [[/assets/ui/hero-window/exit/disabled.png]]
 
-Closes the window.
+Closes the window. Hovering changes status text to "Exit Hero Screen".
