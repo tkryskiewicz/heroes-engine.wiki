@@ -38,6 +38,10 @@
 
 [Recruit Hero Window](Recruit-Hero-Window)
 
+[Standard Scenario Info Window](Standard-Scenario-Info-Window)
+
+---
+
 [Hero Window](Hero-Window)
 
 [Hero Trading Window](Hero-Trading-Window)
@@ -51,7 +55,5 @@
 [High Scores Window](High-Scores-Window)
 
 [New Game Window](New-Game-Window)
-
-[Standard Scenario Info Window](Standard-Scenario-Info-Window)
 
 [Thieves' Guild Window](Thieves'-Guild-Window)
