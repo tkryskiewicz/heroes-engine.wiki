@@ -36,13 +36,13 @@
 
 [Game Options Window](Game-Options-Window)
 
+[Hero Window](Hero-Window)
+
 [Recruit Hero Window](Recruit-Hero-Window)
 
 [Standard Scenario Info Window](Standard-Scenario-Info-Window)
 
 ---
-
-[Hero Window](Hero-Window)
 
 [Hero Trading Window](Hero-Trading-Window)
 
