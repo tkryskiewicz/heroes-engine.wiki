@@ -100,31 +100,91 @@ Hovering changes status text to "Additional hero characteristics".
 
 #### Morale
 
-[[/assets/ui/hero-window/bad-morale-prompt-screenshot.jpg]] [[/assets/ui/hero-window/neutral-morale-prompt-screenshot.jpg]] [[/assets/ui/hero-window/good-morale-prompt-screenshot.jpg]]
+##### Bad Morale
 
-Hovering changes status text to "View [Bad/Neutral/Good] Morale Info".
+[SCREENSHOT]
 
-##### Prompt
+Hovering changes status text to "View Bad Morale Info".
 
-| Morale  | Type |                                                                                       Text                                                                                       |
-| ------- | ---- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
-| Bad     | Okay |                       Bad Morale<br/><br/>Bad morale may cause your armies to freeze in combat.<br/><br/>Current Morale Modifiers:<br/>[Morale Modifiers]                        |
-| Neutral | Okay | Neutral Morale<br/><br/>Neutral morale means your armies will never be blessed with extra attacks or freeze in combat.<br/><br/>Current Morale Modifiers:<br/>[Morale Modifiers] |
-| Good    | Okay |                     Good Morale<br/><br/>Good morale may give your armies extra attacks in combat.<br/><br/>Current Morale Modifiers:<br/>[Morale Modifiers]                     |
+###### Prompt
+
+[[/assets/ui/hero-window/bad-morale-prompt-screenshot.jpg]]
+
+| Type |                                                                Text                                                                 |
+| ---- | :---------------------------------------------------------------------------------------------------------------------------------: |
+| Okay | Bad Morale<br/><br/>Bad morale may cause your armies to freeze in combat.<br/><br/>Current Morale Modifiers:<br/>[Morale Modifiers] |
+
+##### Neutral Morale
+
+[SCREENSHOT]
+
+Hovering changes status text to "View Neutral Morale Info".
+
+###### Prompt
+
+[[/assets/ui/hero-window/neutral-morale-prompt-screenshot.jpg]]
+
+| Type |                                                                                       Text                                                                                       |
+| ---- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
+| Okay | Neutral Morale<br/><br/>Neutral morale means your armies will never be blessed with extra attacks or freeze in combat.<br/><br/>Current Morale Modifiers:<br/>[Morale Modifiers] |
+
+##### Good Morale
+
+[SCREENSHOT]
+
+Hovering changes status text to "View Good Morale Info".
+
+###### Prompt
+
+[[/assets/ui/hero-window/good-morale-prompt-screenshot.jpg]]
+
+| Type |                                                                   Text                                                                   |
+| ---- | :--------------------------------------------------------------------------------------------------------------------------------------: |
+| Okay | Good Morale<br/><br/>Good morale may give your armies extra attacks in combat.<br/><br/>Current Morale Modifiers:<br/>[Morale Modifiers] |
 
 #### Luck
 
-[[/assets/ui/hero-window/neutral-luck-prompt-screenshot.jpg]] [[/assets/ui/hero-window/good-luck-prompt-screenshot.jpg]]
+##### Bad
 
-Hovering changes status text to "View [Bad/Neutral/Good] Luck Info".
+[SCREENSHOT]
 
-#### Prompt
+Hovering changes status text to "View Bad Luck Info".
 
-| Luck    | Type |                                                                                     Text                                                                                     |
-| ------- | ---- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
-| Bad     | Okay | Neutral Luck<br/><br/>Bad luck sometimes falls on your armies in combat, causing their attacks to only do half damage.<br/><br/>Current Luck Modifiers:<br/>[Luck Modifiers] |
-| Neutral | Okay |       Neutral Luck<br/><br/>Neutral luck means your armies will never get lucky or unlucky attacks on the enemy.<br/><br/>Current Luck Modifiers:<br/>[Luck Modifiers]       |
-| Good    | Okay |         Good Luck<br/><br/>Good luck sometimes lets your armies get lucky attacks (double strength) in combat.<br/><br/>Current Luck Modifiers:<br/>[Luck Modifiers]         |
+###### Prompt
+
+[[/assets/ui/hero-window/bad-luck-prompt-screenshot.jpg]]
+
+| Type |                                                                                     Text                                                                                     |
+| ---- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
+| Okay | Neutral Luck<br/><br/>Bad luck sometimes falls on your armies in combat, causing their attacks to only do half damage.<br/><br/>Current Luck Modifiers:<br/>[Luck Modifiers] |
+
+##### Neutral
+
+[SCREENSHOT]
+
+Hovering changes status text to "View Neutral Luck Info".
+
+###### Prompt
+
+[[/assets/ui/hero-window/neutral-luck-prompt-screenshot.jpg]]
+
+| Type |                                                                               Text                                                                               |
+| ---- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------: |
+| Okay | Neutral Luck<br/><br/>Neutral luck means your armies will never get lucky or unlucky attacks on the enemy.<br/><br/>Current Luck Modifiers:<br/>[Luck Modifiers] |
+
+##### Good
+
+[SCREENSHOT]
+
+Hovering changes status text to "View Good Luck Info".
+
+###### Prompt
+
+[[/assets/ui/hero-window/good-luck-prompt-screenshot.jpg]]
+
+| Type |                                                                             Text                                                                             |
+| ---- | :----------------------------------------------------------------------------------------------------------------------------------------------------------: |
+| Okay | Good Luck<br/><br/>Good luck sometimes lets your armies get lucky attacks (double strength) in combat.<br/><br/>Current Luck Modifiers:<br/>[Luck Modifiers] |
 
 #### Experience
 
