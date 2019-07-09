@@ -100,7 +100,7 @@ Hovering changes status text to "Additional hero characteristics".
 
 #### Morale
 
-[[/assets/ui/hero-window/neutral-morale-prompt-screenshot.jpg]] [[/assets/ui/hero-window/good-morale-prompt-screenshot.jpg]]
+[[/assets/ui/hero-window/bad-morale-prompt-screenshot.jpg]] [[/assets/ui/hero-window/neutral-morale-prompt-screenshot.jpg]] [[/assets/ui/hero-window/good-morale-prompt-screenshot.jpg]]
 
 Hovering changes status text to "View [Bad/Neutral/Good] Morale Info".
 
@@ -114,7 +114,7 @@ Hovering changes status text to "View [Bad/Neutral/Good] Morale Info".
 
 #### Luck
 
-[[/assets/ui/hero-window/bad-luck-prompt-screenshot.jpg]] [[/assets/ui/hero-window/neutral-luck-prompt-screenshot.jpg]] [[/assets/ui/hero-window/good-luck-prompt-screenshot.jpg]]
+[[/assets/ui/hero-window/neutral-luck-prompt-screenshot.jpg]] [[/assets/ui/hero-window/good-luck-prompt-screenshot.jpg]]
 
 Hovering changes status text to "View [Bad/Neutral/Good] Luck Info".
 
