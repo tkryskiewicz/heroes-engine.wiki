@@ -102,7 +102,7 @@ Hovering changes status text to "Additional hero characteristics".
 
 ##### Bad Morale
 
-[SCREENSHOT]
+[[/assets/ui/hero-window/bad-morale-screenshot-1.jpg]] [[/assets/ui/hero-window/bad-morale-screenshot-2.jpg]] [[/assets/ui/hero-window/bad-morale-screenshot-3.jpg]]
 
 Hovering changes status text to "View Bad Morale Info".
 
@@ -116,7 +116,7 @@ Hovering changes status text to "View Bad Morale Info".
 
 ##### Neutral Morale
 
-[SCREENSHOT]
+[[/assets/ui/hero-window/neutral-morale-screenshot.jpg]]
 
 Hovering changes status text to "View Neutral Morale Info".
 
@@ -130,7 +130,7 @@ Hovering changes status text to "View Neutral Morale Info".
 
 ##### Good Morale
 
-[SCREENSHOT]
+[[/assets/ui/hero-window/good-morale-screenshot-1.jpg]] [[/assets/ui/hero-window/good-morale-screenshot-2.jpg]] [[/assets/ui/hero-window/good-morale-screenshot-3.jpg]]
 
 Hovering changes status text to "View Good Morale Info".
 
@@ -146,7 +146,7 @@ Hovering changes status text to "View Good Morale Info".
 
 ##### Bad
 
-[SCREENSHOT]
+[[/assets/ui/hero-window/bad-luck-screenshot-1.jpg]] [[/assets/ui/hero-window/bad-luck-screenshot-2.jpg]] [[/assets/ui/hero-window/bad-luck-screenshot-3.jpg]]
 
 Hovering changes status text to "View Bad Luck Info".
 
@@ -160,7 +160,7 @@ Hovering changes status text to "View Bad Luck Info".
 
 ##### Neutral
 
-[SCREENSHOT]
+[[/assets/ui/hero-window/neutral-luck-screenshot.jpg]]
 
 Hovering changes status text to "View Neutral Luck Info".
 
@@ -174,7 +174,7 @@ Hovering changes status text to "View Neutral Luck Info".
 
 ##### Good
 
-[SCREENSHOT]
+[[/assets/ui/hero-window/good-luck-screenshot-1.jpg]] [[/assets/ui/hero-window/good-luck-screenshot-2.jpg]] [[/assets/ui/hero-window/good-luck-screenshot-3.jpg]]
 
 Hovering changes status text to "View Good Luck Info".
 
@@ -187,6 +187,8 @@ Hovering changes status text to "View Good Luck Info".
 | Okay | Good Luck<br/><br/>Good luck sometimes lets your armies get lucky attacks (double strength) in combat.<br/><br/>Current Luck Modifiers:<br/>[Luck Modifiers] |
 
 #### Experience
+
+[[/assets/ui/hero-window/experience-screenshot.jpg]]
 
 Hovering changes status text to "View Experience Info".
 
