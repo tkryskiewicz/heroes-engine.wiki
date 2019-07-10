@@ -102,13 +102,13 @@ Hovering changes status text to "Additional hero characteristics".
 
 ##### Bad Morale
 
-[[/assets/ui/hero-window/bad-morale-screenshot-1.jpg]] [[/assets/ui/hero-window/bad-morale-screenshot-2.jpg]] [[/assets/ui/hero-window/bad-morale-screenshot-3.jpg]]
+[[/assets/ui/hero-window/morale/bad-morale-screenshot-1.jpg]] [[/assets/ui/hero-window/morale/bad-morale-screenshot-2.jpg]] [[/assets/ui/hero-window/morale/bad-morale-screenshot-3.jpg]]
 
 Hovering changes status text to "View Bad Morale Info".
 
 ###### Prompt
 
-[[/assets/ui/hero-window/bad-morale-prompt-screenshot.jpg]]
+[[/assets/ui/hero-window/morale/bad-morale-prompt-screenshot.jpg]]
 
 | Type |                                                                Text                                                                 |
 | ---- | :---------------------------------------------------------------------------------------------------------------------------------: |
@@ -116,13 +116,13 @@ Hovering changes status text to "View Bad Morale Info".
 
 ##### Neutral Morale
 
-[[/assets/ui/hero-window/neutral-morale-screenshot.jpg]]
+[[/assets/ui/hero-window/morale/neutral-morale-screenshot.jpg]]
 
 Hovering changes status text to "View Neutral Morale Info".
 
 ###### Prompt
 
-[[/assets/ui/hero-window/neutral-morale-prompt-screenshot.jpg]]
+[[/assets/ui/hero-window/morale/neutral-morale-prompt-screenshot.jpg]]
 
 | Type |                                                                                       Text                                                                                       |
 | ---- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
@@ -130,13 +130,13 @@ Hovering changes status text to "View Neutral Morale Info".
 
 ##### Good Morale
 
-[[/assets/ui/hero-window/good-morale-screenshot-1.jpg]] [[/assets/ui/hero-window/good-morale-screenshot-2.jpg]] [[/assets/ui/hero-window/good-morale-screenshot-3.jpg]]
+[[/assets/ui/hero-window/morale/good-morale-screenshot-1.jpg]] [[/assets/ui/hero-window/morale/good-morale-screenshot-2.jpg]] [[/assets/ui/hero-window/morale/good-morale-screenshot-3.jpg]]
 
 Hovering changes status text to "View Good Morale Info".
 
 ###### Prompt
 
-[[/assets/ui/hero-window/good-morale-prompt-screenshot.jpg]]
+[[/assets/ui/hero-window/morale/good-morale-prompt-screenshot.jpg]]
 
 | Type |                                                                   Text                                                                   |
 | ---- | :--------------------------------------------------------------------------------------------------------------------------------------: |
@@ -146,27 +146,27 @@ Hovering changes status text to "View Good Morale Info".
 
 ##### Bad
 
-[[/assets/ui/hero-window/bad-luck-screenshot-1.jpg]] [[/assets/ui/hero-window/bad-luck-screenshot-2.jpg]] [[/assets/ui/hero-window/bad-luck-screenshot-3.jpg]]
+[[/assets/ui/hero-window/luck/bad-luck-screenshot-1.jpg]] [[/assets/ui/hero-window/luck/bad-luck-screenshot-2.jpg]] [[/assets/ui/hero-window/luck/bad-luck-screenshot-3.jpg]]
 
 Hovering changes status text to "View Bad Luck Info".
 
 ###### Prompt
 
-[[/assets/ui/hero-window/bad-luck-prompt-screenshot.jpg]]
+[[/assets/ui/hero-window/luck/bad-luck-prompt-screenshot.jpg]]
 
-| Type |                                                                                     Text                                                                                     |
-| ---- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
-| Okay | Neutral Luck<br/><br/>Bad luck sometimes falls on your armies in combat, causing their attacks to only do half damage.<br/><br/>Current Luck Modifiers:<br/>[Luck Modifiers] |
+| Type |                                                                                   Text                                                                                   |
+| ---- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
+| Okay | Bad Luck<br/><br/>Bad luck sometimes falls on your armies in combat, causing their attacks to only do half damage.<br/><br/>Current Luck Modifiers:<br/>[Luck Modifiers] |
 
 ##### Neutral
 
-[[/assets/ui/hero-window/neutral-luck-screenshot.jpg]]
+[[/assets/ui/hero-window/luck/neutral-luck-screenshot.jpg]]
 
 Hovering changes status text to "View Neutral Luck Info".
 
 ###### Prompt
 
-[[/assets/ui/hero-window/neutral-luck-prompt-screenshot.jpg]]
+[[/assets/ui/hero-window/luck/neutral-luck-prompt-screenshot.jpg]]
 
 | Type |                                                                               Text                                                                               |
 | ---- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------: |
@@ -174,13 +174,13 @@ Hovering changes status text to "View Neutral Luck Info".
 
 ##### Good
 
-[[/assets/ui/hero-window/good-luck-screenshot-1.jpg]] [[/assets/ui/hero-window/good-luck-screenshot-2.jpg]] [[/assets/ui/hero-window/good-luck-screenshot-3.jpg]]
+[[/assets/ui/hero-window/luck/good-luck-screenshot-1.jpg]] [[/assets/ui/hero-window/luck/good-luck-screenshot-2.jpg]] [[/assets/ui/hero-window/luck/good-luck-screenshot-3.jpg]]
 
 Hovering changes status text to "View Good Luck Info".
 
 ###### Prompt
 
-[[/assets/ui/hero-window/good-luck-prompt-screenshot.jpg]]
+[[/assets/ui/hero-window/luck/good-luck-prompt-screenshot.jpg]]
 
 | Type |                                                                             Text                                                                             |
 | ---- | :----------------------------------------------------------------------------------------------------------------------------------------------------------: |
