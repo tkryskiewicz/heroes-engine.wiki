@@ -242,7 +242,7 @@ Opens kingdom overview. Hovering changes status text to "Kingdom Overview".
 
 Hovering changes status text to "View [Artifact Name] Info". Clicking opens artifact details prompt.
 
-| Image                                                         |
+| Border Image                                                  |
 | ------------------------------------------------------------- |
 | [[/assets/ui/hero-window/artifacts/artifact-slot-border.png]] |
 
@@ -252,7 +252,7 @@ Hovering changes status text to "View [Artifact Name] Info". Clicking opens arti
 
 | Image                                                        |
 | ------------------------------------------------------------ |
-| [[/assets/ui/hero-window/artifacts/artifact-slot-empty.png]] |
+| [[/assets/ui/hero-window/artifacts/artifact-slot-empty.jpg]] |
 
 ### Spell Book
 
@@ -272,7 +272,7 @@ Hovering changes status text to "View Spells". Clicking opens spell book window.
 
 [[/assets/ui/hero-window/artifacts/ultimate-artifact-screenshot.jpg]]
 
-| Image                                                                  |
+| Border Image                                                           |
 | ---------------------------------------------------------------------- |
 | [[/assets/ui/hero-window/artifacts/artifact-ultimate-slot-border.png]] |
 
