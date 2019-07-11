@@ -1,6 +1,6 @@
 # Hero Window
 
-[[/assets/ui/hero-window/screenshot.png]]
+[[/assets/ui/hero-window/screenshot.jpg]]
 
 Shows information about a hero. Default status text is "Hero Screen".
 
