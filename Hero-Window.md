@@ -4,6 +4,12 @@
 
 Shows information about a hero. Default status text is "Hero Screen".
 
+Available from:
+- adventure window, by clicking on selected hero,
+- hero locators, by clicking on selected hero,
+- hero trading window, by clicking on hero portrait,
+- recruit hero window, by clicking on hero portrait.
+
 Closable using **ESC** key.
 
 ## Background
@@ -250,6 +256,8 @@ Hovering changes status text to "View [Artifact Name] Info". Clicking opens arti
 
 [[/assets/ui/hero-window/artifacts/artifact-slot-empty-screenshot.jpg]]
 
+Represents an empty slot with no artifact.
+
 | Image                                                        |
 | ------------------------------------------------------------ |
 | [[/assets/ui/hero-window/artifacts/artifact-slot-empty.jpg]] |
@@ -258,7 +266,7 @@ Hovering changes status text to "View [Artifact Name] Info". Clicking opens arti
 
 [[/assets/ui/hero-window/artifacts/spell-book-screenshot.jpg]]
 
-Hovering changes status text to "View Spells". Clicking opens spell book window. If there are not spells in the spell book, no spells prompt opens.
+Displays artifacts owned by hero. There are 14 slots in total. Hovering changes status text to "View Spells". Clicking opens spell book window. If there are no spells in the spell book, no spells prompt opens instead.
 
 #### Prompt
 
@@ -271,6 +279,8 @@ Hovering changes status text to "View Spells". Clicking opens spell book window.
 ### Ultimate Artifacts
 
 [[/assets/ui/hero-window/artifacts/ultimate-artifact-screenshot.jpg]]
+
+Ultimate artifacts recieve a special border.
 
 | Border Image                                                           |
 | ---------------------------------------------------------------------- |
