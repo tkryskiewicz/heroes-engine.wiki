@@ -110,6 +110,10 @@ Opens morale details prompt.
 
 Hovering changes status text to "View Bad Morale Info".
 
+| Image                                            |
+| ------------------------------------------------ |
+| [[/assets/ui/hero-window/morale/bad-morale.png]] |
+
 ###### Prompt
 
 [[/assets/ui/hero-window/morale/bad-morale-prompt-screenshot.jpg]]
@@ -124,12 +128,16 @@ Hovering changes status text to "View Bad Morale Info".
 
 Hovering changes status text to "View Neutral Morale Info".
 
+| Image                                                |
+| ---------------------------------------------------- |
+| [[/assets/ui/hero-window/morale/neutral-morale.png]] |
+
 ###### Prompt
 
 [[/assets/ui/hero-window/morale/neutral-morale-prompt-screenshot.jpg]]
 
-| Type |                                                                                       Text                                                                                       |
-| ---- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
+| Type |                                                                                Text                                                                                |
+| ---- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------: |
 | Okay | Neutral Morale<br/><br/>Neutral morale means your armies will never be blessed with extra attacks or freeze in combat.<br/><br/>Current Morale Modifiers:<br/>none |
 
 ##### Good Morale
@@ -137,6 +145,10 @@ Hovering changes status text to "View Neutral Morale Info".
 [[/assets/ui/hero-window/morale/good-morale-screenshot-1.jpg]] [[/assets/ui/hero-window/morale/good-morale-screenshot-2.jpg]] [[/assets/ui/hero-window/morale/good-morale-screenshot-3.jpg]]
 
 Hovering changes status text to "View Good Morale Info".
+
+| Image                                             |
+| ------------------------------------------------- |
+| [[/assets/ui/hero-window/morale/good-morale.png]] |
 
 ###### Prompt
 
@@ -156,6 +168,10 @@ Opens luck details prompt.
 
 Hovering changes status text to "View Bad Luck Info".
 
+| Image                                        |
+| -------------------------------------------- |
+| [[/assets/ui/hero-window/luck/bad-luck.png]] |
+
 ###### Prompt
 
 [[/assets/ui/hero-window/luck/bad-luck-prompt-screenshot.jpg]]
@@ -170,12 +186,16 @@ Hovering changes status text to "View Bad Luck Info".
 
 Hovering changes status text to "View Neutral Luck Info".
 
+| Image                                            |
+| ------------------------------------------------ |
+| [[/assets/ui/hero-window/luck/neutral-luck.png]] |
+
 ###### Prompt
 
 [[/assets/ui/hero-window/luck/neutral-luck-prompt-screenshot.jpg]]
 
-| Type |                                                                               Text                                                                               |
-| ---- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------: |
+| Type |                                                                         Text                                                                         |
+| ---- | :--------------------------------------------------------------------------------------------------------------------------------------------------: |
 | Okay | Neutral Luck<br/><br/>Neutral luck means your armies will never get lucky or unlucky attacks on the enemy.<br/><br/>Current Luck Modifiers:<br/>none |
 
 ##### Good Luck
@@ -183,6 +203,10 @@ Hovering changes status text to "View Neutral Luck Info".
 [[/assets/ui/hero-window/luck/good-luck-screenshot-1.jpg]] [[/assets/ui/hero-window/luck/good-luck-screenshot-2.jpg]] [[/assets/ui/hero-window/luck/good-luck-screenshot-3.jpg]]
 
 Hovering changes status text to "View Good Luck Info".
+
+| Image                                         |
+| --------------------------------------------- |
+| [[/assets/ui/hero-window/luck/good-luck.png]] |
 
 ###### Prompt
 
