@@ -96,9 +96,13 @@ Displays hero's knowledge value. Hovering changes status text to "View Knowledge
 
 ### Additional Characteristics
 
+[[/assets/ui/hero-window/additional-characteristics-screenshot.jpg]]
+
 Hovering changes status text to "Additional hero characteristics".
 
 #### Morale
+
+Opens morale details prompt.
 
 ##### Bad Morale
 
@@ -144,7 +148,9 @@ Hovering changes status text to "View Good Morale Info".
 
 #### Luck
 
-##### Bad
+Opens luck details prompt.
+
+##### Bad Luck
 
 [[/assets/ui/hero-window/luck/bad-luck-screenshot-1.jpg]] [[/assets/ui/hero-window/luck/bad-luck-screenshot-2.jpg]] [[/assets/ui/hero-window/luck/bad-luck-screenshot-3.jpg]]
 
@@ -158,7 +164,7 @@ Hovering changes status text to "View Bad Luck Info".
 | ---- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
 | Okay | Bad Luck<br/><br/>Bad luck sometimes falls on your armies in combat, causing their attacks to only do half damage.<br/><br/>Current Luck Modifiers:<br/>[Luck Modifiers] |
 
-##### Neutral
+##### Neutral Luck
 
 [[/assets/ui/hero-window/luck/neutral-luck-screenshot.jpg]]
 
@@ -172,7 +178,7 @@ Hovering changes status text to "View Neutral Luck Info".
 | ---- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------: |
 | Okay | Neutral Luck<br/><br/>Neutral luck means your armies will never get lucky or unlucky attacks on the enemy.<br/><br/>Current Luck Modifiers:<br/>[Luck Modifiers] |
 
-##### Good
+##### Good Luck
 
 [[/assets/ui/hero-window/luck/good-luck-screenshot-1.jpg]] [[/assets/ui/hero-window/luck/good-luck-screenshot-2.jpg]] [[/assets/ui/hero-window/luck/good-luck-screenshot-3.jpg]]
 
