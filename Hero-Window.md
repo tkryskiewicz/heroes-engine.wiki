@@ -130,7 +130,7 @@ Hovering changes status text to "View Neutral Morale Info".
 
 | Type |                                                                                       Text                                                                                       |
 | ---- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
-| Okay | Neutral Morale<br/><br/>Neutral morale means your armies will never be blessed with extra attacks or freeze in combat.<br/><br/>Current Morale Modifiers:<br/>[Morale Modifiers] |
+| Okay | Neutral Morale<br/><br/>Neutral morale means your armies will never be blessed with extra attacks or freeze in combat.<br/><br/>Current Morale Modifiers:<br/>none |
 
 ##### Good Morale
 
@@ -176,7 +176,7 @@ Hovering changes status text to "View Neutral Luck Info".
 
 | Type |                                                                               Text                                                                               |
 | ---- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------: |
-| Okay | Neutral Luck<br/><br/>Neutral luck means your armies will never get lucky or unlucky attacks on the enemy.<br/><br/>Current Luck Modifiers:<br/>[Luck Modifiers] |
+| Okay | Neutral Luck<br/><br/>Neutral luck means your armies will never get lucky or unlucky attacks on the enemy.<br/><br/>Current Luck Modifiers:<br/>none |
 
 ##### Good Luck
 
@@ -196,7 +196,7 @@ Hovering changes status text to "View Good Luck Info".
 
 [[/assets/ui/hero-window/experience-screenshot.jpg]]
 
-Hovering changes status text to "View Experience Info".
+Opens experience details prompt. Hovering changes status text to "View Experience Info".
 
 ##### Prompt
 
