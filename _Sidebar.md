@@ -48,7 +48,7 @@
 
 [Town Window](Town-Window)
 
-[Kingdom Overview](Kingdom-Overview)
+[Kingdom Overview Window](Kingdom-Overview-Window)
 
 [Status Window](Status-Window)
 

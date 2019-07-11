@@ -7,8 +7,8 @@ Shows information about a hero. Default status text is "Hero Screen".
 Available from:
 - adventure window, by clicking on selected hero,
 - hero locators, by clicking on selected hero,
-- hero trading window, by clicking on hero portrait,
-- recruit hero window, by clicking on hero portrait.
+- [Hero Trading Window](Hero-Trading-Window), by clicking on hero portrait,
+- [Recruit Hero Window](Recruit-Hero-Window), by clicking on hero portrait (for viewing only).
 
 Closable using **ESC** key.
 
@@ -238,7 +238,7 @@ Opens experience details prompt. Hovering changes status text to "View Experienc
 
 ## Crest
 
-Opens kingdom overview. Hovering changes status text to "Kingdom Overview".
+Opens [Kingdom Overview Window](Kingdom-Overview-Window). Hovering changes status text to "Kingdom Overview".
 
 ## Army
 
