@@ -246,7 +246,7 @@ Opens kingdom overview. Hovering changes status text to "Kingdom Overview".
 
 [[/assets/ui/hero-window/artifacts/artifacts-screenshot.jpg]]
 
-Displays artifacts owned by hero. There are 14 slots in total. Hovering changes status text to "View [Artifact Name] Info". Clicking opens artifact details prompt.
+Displays artifacts owned by hero. There are 14 slots in total.
 
 | Border Image                                                  |
 | ------------------------------------------------------------- |
@@ -256,11 +256,17 @@ Displays artifacts owned by hero. There are 14 slots in total. Hovering changes 
 
 [[/assets/ui/hero-window/artifacts/artifact-slot-empty-screenshot.jpg]]
 
-Represents an empty slot with no artifact.
+Hovering changes status text to "Empty".
 
 | Image                                                        |
 | ------------------------------------------------------------ |
 | [[/assets/ui/hero-window/artifacts/artifact-slot-empty.jpg]] |
+
+### Artifact
+
+[[/assets/ui/hero-window/artifacts/artifact-screenshot.jpg]]
+
+Hovering changes status text to "View [Artifact Name] Info". Clicking opens artifact details prompt.
 
 ### Spell Book
 
@@ -276,7 +282,7 @@ Hovering changes status text to "View Spells". Clicking opens spell book window.
 | ---- | :----------------: |
 | Okay | No spells to cast. |
 
-### Ultimate Artifacts
+### Ultimate Artifact
 
 [[/assets/ui/hero-window/artifacts/ultimate-artifact-screenshot.jpg]]
 
