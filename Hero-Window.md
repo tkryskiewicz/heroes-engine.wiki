@@ -242,6 +242,54 @@ Opens [Kingdom Overview Window](Kingdom-Overview-Window). Hovering changes statu
 
 ## Army
 
+[[/assets/ui/hero-window/army/army-screenshot.jpg]]
+
+Displays hero's army. There are 5 available troop slots total.
+
+### Empty Slot
+
+[[/assets/ui/hero-window/army/empty-slot-screenshot.jpg]]
+
+Hovering changes status text to "Empty".
+
+| Image                                     |
+| ----------------------------------------- |
+| [[/assets/ui/hero-window/empty-slot.jpg]] |
+
+### Troop
+
+[[/assets/ui/hero-window/army/troop-screenshot.jpg]]
+
+Displays the creature and count of a given troop.
+
+### Selecting
+
+[[/assets/ui/hero-window/army/select-troop-screenshot.jpg]]
+
+Hovering over a troop changes status text to "Select [Creature Name]". Clicking selects that troop.
+
+| Image                                               |
+| --------------------------------------------------- |
+| [[/assets/ui/hero-window/army/troop-selection.png]] |
+
+### Troop Details
+
+[[/assets/ui/hero-window/army/troop-details-screenshot.jpg]]
+
+Clicking on a selected troop opens [Troop Details Window](Troop-Details-Window).
+
+### Moving Troop
+
+[[/assets/ui/hero-window/army/move-troop-screenshot.jpg]]
+
+Hovering over an empty slot, while a troop is selected, changes status text to "Move [Creature Name]".
+
+### Exchanging Troops
+
+[[/assets/ui/hero-window/army/exchange-troops-screenshot.jpg]]
+
+Hovering over a troop, while another troop is selected, changes status text to "Exchange [Selected Creature Name] with [Creature Name]". Clicking swaps troop slots.
+
 ## Artifacts
 
 [[/assets/ui/hero-window/artifacts/artifacts-screenshot.jpg]]
