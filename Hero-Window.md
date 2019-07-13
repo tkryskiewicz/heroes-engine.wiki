@@ -254,7 +254,7 @@ Hovering changes status text to "Empty".
 
 | Image                                     |
 | ----------------------------------------- |
-| [[/assets/ui/hero-window/empty-slot.jpg]] |
+| [[/assets/ui/hero-window/army/empty-slot.jpg]] |
 
 ### Troop
 
@@ -268,7 +268,7 @@ Displays the creature and count of a given troop.
 
 Hovering over a troop changes status text to "Select [Creature Name]". Clicking selects that troop.
 
-| Image                                               |
+| Selection Image                                     |
 | --------------------------------------------------- |
 | [[/assets/ui/hero-window/army/troop-selection.png]] |
 
@@ -278,11 +278,15 @@ Hovering over a troop changes status text to "Select [Creature Name]". Clicking 
 
 Clicking on a selected troop opens [Troop Details Window](Troop-Details-Window).
 
+#### Dismissing Troop
+
+Hero's army must have at least one troop. Troop dismissal is not available when viewing details for the only troop in the army.
+
 ### Moving Troop
 
 [[/assets/ui/hero-window/army/move-troop-screenshot.jpg]]
 
-Hovering over an empty slot, while a troop is selected, changes status text to "Move [Creature Name]".
+Hovering over an empty slot, while a troop is selected, changes status text to "Move [Creature Name]". Clicking on empty slot moves troop to that slot.
 
 ### Exchanging Troops
 
@@ -359,3 +363,7 @@ Opens a prompt to dismiss the hero. Confirming closes the window and dismisses t
 [[/assets/ui/hero-window/exit/enabled.png]] [[/assets/ui/hero-window/exit/disabled.png]]
 
 Closes the window. Hovering changes status text to "Exit Hero Screen".
+
+## Viewing Only
+
+[TODO: describe]
