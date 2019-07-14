@@ -51,32 +51,32 @@ Available using **D** key.
 
 [[/assets/ui/adventure-options-window/full-mobility-prompt-screenshot.jpg]]
 
-| Type | Text                                                           |
-| ---- | -------------------------------------------------------------- |
+| Type |                              Text                              |
+| ---- | :------------------------------------------------------------: |
 | Okay | Digging for artifacts requires a full day, try again tomorrow. |
 
 ### Clear Grounds Prompt
 
 [[/assets/ui/adventure-options-window/full-mobility-prompt-screenshot.jpg]]
 
-| Type | Text                            |
-| ---- | ------------------------------- |
+| Type |              Text               |
+| ---- | :-----------------------------: |
 | Okay | Try searching on clear grounds. |
 
 ### Nothing Found Prompt
 
 [[/assets/ui/adventure-options-window/nothing-found-prompt-screenshot.jpg]]
 
-| Type | Text                                 |
-| ---- | ------------------------------------ |
+| Type |                 Text                 |
+| ---- | :----------------------------------: |
 | Okay | Nothing here.<br/>Where could it be? |
 
 ### Congratulations Prompt
 
 [[/assets/ui/adventure-options-window/congratulations-prompt-screenshot.jpg]]
 
-| Type | Text                                                                                            |
-| ---- | ----------------------------------------------------------------------------------------------- |
+| Type |                                              Text                                               |
+| ---- | :---------------------------------------------------------------------------------------------: |
 | Okay | Congratulations! After spending many hours digging here, you have uncovered the [Artifact Name] |
 
 ## Okay
