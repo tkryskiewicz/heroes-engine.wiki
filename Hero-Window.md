@@ -366,4 +366,4 @@ Closes the window. Hovering changes status text to "Exit Hero Screen".
 
 ## Viewing Only
 
-[TODO: describe]
+It's possible to open this window for viewing only. When doing so, the hero dismissal is unavailable and troops can't be moved between slots (clicking on an empty slot does nothing and clicking on a troop will always make it selected).
