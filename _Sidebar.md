@@ -32,6 +32,8 @@
 
 [Campaign Scenario Info Window](Campaign-Scenario-Info-Window)
 
+[Congratulations Window](Congratulations-Window)
+
 [Credits Window](Credits-Window)
 
 [Game Options Window](Game-Options-Window)

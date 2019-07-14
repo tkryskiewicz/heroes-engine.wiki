@@ -2,9 +2,9 @@
 
 [[/assets/ui/congratulations-window/screenshot.jpg]]
 
-Shows a summary of a completed scenario.
+Summarizes the completed scenario.
 
-Available after completing a scenario (either campaign or standard).
+Available after completing a scenario.
 
 ## Background
 
@@ -28,7 +28,7 @@ Displays after completing a campaign scenario. Clicking anywhere or pressing any
 
 [[/assets/ui/congratulations-window/standard-screenshot.jpg]]
 
-Displays after completing a standard scenario. Displays information about received score. If the score is high enough, the high score name prompt is displayed and after confirming goes to the [High Scores Window](High-Scores-Window), otherwise goes to the main menu.
+Displays after completing a standard scenario. Shows information about received score. If the score is high enough, the high score name prompt is displayed and after confirming goes to the [High Scores Window](High-Scores-Window), otherwise goes to the main menu.
 
 |                                                                                     Text                                                                                     |
 | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
