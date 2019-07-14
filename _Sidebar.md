@@ -59,3 +59,5 @@
 [New Game Window](New-Game-Window)
 
 [Thieves' Guild Window](Thieves'-Guild-Window)
+
+[Main Menu](Main-Menu)

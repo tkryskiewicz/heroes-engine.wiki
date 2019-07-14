@@ -14,7 +14,7 @@ Available after completing a scenario.
 
 [[/assets/ui/congratulations-window/campaign-screenshot.jpg]]
 
-Displays after completing a campaign scenario. Clicking anywhere or pressing any key opens the start next scenario prompt. Confirming starts the next scenario, cancelling goes to the main menu.
+Displays after completing a campaign scenario. Clicking anywhere or pressing any key opens the start next scenario prompt. Confirming starts the next scenario, cancelling goes to the [Main Menu](Main-Menu).
 
 ### Start Next Scenario Prompt
 
@@ -28,7 +28,7 @@ Displays after completing a campaign scenario. Clicking anywhere or pressing any
 
 [[/assets/ui/congratulations-window/standard-screenshot.jpg]]
 
-Displays after completing a standard scenario. Shows information about received score. If the score is high enough, the high score name prompt is displayed and after confirming goes to the [High Scores Window](High-Scores-Window), otherwise goes to the main menu.
+Displays after completing a standard scenario. Shows information about received score. If the score is high enough, the high score name prompt is displayed and after confirming goes to the [High Scores Window](High-Scores-Window), otherwise goes to the [Main Menu](Main-Menu).
 
 |                                                                                     Text                                                                                     |
 | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |

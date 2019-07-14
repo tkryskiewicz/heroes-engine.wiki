@@ -50,4 +50,4 @@ Changes high scores game type to campaign.
 
 [[/assets/ui/high-scores-window/exit/enabled.png]] [[/assets/ui/high-scores-window/exit/disabled.png]]
 
-Closes window and returns to main menu.
+Closes window and returns to the [Main Menu](Main-Menu).
