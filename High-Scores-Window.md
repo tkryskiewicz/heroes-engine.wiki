@@ -14,12 +14,12 @@ Displays high scores for various game types.
 
 Shows high scores for standard game type.
 
-| Name | Image |
-| - | - |
+| Name   | Image                                        |
+| ------ | -------------------------------------------- |
 | Player | [[/assets/ui/high-scores-window/player.jpg]] |
-| Land | [[/assets/ui/high-scores-window/land.jpg]] |
-| Score | [[/assets/ui/high-scores-window/score.jpg]] |
-| Title | [[/assets/ui/high-scores-window/title.jpg]] |
+| Land   | [[/assets/ui/high-scores-window/land.jpg]]   |
+| Score  | [[/assets/ui/high-scores-window/score.jpg]]  |
+| Title  | [[/assets/ui/high-scores-window/title.jpg]]  |
 
 ## Campaign Game High Scores
 
@@ -27,12 +27,12 @@ Shows high scores for standard game type.
 
 Shows high scores for campaign game type.
 
-| Name | Image |
-| - | - |
+| Name   | Image                                        |
+| ------ | -------------------------------------------- |
 | Player | [[/assets/ui/high-scores-window/player.jpg]] |
 | Leader | [[/assets/ui/high-scores-window/leader.jpg]] |
-| Days | [[/assets/ui/high-scores-window/days.jpg]] |
-| Title | [[/assets/ui/high-scores-window/title.jpg]] |
+| Days   | [[/assets/ui/high-scores-window/days.jpg]]   |
+| Title  | [[/assets/ui/high-scores-window/title.jpg]]  |
 
 ## Standard
 
