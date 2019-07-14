@@ -43,6 +43,6 @@ Closes the window and opens the restart scenario prompt. Confirming restarts cur
 
 [[/assets/ui/campaign-scenario-info-window/restart-scenario-prompt-screenshot.jpg]]
 
-| Type   | Text                                            |
-| ------ | ----------------------------------------------- |
+| Type   |                      Text                       |
+| ------ | :---------------------------------------------: |
 | Yes/No | Are you sure you want to restart this scenario? |
