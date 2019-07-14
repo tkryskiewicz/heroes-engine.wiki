@@ -2,7 +2,7 @@
 
 [[/assets/ui/hero-window/screenshot.jpg]]
 
-Shows information about a hero. Default status text is "Hero Screen".
+Shows hero details. Default status text is "Hero Screen".
 
 Available from:
 - adventure window, by clicking on selected hero,
@@ -18,13 +18,19 @@ Closable using **ESC** key.
 
 ## Title
 
+[[/assets/ui/hero-window/hero-title-screenshot.jpg]]
+
 Displays hero title.
 
 ## Hero Portrait
 
+[[/assets/heroes/lord-kilburn/portrait.jpg]]
+
 Shows hero portrait.
 
 ## Hero Statistics
+
+[[/assets/ui/hero-window/skills/skills-screenshot.jpg]]
 
 Shows various hero statistics. Clicking on any of them opens a prompt with its description.
 
