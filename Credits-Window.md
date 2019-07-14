@@ -4,7 +4,7 @@
 
 Shows a list of people that created the game.
 
-Clicking anywhere or pressing any key closes window and goes to the main menu.
+Clicking anywhere or pressing any key closes window and goes to the [Main Menu](Main-Menu).
 
 ## Background
 
