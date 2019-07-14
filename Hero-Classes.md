@@ -1,5 +1,7 @@
 # Hero Classes
 
+[TODO - describe hero titles]
+
 ## Knight
 
 | Town | Attack Skill | Defense Skill | Spell Power | Knowledge |
