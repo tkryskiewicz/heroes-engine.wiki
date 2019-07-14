@@ -176,7 +176,7 @@ Opens luck details prompt.
 
 ##### Bad Luck
 
-[[/assets/ui/hero-window/luck/bad-luck-screenshot-1.jpg]] [[/assets/ui/hero-window/luck/bad-luck-screenshot-2.jpg]] [[/assets/ui/hero-window/luck/bad-luck-screenshot-3.jpg]]
+NOTE: Although bad luck is not possible in game, assets and texts are still present.
 
 Hovering changes status text to "View Bad Luck Info".
 
@@ -185,8 +185,6 @@ Hovering changes status text to "View Bad Luck Info".
 | [[/assets/ui/hero-window/luck/bad-luck.png]] |
 
 ###### Prompt
-
-[[/assets/ui/hero-window/luck/bad-luck-prompt-screenshot.jpg]]
 
 | Type |                                                                                   Text                                                                                   |
 | ---- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
