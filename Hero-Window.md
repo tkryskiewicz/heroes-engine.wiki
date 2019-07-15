@@ -1,6 +1,6 @@
 # Hero Window
 
-[[/assets/ui/hero-window/screenshot.jpg]]
+![](assets/ui/hero-window/screenshot.jpg)
 
 Shows hero details. Default status text is "Hero Screen".
 
@@ -14,39 +14,39 @@ Closable using **ESC** key.
 
 ## Background
 
-[[/assets/ui/hero-window/background.jpg]]
+![](assets/ui/hero-window/background.jpg)
 
 ## Title
 
-[[/assets/ui/hero-window/hero-title-screenshot.jpg]]
+![](assets/ui/hero-window/hero-title-screenshot.jpg)
 
 Displays hero title.
 
 ## Hero Portrait
 
-[[/assets/heroes/lord-kilburn/portrait.jpg]]
+![](assets/heroes/lord-kilburn/portrait.jpg)
 
 Shows hero portrait.
 
 ## Hero Statistics
 
-[[/assets/ui/hero-window/skills/skills-screenshot.jpg]]
+![](assets/ui/hero-window/skills/skills-screenshot.jpg)
 
 Shows various hero statistics. Clicking on any of them opens a prompt with its description.
 
 ### Attack Skill
 
-[[/assets/ui/hero-window/skills/attack-skill-screenshot.jpg]]
+![](assets/ui/hero-window/skills/attack-skill-screenshot.jpg)
 
 Displays hero's attack skill value. Hovering changes status text to "View Attack Skill Info".
 
 #### Background
 
-[[/assets/ui/hero-window/skills/attack-skill-background.jpg]]
+![](assets/ui/hero-window/skills/attack-skill-background.jpg)
 
-#### Prompt
+#### Attack Skill Details Prompt
 
-[[/assets/ui/hero-window/skills/attack-skill-prompt-screenshot.jpg]]
+![](assets/ui/hero-window/skills/attack-skill-prompt-screenshot.jpg)
 
 | Type |                                           Text                                            |
 | ---- | :---------------------------------------------------------------------------------------: |
@@ -54,17 +54,17 @@ Displays hero's attack skill value. Hovering changes status text to "View Attack
 
 ### Defense Skill
 
-[[/assets/ui/hero-window/skills/defense-skill-screenshot.jpg]]
+![](assets/ui/hero-window/skills/defense-skill-screenshot.jpg)
 
 Displays hero's defense skill value. Hovering changes status text to "View Defense Skill Info".
 
 #### Background
 
-[[/assets/ui/hero-window/skills/defense-skill-background.jpg]]
+![](assets/ui/hero-window/skills/defense-skill-background.jpg)
 
-#### Prompt
+#### Defense Skill Details Prompt
 
-[[/assets/ui/hero-window/skills/defense-skill-prompt-screenshot.jpg]]
+![](assets/ui/hero-window/skills/defense-skill-prompt-screenshot.jpg)
 
 | Type |                                             Text                                             |
 | ---- | :------------------------------------------------------------------------------------------: |
@@ -72,17 +72,17 @@ Displays hero's defense skill value. Hovering changes status text to "View Defen
 
 ### Spell Power
 
-[[/assets/ui/hero-window/skills/spell-power-screenshot.jpg]]
+![](assets/ui/hero-window/skills/spell-power-screenshot.jpg)
 
 Displays hero's spell power value. Hovering changes status text to "View Spell Power Info".
 
 #### Background
 
-[[/assets/ui/hero-window/skills/spell-power-background.jpg]]
+![](assets/ui/hero-window/skills/spell-power-background.jpg)
 
-#### Prompt
+#### Spell Power Details Prompt
 
-[[/assets/ui/hero-window/skills/spell-power-prompt-screenshot.jpg]]
+![](assets/ui/hero-window/skills/spell-power-prompt-screenshot.jpg)
 
 | Type |                                       Text                                       |
 | ---- | :------------------------------------------------------------------------------: |
@@ -90,17 +90,17 @@ Displays hero's spell power value. Hovering changes status text to "View Spell P
 
 ### Knowledge
 
-[[/assets/ui/hero-window/skills/knowledge-screenshot.jpg]]
+![](assets/ui/hero-window/skills/knowledge-screenshot.jpg)
 
 Displays hero's knowledge value. Hovering changes status text to "View Knowledge Info".
 
 #### Background
 
-[[/assets/ui/hero-window/skills/knowledge-background.jpg]]
+![](assets/ui/hero-window/skills/knowledge-background.jpg)
 
-#### Prompt
+#### Knowledge Details Prompt
 
-[[/assets/ui/hero-window/skills/knowledge-prompt-screenshot.jpg]]
+![](assets/ui/hero-window/skills/knowledge-prompt-screenshot.jpg)
 
 | Type |                                          Text                                           |
 | ---- | :-------------------------------------------------------------------------------------: |
@@ -108,7 +108,7 @@ Displays hero's knowledge value. Hovering changes status text to "View Knowledge
 
 ### Additional Characteristics
 
-[[/assets/ui/hero-window/additional-characteristics-screenshot.jpg]]
+![](assets/ui/hero-window/additional-characteristics-screenshot.jpg)
 
 Hovering changes status text to "Additional hero characteristics".
 
@@ -118,17 +118,17 @@ Opens morale details prompt.
 
 ##### Bad Morale
 
-[[/assets/ui/hero-window/morale/bad-morale-screenshot-1.jpg]] [[/assets/ui/hero-window/morale/bad-morale-screenshot-2.jpg]] [[/assets/ui/hero-window/morale/bad-morale-screenshot-3.jpg]]
+![](assets/ui/hero-window/morale/bad-morale-screenshot-1.jpg) ![](assets/ui/hero-window/morale/bad-morale-screenshot-2.jpg) ![](assets/ui/hero-window/morale/bad-morale-screenshot-3.jpg)
 
 Hovering changes status text to "View Bad Morale Info".
 
 | Image                                            |
 | ------------------------------------------------ |
-| [[/assets/ui/hero-window/morale/bad-morale.png]] |
+| ![](assets/ui/hero-window/morale/bad-morale.png) |
 
-###### Prompt
+###### Bad Morale Details Prompt
 
-[[/assets/ui/hero-window/morale/bad-morale-prompt-screenshot.jpg]]
+![](assets/ui/hero-window/morale/bad-morale-prompt-screenshot.jpg)
 
 | Type |                                                                Text                                                                 |
 | ---- | :---------------------------------------------------------------------------------------------------------------------------------: |
@@ -136,17 +136,17 @@ Hovering changes status text to "View Bad Morale Info".
 
 ##### Neutral Morale
 
-[[/assets/ui/hero-window/morale/neutral-morale-screenshot.jpg]]
+![](assets/ui/hero-window/morale/neutral-morale-screenshot.jpg)
 
 Hovering changes status text to "View Neutral Morale Info".
 
 | Image                                                |
 | ---------------------------------------------------- |
-| [[/assets/ui/hero-window/morale/neutral-morale.png]] |
+| ![](assets/ui/hero-window/morale/neutral-morale.png) |
 
-###### Prompt
+###### Neutral Morale Details Prompt
 
-[[/assets/ui/hero-window/morale/neutral-morale-prompt-screenshot.jpg]]
+![](assets/ui/hero-window/morale/neutral-morale-prompt-screenshot.jpg)
 
 | Type |                                                                                Text                                                                                |
 | ---- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------: |
@@ -154,17 +154,17 @@ Hovering changes status text to "View Neutral Morale Info".
 
 ##### Good Morale
 
-[[/assets/ui/hero-window/morale/good-morale-screenshot-1.jpg]] [[/assets/ui/hero-window/morale/good-morale-screenshot-2.jpg]] [[/assets/ui/hero-window/morale/good-morale-screenshot-3.jpg]]
+![](assets/ui/hero-window/morale/good-morale-screenshot-1.jpg) ![](assets/ui/hero-window/morale/good-morale-screenshot-2.jpg) ![](assets/ui/hero-window/morale/good-morale-screenshot-3.jpg)
 
 Hovering changes status text to "View Good Morale Info".
 
 | Image                                             |
 | ------------------------------------------------- |
-| [[/assets/ui/hero-window/morale/good-morale.png]] |
+| ![](assets/ui/hero-window/morale/good-morale.png) |
 
-###### Prompt
+###### Good Morale Details Prompt
 
-[[/assets/ui/hero-window/morale/good-morale-prompt-screenshot.jpg]]
+![](assets/ui/hero-window/morale/good-morale-prompt-screenshot.jpg)
 
 | Type |                                                                   Text                                                                   |
 | ---- | :--------------------------------------------------------------------------------------------------------------------------------------: |
@@ -182,9 +182,9 @@ Hovering changes status text to "View Bad Luck Info".
 
 | Image                                        |
 | -------------------------------------------- |
-| [[/assets/ui/hero-window/luck/bad-luck.png]] |
+| ![](assets/ui/hero-window/luck/bad-luck.png) |
 
-###### Prompt
+###### Bad Luck Details Prompt
 
 | Type |                                                                                   Text                                                                                   |
 | ---- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
@@ -192,17 +192,17 @@ Hovering changes status text to "View Bad Luck Info".
 
 ##### Neutral Luck
 
-[[/assets/ui/hero-window/luck/neutral-luck-screenshot.jpg]]
+![](assets/ui/hero-window/luck/neutral-luck-screenshot.jpg)
 
 Hovering changes status text to "View Neutral Luck Info".
 
 | Image                                            |
 | ------------------------------------------------ |
-| [[/assets/ui/hero-window/luck/neutral-luck.png]] |
+| ![](assets/ui/hero-window/luck/neutral-luck.png) |
 
-###### Prompt
+###### Neutral Luck Details Prompt
 
-[[/assets/ui/hero-window/luck/neutral-luck-prompt-screenshot.jpg]]
+![](assets/ui/hero-window/luck/neutral-luck-prompt-screenshot.jpg)
 
 | Type |                                                                         Text                                                                         |
 | ---- | :--------------------------------------------------------------------------------------------------------------------------------------------------: |
@@ -210,17 +210,17 @@ Hovering changes status text to "View Neutral Luck Info".
 
 ##### Good Luck
 
-[[/assets/ui/hero-window/luck/good-luck-screenshot-1.jpg]] [[/assets/ui/hero-window/luck/good-luck-screenshot-2.jpg]] [[/assets/ui/hero-window/luck/good-luck-screenshot-3.jpg]]
+![](assets/ui/hero-window/luck/good-luck-screenshot-1.jpg) ![](assets/ui/hero-window/luck/good-luck-screenshot-2.jpg) ![](assets/ui/hero-window/luck/good-luck-screenshot-3.jpg)
 
 Hovering changes status text to "View Good Luck Info".
 
 | Image                                         |
 | --------------------------------------------- |
-| [[/assets/ui/hero-window/luck/good-luck.png]] |
+| ![](assets/ui/hero-window/luck/good-luck.png) |
 
-###### Prompt
+###### Good Luck Details Prompt
 
-[[/assets/ui/hero-window/luck/good-luck-prompt-screenshot.jpg]]
+![](assets/ui/hero-window/luck/good-luck-prompt-screenshot.jpg)
 
 | Type |                                                                             Text                                                                             |
 | ---- | :----------------------------------------------------------------------------------------------------------------------------------------------------------: |
@@ -228,13 +228,13 @@ Hovering changes status text to "View Good Luck Info".
 
 #### Experience
 
-[[/assets/ui/hero-window/experience-screenshot.jpg]]
+![](assets/ui/hero-window/experience-screenshot.jpg)
 
 Opens experience details prompt. Hovering changes status text to "View Experience Info".
 
-##### Prompt
+##### Experience Details Prompt
 
-[[/assets/ui/hero-window/experience-prompt-screenshot.jpg]]
+![](assets/ui/hero-window/experience-prompt-screenshot.jpg)
 
 | Type |                                                     Text                                                      |
 | ---- | :-----------------------------------------------------------------------------------------------------------: |
@@ -246,39 +246,39 @@ Opens [Kingdom Overview Window](Kingdom-Overview-Window). Hovering changes statu
 
 ## Army
 
-[[/assets/ui/hero-window/army/army-screenshot.jpg]]
+![](assets/ui/hero-window/army/army-screenshot.jpg)
 
 Displays hero's army. There are 5 available troop slots total.
 
 ### Empty Slot
 
-[[/assets/ui/hero-window/army/empty-slot-screenshot.jpg]]
+![](assets/ui/hero-window/army/empty-slot-screenshot.jpg)
 
 Hovering changes status text to "Empty".
 
-| Image                                     |
-| ----------------------------------------- |
-| [[/assets/ui/hero-window/army/empty-slot.jpg]] |
+| Image                                          |
+| ---------------------------------------------- |
+| ![](assets/ui/hero-window/army/empty-slot.jpg) |
 
 ### Troop
 
-[[/assets/ui/hero-window/army/troop-screenshot.jpg]]
+![](assets/ui/hero-window/army/troop-screenshot.jpg)
 
 Displays the creature and count of a given troop.
 
 ### Selecting
 
-[[/assets/ui/hero-window/army/select-troop-screenshot.jpg]]
+![](assets/ui/hero-window/army/select-troop-screenshot.jpg)
 
 Hovering over a troop changes status text to "Select [Creature Name]". Clicking selects that troop.
 
 | Selection Image                                     |
 | --------------------------------------------------- |
-| [[/assets/ui/hero-window/army/troop-selection.png]] |
+| ![](assets/ui/hero-window/army/troop-selection.png) |
 
 ### Troop Details
 
-[[/assets/ui/hero-window/army/troop-details-screenshot.jpg]]
+![](assets/ui/hero-window/army/troop-details-screenshot.jpg)
 
 Clicking on a selected troop opens [Troop Details Window](Troop-Details-Window).
 
@@ -288,51 +288,51 @@ Hero's army must have at least one troop. Troop dismissal is not available when 
 
 ### Moving Troop
 
-[[/assets/ui/hero-window/army/move-troop-screenshot.jpg]]
+![](assets/ui/hero-window/army/move-troop-screenshot.jpg)
 
 Hovering over an empty slot, while a troop is selected, changes status text to "Move [Creature Name]". Clicking on empty slot moves troop to that slot.
 
 ### Exchanging Troops
 
-[[/assets/ui/hero-window/army/exchange-troops-screenshot.jpg]]
+![](assets/ui/hero-window/army/exchange-troops-screenshot.jpg)
 
 Hovering over a troop, while another troop is selected, changes status text to "Exchange [Selected Creature Name] with [Creature Name]". Clicking swaps troop slots.
 
 ## Artifacts
 
-[[/assets/ui/hero-window/artifacts/artifacts-screenshot.jpg]]
+![](assets/ui/hero-window/artifacts/artifacts-screenshot.jpg)
 
 Displays artifacts owned by hero. There are 14 slots in total.
 
 | Border Image                                                  |
 | ------------------------------------------------------------- |
-| [[/assets/ui/hero-window/artifacts/artifact-slot-border.png]] |
+| ![](assets/ui/hero-window/artifacts/artifact-slot-border.png) |
 
 ### Empty Slot
 
-[[/assets/ui/hero-window/artifacts/artifact-slot-empty-screenshot.jpg]]
+![](assets/ui/hero-window/artifacts/artifact-slot-empty-screenshot.jpg)
 
 Hovering changes status text to "Empty".
 
 | Image                                                        |
 | ------------------------------------------------------------ |
-| [[/assets/ui/hero-window/artifacts/artifact-slot-empty.jpg]] |
+| ![](assets/ui/hero-window/artifacts/artifact-slot-empty.jpg) |
 
 ### Artifact
 
-[[/assets/ui/hero-window/artifacts/artifact-screenshot.jpg]]
+![](assets/ui/hero-window/artifacts/artifact-screenshot.jpg)
 
 Hovering changes status text to "View [Artifact Name] Info". Clicking opens artifact details prompt.
 
 ### Spell Book
 
-[[/assets/ui/hero-window/artifacts/spell-book-screenshot.jpg]]
+![](assets/ui/hero-window/artifacts/spell-book-screenshot.jpg)
 
 Hovering changes status text to "View Spells". Clicking opens spell book window. If there are no spells in the spell book, no spells prompt opens instead.
 
-#### Prompt
+#### No Spells Prompt
 
-[[/assets/ui/hero-window/artifacts/no-spells-prompt-screenshot.jpg]]
+![](assets/ui/hero-window/artifacts/no-spells-prompt-screenshot.jpg)
 
 | Type |        Text        |
 | ---- | :----------------: |
@@ -340,23 +340,23 @@ Hovering changes status text to "View Spells". Clicking opens spell book window.
 
 ### Ultimate Artifact
 
-[[/assets/ui/hero-window/artifacts/ultimate-artifact-screenshot.jpg]]
+![](assets/ui/hero-window/artifacts/ultimate-artifact-screenshot.jpg)
 
 Ultimate artifacts recieve a special border.
 
 | Border Image                                                           |
 | ---------------------------------------------------------------------- |
-| [[/assets/ui/hero-window/artifacts/artifact-ultimate-slot-border.png]] |
+| ![](assets/ui/hero-window/artifacts/artifact-ultimate-slot-border.png) |
 
 ## Dismiss
 
-[[/assets/ui/hero-window/dismiss/enabled.png]] [[/assets/ui/hero-window/dismiss/disabled.png]]
+![](assets/ui/hero-window/dismiss/enabled.png) ![](assets/ui/hero-window/dismiss/disabled.png)
 
 Opens a prompt to dismiss the hero. Confirming closes the window and dismisses the hero, canceling closes the prompt. Hovering changes status text to "Dismiss [Hero Title]".
 
-### Prompt
+### Dismiss Hero Prompt
 
-[[/assets/ui/hero-window/dismiss-prompt-screenshot.jpg]]
+![](assets/ui/hero-window/dismiss-hero-prompt-screenshot.jpg)
 
 | Type   |                    Text                     |
 | ------ | :-----------------------------------------: |
@@ -364,7 +364,7 @@ Opens a prompt to dismiss the hero. Confirming closes the window and dismisses t
 
 ## Exit
 
-[[/assets/ui/hero-window/exit/enabled.png]] [[/assets/ui/hero-window/exit/disabled.png]]
+![](assets/ui/hero-window/exit/enabled.png) ![](assets/ui/hero-window/exit/disabled.png)
 
 Closes the window. Hovering changes status text to "Exit Hero Screen".
 
