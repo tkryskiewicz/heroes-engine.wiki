@@ -1,6 +1,6 @@
 # Standard Scenario Info Window
 
-[[/assets/ui/standard-scenario-info-window/screenshot.jpg]]
+![](assets/ui/standard-scenario-info-window/screenshot.jpg)
 
 Shows the standard scenario information.
 
@@ -8,7 +8,7 @@ Available from adventure window and game options using **I** key. Closable using
 
 ## Background
 
-[[/assets/ui/standard-scenario-info-window/background.jpg]]
+![](assets/ui/standard-scenario-info-window/background.jpg)
 
 ## Scenario
 
@@ -48,6 +48,6 @@ Scenario description.
 
 ## Okay
 
-[[/assets/ui/standard-scenario-info-window/okay/enabled.png]] [[/assets/ui/standard-scenario-info-window/okay/disabled.png]]
+![](assets/ui/standard-scenario-info-window/okay/enabled.png) ![](assets/ui/standard-scenario-info-window/okay/disabled.png)
 
 Closes the window.

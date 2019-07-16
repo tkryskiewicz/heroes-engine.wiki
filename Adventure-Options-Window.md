@@ -1,6 +1,6 @@
 # Adventure Options Window
 
-[[/assets/ui/adventure-options-window/screenshot.jpg]]
+![](assets/ui/adventure-options-window/screenshot.jpg)
 
 Contains various actions to perform in game.
 
@@ -8,11 +8,11 @@ Closable using **ESC** key.
 
 ## Background
 
-[[/assets/ui/adventure-options-window/background.jpg]]
+![](assets/ui/adventure-options-window/background.jpg)
 
 ## View World
 
-[[/assets/ui/adventure-options-window/view-world/enabled.png]] [[/assets/ui/adventure-options-window/view-world/disabled.png]]
+![](assets/ui/adventure-options-window/view-world/enabled.png) ![](assets/ui/adventure-options-window/view-world/disabled.png)
 
 Displays the detailed world map. 
 
@@ -20,7 +20,7 @@ Available using **V** key.
 
 ## View Puzzle
 
-[[/assets/ui/adventure-options-window/view-puzzle/enabled.png]] [[/assets/ui/adventure-options-window/view-puzzle/disabled.png]]
+![](assets/ui/adventure-options-window/view-puzzle/enabled.png) ![](assets/ui/adventure-options-window/view-puzzle/disabled.png)
 
 Opens the puzzle window. 
 
@@ -28,7 +28,7 @@ Available using **P** key.
 
 ## Cast Spell
 
-[[/assets/ui/adventure-options-window/cast-spell/enabled.png]] [[/assets/ui/adventure-options-window/cast-spell/disabled.png]]
+![](assets/ui/adventure-options-window/cast-spell/enabled.png) ![](assets/ui/adventure-options-window/cast-spell/disabled.png)
 
 Opens the spell book and allows to cast an adventure spell. 
 
@@ -36,7 +36,7 @@ Available using **C** key.
 
 ## Dig/Search
 
-[[/assets/ui/adventure-options-window/dig-search/enabled.png]] [[/assets/ui/adventure-options-window/dig-search/disabled.png]]
+![](assets/ui/adventure-options-window/dig-search/enabled.png) ![](assets/ui/adventure-options-window/dig-search/disabled.png)
 
 Searches at the active heroes position for the ultimate artifact. 
 
@@ -49,7 +49,7 @@ Available using **D** key.
 
 ### Full Mobility Prompt
 
-[[/assets/ui/adventure-options-window/full-mobility-prompt-screenshot.jpg]]
+![](assets/ui/adventure-options-window/full-mobility-prompt-screenshot.jpg)
 
 | Type |                              Text                              |
 | ---- | :------------------------------------------------------------: |
@@ -57,7 +57,7 @@ Available using **D** key.
 
 ### Clear Grounds Prompt
 
-[[/assets/ui/adventure-options-window/full-mobility-prompt-screenshot.jpg]]
+![](assets/ui/adventure-options-window/full-mobility-prompt-screenshot.jpg)
 
 | Type |              Text               |
 | ---- | :-----------------------------: |
@@ -65,7 +65,7 @@ Available using **D** key.
 
 ### Nothing Found Prompt
 
-[[/assets/ui/adventure-options-window/nothing-found-prompt-screenshot.jpg]]
+![](assets/ui/adventure-options-window/nothing-found-prompt-screenshot.jpg)
 
 | Type |                 Text                 |
 | ---- | :----------------------------------: |
@@ -73,7 +73,7 @@ Available using **D** key.
 
 ### Congratulations Prompt
 
-[[/assets/ui/adventure-options-window/congratulations-prompt-screenshot.jpg]]
+![](assets/ui/adventure-options-window/congratulations-prompt-screenshot.jpg)
 
 | Type |                                              Text                                               |
 | ---- | :---------------------------------------------------------------------------------------------: |
@@ -81,6 +81,6 @@ Available using **D** key.
 
 ## Okay
 
-[[/assets/ui/adventure-options-window/okay/enabled.png]] [[/assets/ui/adventure-options-window/okay/disabled.png]]
+![](assets/ui/adventure-options-window/okay/enabled.png) ![](assets/ui/adventure-options-window/okay/disabled.png)
 
 Closes the window.

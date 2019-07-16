@@ -1,6 +1,6 @@
 # Congratulations Window
 
-[[/assets/ui/congratulations-window/screenshot.jpg]]
+![](assets/ui/congratulations-window/screenshot.jpg)
 
 Summarizes the completed scenario.
 
@@ -8,25 +8,25 @@ Available after completing a scenario.
 
 ## Background
 
-[[/assets/ui/congratulations-window/background.jpg]]
+![](assets/ui/congratulations-window/background.jpg)
 
-## Campaign Scenario
+## Campaign Scenario Congratulations
 
-[[/assets/ui/congratulations-window/campaign-screenshot.jpg]]
+![](assets/ui/congratulations-window/campaign-scenario-congratulations-screenshot.jpg)
 
 Displays after completing a campaign scenario. Clicking anywhere or pressing any key opens the start next scenario prompt. Confirming starts the next scenario, cancelling goes to the [Main Menu](Main-Menu).
 
 ### Start Next Scenario Prompt
 
-[[/assets/ui/congratulations-window/start-next-scenario-prompt-screenshot.jpg]]
+![](assets/ui/congratulations-window/start-next-scenario-prompt-screenshot.jpg)
 
 | Type   |                                          Text                                           |
 | ------ | :-------------------------------------------------------------------------------------: |
-| Yes/No | Your campaign has been saved as [Save Name]. Would you like to start the next scenario? |
+| Yes/No | Your campaign has been saved as [File Name]. Would you like to start the next scenario? |
 
-## Standard Scenario
+## Standard Scenario Congratulations
 
-[[/assets/ui/congratulations-window/standard-screenshot.jpg]]
+![](assets/ui/congratulations-window/standard-scenario-congratulations-screenshot.jpg)
 
 Displays after completing a standard scenario. Shows information about received score. If the score is high enough, the high score name prompt is displayed and after confirming goes to the [High Scores Window](High-Scores-Window), otherwise goes to the [Main Menu](Main-Menu).
 
@@ -36,7 +36,7 @@ Displays after completing a standard scenario. Shows information about received 
 
 ### High Score Name Prompt
 
-[[/assets/ui/congratulations-window/high-score-name-prompt-screenshot.jpg]]
+![](assets/ui/congratulations-window/high-score-name-prompt-screenshot.jpg)
 
 The entered name can be empty or a maximum of 23 characters.
 
