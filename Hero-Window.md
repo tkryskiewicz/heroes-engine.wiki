@@ -266,7 +266,7 @@ Hovering changes status text to "Empty".
 
 Displays the creature and count of a given troop.
 
-### Selecting
+### Selecting Troop
 
 ![](assets/ui/hero-window/army/select-troop-screenshot.jpg)
 
