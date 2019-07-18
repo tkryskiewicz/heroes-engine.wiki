@@ -102,6 +102,84 @@ If **SHIFT** key is pressed when moving or exchanging troops opens redistribute 
 
 ## Artifacts
 
+![](assets/ui/hero-trading-window/artifacts/artifacts-screenshot.jpg)
+
+Displays artifacts owned by both heroes.
+
+### Empty Slot
+
+![](assets/ui/hero-trading-window/artifacts/empty-slot-screenshot.jpg)
+
+An empty artifact slot.
+
+| Image                                                       |
+| ----------------------------------------------------------- |
+| ![](assets/ui/hero-trading-window/artifacts/empty-slot.jpg) |
+
+### Artifact
+
+![](assets/ui/hero-trading-window/artifacts/artifact-screenshot.jpg)
+
+Displays an artifact.
+
+### Selecting Artifact
+
+![](assets/ui/hero-trading-window/artifacts/select-artifact-screenshot.jpg)
+
+![](assets/ui/hero-trading-window/artifacts/selected-artifact-screenshot.jpg)
+
+Clicking on an artifact selects it. Clicking on a non-tradable artifact opens item not tradable prompt.
+
+### Artifact Details
+
+![](assets/ui/hero-trading-window/artifacts/artifact-details-screenshot.jpg)
+
+Clicking on a selected artifact opens artifact details prompt.
+
+#### Artifact Details Prompt
+
+![](assets/ui/hero-trading-window/artifacts/artifact-details-prompt-screenshot.jpg)
+
+### Moving Artifact
+
+![](assets/ui/hero-trading-window/artifacts/move-artifact-screenshoot.jpg) 
+
+![](assets/ui/hero-trading-window/artifacts/moved-artifact-screenshot.jpg)
+
+Clicking on an empty slot, while an artifact is selected, moves the artifact to that slot and unselects it.
+
+#### Moving Artifact Between Heroes
+
+![](assets/ui/hero-trading-window/artifacts/move-artifact-heroes-screenshot.jpg) 
+
+![](assets/ui/hero-trading-window/artifacts/moved-artifact-heroes-screenshot.jpg) 
+
+Moving artifacts between heroes is also possible. Same rules apply.
+
+### Exchanging Artifacts
+
+![](assets/ui/hero-trading-window/artifacts/exchange-artifacts-screenshot.jpg)
+
+![](assets/ui/hero-trading-window/artifacts/exchanged-artifacts-screenshot.jpg)
+
+Clicking on an artifact, while another artifact is selected, swaps those artifact slots. Clicking on a non-tradable artifact opens item not tradable prompt.
+
+#### Exchanging Artifacts Between Heroes
+
+![](assets/ui/hero-trading-window/artifacts/exchange-artifacts-heroes-screenshot.jpg)
+
+![](assets/ui/hero-trading-window/artifacts/exchanged-artifacts-heroes-screenshot.jpg)
+
+Exchanging artifacts between heroes is also possible. Same rules apply.
+
+### Item Not Tradable Prompt
+
+![](assets/ui/hero-trading-window/artifacts/item-not-tradable-prompt.jpg)
+
+| Text                       |
+| -------------------------- |
+| This item can't be traded. |
+
 ## Exit
 
 ![](assets/ui/hero-trading-window/exit/enabled.png) ![](assets/ui/hero-trading-window/exit/disabled.png)
