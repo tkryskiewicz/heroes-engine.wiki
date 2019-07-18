@@ -24,7 +24,7 @@ Displays window title.
 
 Clicking opens [Hero Window](Hero-Window) for the selected hero (without the ability to dismiss).
 
-## Army
+## Armies
 
 ![](assets/ui/hero-trading-window/army-screenshot.jpg)
 
@@ -74,7 +74,7 @@ Hero's army must have at least one troop. Troop dismissal is not available when 
 
 ![](assets/ui/hero-trading-window/moved-troop-screenshot.jpg)
 
-Clicking on an empty slot while a troop is selected moves it to that slot. Moving is possible within one army, as well as between both armies.
+Clicking on an empty slot while a troop is selected moves it to that slot and unselects. Moving is possible within one army, as well as between both armies.
 
 ### Exchanging Troops
 
@@ -82,7 +82,7 @@ Clicking on an empty slot while a troop is selected moves it to that slot. Movin
 
 ![](assets/ui/hero-trading-window/exchanged-troops-screenshot.jpg)
 
-Clicking on a troop while a different troop is selected swaps those troops slots. Exchanging is possible within one army, as well as between both armies.
+Clicking on a troop while a different troop is selected swaps those troops slots and clears the selection. Exchanging is possible within one army, as well as between both armies.
 
 ### Redistributing Troops
 
@@ -95,6 +95,8 @@ If **SHIFT** key is pressed when moving or exchanging troops opens redistribute 
 #### Redistribute Troops Prompt
 
 ![](assets/ui/hero-trading-window/redistribute-troops-prompt-screenshot.jpg)
+
+Maximum possible count is redistributed troop count or, when redistributing heroes only troop, troop count - 1. 
 
 | Type        |                                                 Text                                                  |
 | ----------- | :---------------------------------------------------------------------------------------------------: |
@@ -162,7 +164,7 @@ Moving artifacts between heroes is also possible. Same rules apply.
 
 ![](assets/ui/hero-trading-window/artifacts/exchanged-artifacts-screenshot.jpg)
 
-Clicking on an artifact, while another artifact is selected, swaps those artifact slots. Clicking on a non-tradable artifact opens item not tradable prompt.
+Clicking on an artifact, while another artifact is selected, swaps those artifacts slots. Clicking on a non-tradable artifact opens item not tradable prompt.
 
 #### Exchanging Artifacts Between Heroes
 
