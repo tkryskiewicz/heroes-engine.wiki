@@ -73,3 +73,7 @@
 [File Selector Window](File-Selector-Window)
 
 [Locators](Locators)
+
+[Main Screen](Main-Screen)
+
+[Game Type Menu](Game-Type-Menu)
