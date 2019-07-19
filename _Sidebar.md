@@ -38,6 +38,8 @@
 
 [Game Options Window](Game-Options-Window)
 
+[Game Type Menu](Game-Type-Menu)
+
 [Hero Trading Window](Hero-Trading-Window)
 
 [Hero Window](Hero-Window)
@@ -76,4 +78,6 @@
 
 [Main Screen](Main-Screen)
 
-[Game Type Menu](Game-Type-Menu)
+[Campaign Menu](Campaign-Menu)
+
+[Multi-Player Game Menu](Multi-Player-Game-Menu)
