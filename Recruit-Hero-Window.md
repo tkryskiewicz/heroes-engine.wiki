@@ -8,7 +8,7 @@ A modal window that allows to check the details and recruit one of two heroes, s
 
 ![](assets/heroes/ambrose/portrait.jpg) ![](assets/heroes/troyan/portrait.jpg)
 
-Opens the [Hero Window](Hero-Window) for the selected hero (for viewing only).
+Opens [Hero Window](Hero-Window) for the selected hero (for viewing only).
 
 ## Recruit
 
