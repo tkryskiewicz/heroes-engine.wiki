@@ -5,8 +5,8 @@
 Shows hero details. Default status text is "Hero Screen".
 
 Available from:
-- adventure window, by clicking on selected hero,
-- hero locators, by clicking on selected hero,
+- [Adventure Window](Adventure-Window), by clicking on selected hero,
+- [Locators](Locators), by clicking on selected hero,
 - [Hero Trading Window](Hero-Trading-Window), by clicking on hero portrait,
 - [Recruit Hero Window](Recruit-Hero-Window), by clicking on hero portrait (for viewing only).
 
@@ -328,7 +328,7 @@ Hovering changes status text to "View [Artifact Name] Info". Clicking opens arti
 
 ![](assets/ui/hero-window/artifacts/spell-book-screenshot.jpg)
 
-Hovering changes status text to "View Spells". Clicking opens spell book window. If there are no spells in the spell book, no spells prompt opens instead.
+Hovering changes status text to "View Spells". Clicking opens [Spell Book Window](Spell-Book-Window). If there are no spells in the spell book, no spells prompt opens instead.
 
 #### No Spells Prompt
 
