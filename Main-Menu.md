@@ -26,6 +26,8 @@ Clicking opens [High Scores Window](High-Scores-Window).
 
 ## View Credits
 
+![](assets/ui/main-menu/view-credits/enabled.png) ![](assets/ui/main-menu/view-credits/disabled.png)
+
 Clicking opens [Credits Window](Credits-Window).
 
 ## Quit

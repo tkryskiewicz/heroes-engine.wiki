@@ -44,6 +44,8 @@
 
 [Hero Window](Hero-Window)
 
+[Main Menu](Main-Menu)
+
 [Recruit Hero Window](Recruit-Hero-Window)
 
 [Standard Scenario Info Window](Standard-Scenario-Info-Window)
@@ -61,8 +63,6 @@
 [New Game Window](New-Game-Window)
 
 [Thieves' Guild Window](Thieves'-Guild-Window)
-
-[Main Menu](Main-Menu)
 
 [Spell Book Window](Spell-Book-Window)
 
