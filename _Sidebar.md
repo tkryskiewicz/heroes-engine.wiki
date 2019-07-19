@@ -61,3 +61,9 @@
 [Thieves' Guild Window](Thieves'-Guild-Window)
 
 [Main Menu](Main-Menu)
+
+[Spell Book Window](Spell-Book-Window)
+
+[Puzzle Window](Puzzle-Window)
+
+[World Map Window](World-Map-Window)

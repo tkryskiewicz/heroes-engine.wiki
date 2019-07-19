@@ -14,7 +14,7 @@ Closable using **ESC** key.
 
 ![](assets/ui/adventure-options-window/view-world/enabled.png) ![](assets/ui/adventure-options-window/view-world/disabled.png)
 
-Displays the detailed world map. 
+Displays the detailed [World Map Window](World-Map-Window).
 
 Available using **V** key.
 
@@ -22,7 +22,7 @@ Available using **V** key.
 
 ![](assets/ui/adventure-options-window/view-puzzle/enabled.png) ![](assets/ui/adventure-options-window/view-puzzle/disabled.png)
 
-Opens the puzzle window. 
+Opens [Puzzle Window](Puzzle-Window).
 
 Available using **P** key.
 
@@ -30,7 +30,7 @@ Available using **P** key.
 
 ![](assets/ui/adventure-options-window/cast-spell/enabled.png) ![](assets/ui/adventure-options-window/cast-spell/disabled.png)
 
-Opens the spell book and allows to cast an adventure spell. 
+Opens [Spell Book Window](Spell-Book-Window) and allows to cast an adventure spell.
 
 Available using **C** key.
 
@@ -38,7 +38,7 @@ Available using **C** key.
 
 ![](assets/ui/adventure-options-window/dig-search/enabled.png) ![](assets/ui/adventure-options-window/dig-search/disabled.png)
 
-Searches at the active heroes position for the ultimate artifact. 
+Searches at the active heroes position for the ultimate artifact.
 
 * If heroes mobility is not full, then the full mobility prompt is displayed,
 * If hero is not on clear grounds (no map objects), then the clear grounds prompt is displayed,
