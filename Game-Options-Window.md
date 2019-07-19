@@ -4,7 +4,7 @@
 
 Contains various game options. Changes are automatically applied and saved.
 
-Available from adventure window using **G** key. Closable using **ESC** key.
+Available from [Adventure Window](Adventure-Window) using **G** key. Closable using **ESC** key.
 
 ## Background
 
@@ -42,7 +42,7 @@ Opens a prompt to confirm loading a game. Confirming goes to the load game menu,
 
 ![](assets/ui/game-options-window/save-game/enabled.png) ![](assets/ui/game-options-window/save-game/disabled.png)
 
-Closes window and opens the file selector window.
+Closes window and opens the [File Selector Window](File-Selector-Window).
 
 ## Quit
 
@@ -127,4 +127,4 @@ Closes window.
 
 ![](assets/ui/game-options-window/info/enabled.png) ![](assets/ui/game-options-window/info/disabled.png)
 
-Closes the window and opens scenario information.
+Closes the window and opens scenario information (either [Campaign Scenario Info Window](Campaign-Scenario-Info-Window) or [Standard Scenario Info Window](Standard-Scenario-Info-Window), depending on game type).

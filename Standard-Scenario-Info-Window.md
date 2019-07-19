@@ -4,7 +4,7 @@
 
 Shows the standard scenario information.
 
-Available from adventure window and game options using **I** key. Closable using **ENTER/RETURN** key.
+Available from [Adventure Window](Adventure-Window) and [Game Options Window](Game-Options-Window) using **I** key. Closable using **ENTER/RETURN** key.
 
 ## Background
 
