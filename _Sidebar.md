@@ -26,6 +26,8 @@
 
 [Map Objects](Map-Objects)
 
+[Scores](Scores)
+
 ## UI
 
 [Adventure Options Window](Adventure-Options-Window)
@@ -44,6 +46,8 @@
 
 [Hero Window](Hero-Window)
 
+[High Scores Window](High-Scores-Window)
+
 [Main Menu](Main-Menu)
 
 [Main Window](Main-Window)
@@ -59,8 +63,6 @@
 [Kingdom Overview Window](Kingdom-Overview-Window)
 
 [Status Window](Status-Window)
-
-[High Scores Window](High-Scores-Window)
 
 [New Game Window](New-Game-Window)
 
