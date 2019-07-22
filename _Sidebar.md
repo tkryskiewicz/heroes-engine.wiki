@@ -46,6 +46,8 @@
 
 [Main Menu](Main-Menu)
 
+[Main Window](Main-Window)
+
 [Recruit Hero Window](Recruit-Hero-Window)
 
 [Standard Scenario Info Window](Standard-Scenario-Info-Window)
@@ -75,8 +77,6 @@
 [File Selector Window](File-Selector-Window)
 
 [Locators](Locators)
-
-[Main Screen](Main-Screen)
 
 [Campaign Menu](Campaign-Menu)
 

@@ -4,7 +4,7 @@
 
 The main game menu.
 
-Available from [Main Screen](Main-Screen).
+Available from [Main Window](Main-Window).
 
 ## New Game
 
