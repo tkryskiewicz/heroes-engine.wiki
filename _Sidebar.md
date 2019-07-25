@@ -2,6 +2,8 @@
 
 [Glossary](Glossary)
 
+[Trivia](Trivia)
+
 ## Data
 
 [Terrains](Terrains)
@@ -53,6 +55,8 @@
 [Main Window](Main-Window)
 
 [Recruit Hero Window](Recruit-Hero-Window)
+
+[Recruit Troop Window](Recruit-Troop-Window)
 
 [Standard Scenario Info Window](Standard-Scenario-Info-Window)
 
