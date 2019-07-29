@@ -50,6 +50,8 @@
 
 [High Scores Window](High-Scores-Window)
 
+[Kingdom Overview Window](Kingdom-Overview-Window)
+
 [Main Menu](Main-Menu)
 
 [Main Window](Main-Window)
@@ -63,8 +65,6 @@
 ---
 
 [Town Window](Town-Window)
-
-[Kingdom Overview Window](Kingdom-Overview-Window)
 
 [Status Window](Status-Window)
 
