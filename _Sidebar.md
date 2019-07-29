@@ -34,6 +34,8 @@
 
 [Adventure Options Window](Adventure-Options-Window)
 
+[Campaign Menu](Campaign-Menu)
+
 [Campaign Scenario Info Window](Campaign-Scenario-Info-Window)
 
 [Congratulations Window](Congratulations-Window)
@@ -83,7 +85,5 @@
 [File Selector Window](File-Selector-Window)
 
 [Locators](Locators)
-
-[Campaign Menu](Campaign-Menu)
 
 [Multi-Player Game Menu](Multi-Player-Game-Menu)
