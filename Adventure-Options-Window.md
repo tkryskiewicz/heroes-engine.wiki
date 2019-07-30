@@ -4,6 +4,10 @@
 
 Contains various actions to perform in game.
 
+Available from:
+- [Adventure Buttons](Adventure-Buttons) by clicking on adventure options,
+- [Adventure Window](Adventure-Window) using **A** key.
+
 Closable using **ESC** key.
 
 ## Background

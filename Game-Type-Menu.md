@@ -5,8 +5,8 @@
 Allows to select a game type.
 
 Available from:
-- [Main Menu](Main-Menu) by clicking new game,
-- [Main Menu](Main-Menu) by clicking load game.
+- [Main Menu](Main-Menu) by clicking on new game,
+- [Main Menu](Main-Menu) by clicking on load game.
 
 ## Standard Game
 

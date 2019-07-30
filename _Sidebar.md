@@ -32,6 +32,8 @@
 
 ## UI
 
+[Adventure Buttons](Adventure-Buttons)
+
 [Adventure Options Window](Adventure-Options-Window)
 
 [Campaign Menu](Campaign-Menu)

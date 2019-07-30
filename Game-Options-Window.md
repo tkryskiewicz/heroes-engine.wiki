@@ -4,7 +4,11 @@
 
 Contains various game options. Changes are automatically applied and saved.
 
-Available from [Adventure Window](Adventure-Window) using **G** key. Closable using **ESC** key.
+Available from:
+- [Adventure Buttons](Adventure-Buttons) by clicking on kingdom overview,
+- [Adventure Window](Adventure-Window) using **G** key.
+
+Closable using **ESC** key.
 
 ## Background
 
