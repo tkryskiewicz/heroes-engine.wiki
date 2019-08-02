@@ -64,6 +64,8 @@
 
 [Recruit Troop Window](Recruit-Troop-Window)
 
+[Spell Book Window](Spell-Book-Window)
+
 [Standard Scenario Info Window](Standard-Scenario-Info-Window)
 
 ---
@@ -76,8 +78,6 @@
 
 [Thieves' Guild Window](Thieves'-Guild-Window)
 
-[Spell Book Window](Spell-Book-Window)
-
 [Puzzle Window](Puzzle-Window)
 
 [World Map Window](World-Map-Window)
@@ -89,3 +89,5 @@
 [Locators](Locators)
 
 [Multi-Player Game Menu](Multi-Player-Game-Menu)
+
+[Hero's Combat Options Window](Heros-Combat-Options-Window)
