@@ -56,6 +56,8 @@
 
 [Kingdom Overview Window](Kingdom-Overview-Window)
 
+[Mage Guild Window](Mage-Guild-Window)
+
 [Main Menu](Main-Menu)
 
 [Main Window](Main-Window)
