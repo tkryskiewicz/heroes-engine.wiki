@@ -62,6 +62,8 @@
 
 [Main Window](Main-Window)
 
+[New Game Window](New-Game-Window)
+
 [Recruit Hero Window](Recruit-Hero-Window)
 
 [Recruit Troop Window](Recruit-Troop-Window)
@@ -75,8 +77,6 @@
 [Town Window](Town-Window)
 
 [Status Window](Status-Window)
-
-[New Game Window](New-Game-Window)
 
 [Thieves' Guild Window](Thieves'-Guild-Window)
 

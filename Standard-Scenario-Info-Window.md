@@ -32,7 +32,7 @@ Whether the king of the hill option was selected or not.
 
 ## Rating
 
-Displays scenario difficulty rating.
+Displays game difficulty rating.
 
 ## Size
 
