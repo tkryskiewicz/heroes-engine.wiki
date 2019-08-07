@@ -44,6 +44,8 @@
 
 [Credits Window](Credits-Window)
 
+[File Selector Window](File-Selector-Window)
+
 [Game Options Window](Game-Options-Window)
 
 [Game Type Menu](Game-Type-Menu)
@@ -85,8 +87,6 @@
 [World Map Window](World-Map-Window)
 
 [Adventure Window](Adventure-Window)
-
-[File Selector Window](File-Selector-Window)
 
 [Locators](Locators)
 

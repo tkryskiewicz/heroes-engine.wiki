@@ -64,7 +64,7 @@ Allows to specify if all computer opponents should align against the player.
 
 ![](assets/ui/new-game-window/scenario-screenshot.jpg)
 
-Opens [File Selector Window](File-Selector-Window) and allows to select a scenario to play.
+Opens [File Selector Window](File-Selector-Window) (load scenario) and allows to select a scenario to play.
 
 ## Difficulty Rating
 

@@ -46,7 +46,15 @@ Opens a prompt to confirm loading a game. Confirming goes to the load game menu,
 
 ![](assets/ui/game-options-window/save-game/enabled.png) ![](assets/ui/game-options-window/save-game/disabled.png)
 
-Closes the window and opens [File Selector Window](File-Selector-Window).
+Closes the window and opens [File Selector Window](File-Selector-Window) (save file). If confirmed, the game saved prompt is displayed.
+
+#### Game Saved Prompt
+
+![](assets/ui/game-options-window/game-saved-prompt-screenshot.jpg)
+
+| Type | Text                     |
+| ---- | ------------------------ |
+| Okay | Game saved successfully. |
 
 ## Quit
 

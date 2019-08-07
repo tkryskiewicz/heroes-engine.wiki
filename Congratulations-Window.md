@@ -20,9 +20,9 @@ Displays after completing a campaign scenario. Clicking anywhere or pressing any
 
 ![](assets/ui/congratulations-window/start-next-scenario-prompt-screenshot.jpg)
 
-| Type   |                                          Text                                           |
-| ------ | :-------------------------------------------------------------------------------------: |
-| Yes/No | Your campaign has been saved as [File Name]. Would you like to start the next scenario? |
+| Type   |                                          Text                                          |
+| ------ | :------------------------------------------------------------------------------------: |
+| Yes/No | Your campaign has been saved as [Filename]. Would you like to start the next scenario? |
 
 ## Standard Scenario Congratulations
 

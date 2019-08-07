@@ -12,7 +12,7 @@ Available from:
 
 ![](assets/ui/game-type-menu/standard-game/enabled.png) ![](assets/ui/game-type-menu/standard-game/disabled.png)
 
-Clicking opens [New Game Window](New-Game-Window) if new game was previously selected or [File Selector Window](File-Selector-Window) if load game was selected.
+Clicking opens [New Game Window](New-Game-Window) if new game was previously selected or [File Selector Window](File-Selector-Window) (load file) if load game was selected.
 
 ## Campaign Game
 
