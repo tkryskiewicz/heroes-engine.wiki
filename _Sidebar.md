@@ -66,6 +66,8 @@
 
 [New Game Window](New-Game-Window)
 
+[Players Menu](Players-Menu)
+
 [Recruit Hero Window](Recruit-Hero-Window)
 
 [Recruit Troop Window](Recruit-Troop-Window)
