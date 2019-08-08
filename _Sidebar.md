@@ -74,6 +74,8 @@
 
 [Standard Scenario Info Window](Standard-Scenario-Info-Window)
 
+[Town Population Window](Town-Population-Window)
+
 ---
 
 [Town Window](Town-Window)
