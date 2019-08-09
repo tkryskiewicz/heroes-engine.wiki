@@ -40,6 +40,8 @@
 
 [Campaign Scenario Info Window](Campaign-Scenario-Info-Window)
 
+[COM Port Menu](COM-Port-Menu)
+
 [Congratulations Window](Congratulations-Window)
 
 [Credits Window](Credits-Window)
