@@ -34,9 +34,17 @@ Available using **P** key.
 
 ![](assets/ui/adventure-options-window/cast-spell/enabled.png) ![](assets/ui/adventure-options-window/cast-spell/disabled.png)
 
-Opens [Spell Book Window](Spell-Book-Window) and allows to cast an adventure spell.
+Closes the window, opens [Spell Book Window](Spell-Book-Window) and allows to cast an adventure spell. If hero doesn't own a spell book or no adventure spells are available, no spells prompt is displayed instead.
 
 Available using **C** key.
+
+### No Spells Prompt
+
+![](assets/ui/adventure-options-window/no-spells-prompt.jpg)
+
+| Type |        Text        |
+| ---- | :----------------: |
+| Okay | No spells to cast. |
 
 ## Dig/Search
 
