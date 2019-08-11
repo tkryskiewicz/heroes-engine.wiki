@@ -46,6 +46,8 @@
 
 [Credits Window](Credits-Window)
 
+[Direct Connect Menu](Direct-Connect-Menu)
+
 [File Selector Window](File-Selector-Window)
 
 [Game Options Window](Game-Options-Window)
@@ -103,5 +105,3 @@
 [Locators](Locators)
 
 [Hero's Combat Options Window](Heros-Combat-Options-Window)
-
-[Direct Connect Menu](Direct-Connect-Menu)
