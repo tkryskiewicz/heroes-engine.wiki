@@ -66,6 +66,8 @@
 
 [Main Window](Main-Window)
 
+[Modem Menu](Modem-Menu)
+
 [Multi-Player Game Menu](Multi-Player-Game-Menu)
 
 [Network Menu](Network-Menu)
@@ -101,7 +103,5 @@
 [Locators](Locators)
 
 [Hero's Combat Options Window](Heros-Combat-Options-Window)
-
-[Modem Menu](Modem-Menu)
 
 [Direct Connect Menu](Direct-Connect-Menu)
