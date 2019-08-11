@@ -2,7 +2,7 @@
 
 ![](assets/ui/hero-window/screenshot.jpg)
 
-Shows hero details. Default status text is "Hero Screen".
+Shows hero details.
 
 Available from:
 - [Adventure Window](Adventure-Window), by clicking on selected hero,
@@ -21,6 +21,12 @@ Closable using **ESC** key.
 ![](assets/ui/hero-window/hero-title-screenshot.jpg)
 
 Displays hero title.
+
+## Status Text
+
+![](assets/ui/hero-window/status-text-screenshot.jpg)
+
+Default value is "Hero Screen".
 
 ## Hero Portrait
 
