@@ -86,13 +86,13 @@
 
 [Standard Scenario Info Window](Standard-Scenario-Info-Window)
 
+[Status Window](Status-Window)
+
 [Town Population Window](Town-Population-Window)
 
 ---
 
 [Town Window](Town-Window)
-
-[Status Window](Status-Window)
 
 [Thieves' Guild Window](Thieves'-Guild-Window)
 
