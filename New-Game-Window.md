@@ -6,7 +6,7 @@ Allows to customize a new single-player game.
 
 Available from [Game Type Menu](Game-Type-Menu) when clicking on standard game, if new game was previously selected.
 
-Confirmable using **ENTER** key and closable using **ESC** key.
+Confirmable using **ENTER/RETURN** key and closable using **ESC** key.
 
 ## Background
 

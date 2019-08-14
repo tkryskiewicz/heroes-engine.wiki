@@ -9,7 +9,7 @@ Available from:
 - [Game Options Window](Game-Options-Window) by clicking on save game (save file),
 - [Game Type Menu](Game-Type-Menu) if load game was previously selected (load file).
 
-Confirmable using **ENTER** key and closable using **ESC** key.
+Confirmable using **ENTER/RETURN** key and closable using **ESC** key.
 
 ## Background
 
