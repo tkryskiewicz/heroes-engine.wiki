@@ -68,6 +68,8 @@
 
 [Main Window](Main-Window)
 
+[Modal Window](Modal-Window)
+
 [Modem Menu](Modem-Menu)
 
 [Multi-Player Game Menu](Multi-Player-Game-Menu)
@@ -105,3 +107,5 @@
 [Locators](Locators)
 
 [Hero's Combat Options Window](Heros-Combat-Options-Window)
+
+[System Buttons](System-Buttons)
