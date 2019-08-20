@@ -20,7 +20,7 @@ Displays some details/description content or prompts user to perform an action. 
 
 ## Prompt
 
-Displays a window with a confirm and/or cancel action represented by [System Buttons](System-Buttons).
+Displays a window with a confirm and/or cancel action represented by [System Button](System-Button).
 
 Confirmable using **ENTER/RETURN** key (yes/okay action) and cancellable using **ESC** key (no/cancel action).
 

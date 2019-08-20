@@ -90,6 +90,8 @@
 
 [Status Window](Status-Window)
 
+[System Button](System-Button)
+
 [Town Population Window](Town-Population-Window)
 
 ---
@@ -107,5 +109,3 @@
 [Locators](Locators)
 
 [Hero's Combat Options Window](Heros-Combat-Options-Window)
-
-[System Buttons](System-Buttons)
