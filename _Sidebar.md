@@ -10,7 +10,7 @@
 
 [Resources](Resources)
 
-[Alignments](Alignments)
+[Player Colors](Player-Colors)
 
 [Skills](Skills)
 

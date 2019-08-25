@@ -30,7 +30,7 @@ Displays the window title and current date.
 
 ![](assets/ui/kingdom-overview-window/banner-screenshot.jpg)
 
-Displays the players alignment banner and titles for summaries.
+Displays the banner for player color and titles for summaries.
 
 ## Summaries
 

@@ -1,6 +1,7 @@
 # Glossary
 
 Alignment (Faction)
+Player Color
 Hero
 Town
 Dwelling

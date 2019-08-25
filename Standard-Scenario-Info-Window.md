@@ -24,7 +24,7 @@ Shows the number of opponents and their intelligence level.
 
 ## Color
 
-Selected player alignment.
+Selected player color.
 
 ## King of the Hill
 
