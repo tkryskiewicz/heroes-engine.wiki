@@ -75,31 +75,31 @@
 
 ### Farm
 
-|        | Image                                                                                                                                      |
-| ------ | ------------------------------------------------------------------------------------------------------------------------------------------ |
-| Town   | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/towns/farm/mapObject/town/large.png]]   |
-| Castle | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/towns/farm/mapObject/castle/large.png]] |
+|        | Image                                             | Small Image                                       |
+| ------ | ------------------------------------------------- | ------------------------------------------------- |
+| Town   | ![](assets/towns/farm/mapObject/town/large.png)   | ![](assets/towns/farm/mapObject/town/small.png)   |
+| Castle | ![](assets/towns/farm/mapObject/castle/large.png) | ![](assets/towns/farm/mapObject/castle/small.png) |
 
 ### Plains
 
-|        | Image                                                                                                                                        |
-| ------ | -------------------------------------------------------------------------------------------------------------------------------------------- |
-| Town   | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/towns/plains/mapObject/town/large.png]]   |
-| Castle | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/towns/plains/mapObject/castle/large.png]] |
+|        | Image                                               | Small Image                                         |
+| ------ | --------------------------------------------------- | --------------------------------------------------- |
+| Town   | ![](assets/towns/plains/mapObject/town/large.png)   | ![](assets/towns/plains/mapObject/town/small.png)   |
+| Castle | ![](assets/towns/plains/mapObject/castle/large.png) | ![](assets/towns/plains/mapObject/castle/small.png) |
 
 ### Forest
 
-|        | Image                                                                                                                                        |
-| ------ | -------------------------------------------------------------------------------------------------------------------------------------------- |
-| Town   | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/towns/forest/mapObject/town/large.png]]   |
-| Castle | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/towns/forest/mapObject/castle/large.png]] |
+|        | Image                                               | Small Image                                         |
+| ------ | --------------------------------------------------- | --------------------------------------------------- |
+| Town   | ![](assets/towns/forest/mapObject/town/large.png)   | ![](assets/towns/forest/mapObject/town/small.png)   |
+| Castle | ![](assets/towns/forest/mapObject/castle/large.png) | ![](assets/towns/forest/mapObject/castle/small.png) |
 
 ### Mountain
 
-|        | Image                                                                                                                                           |
-| ------ | ----------------------------------------------------------------------------------------------------------------------------------------------- |
-| Town   | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/towns/mountains/mapObject/town/large.png]]   |
-| Castle | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/towns/mountains/mapObject/castle/large.png]] |
+|        | Image                                                  | Small Image                                            |
+| ------ | ------------------------------------------------------ | ------------------------------------------------------ |
+| Town   | ![](assets/towns/mountains/mapObject/town/large.png)   | ![](assets/towns/mountains/mapObject/town/small.png)   |
+| Castle | ![](assets/towns/mountains/mapObject/castle/large.png) | ![](assets/towns/mountains/mapObject/castle/small.png) |
 
 ## Mines
 
