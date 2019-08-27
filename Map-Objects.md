@@ -243,103 +243,103 @@
 
 #### Grass
 
-| Image                                                                                                                                    |
-| ---------------------------------------------------------------------------------------------------------------------------------------- |
-| [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/grass-lake/large.png]]     |
-| [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/grass-lake-big/large.png]] |
+| Image                                           | Small Image                                     |
+| ----------------------------------------------- | ----------------------------------------------- |
+| ![](assets/mapObjects/grass-lake/large.png)     | ![](assets/mapObjects/grass-lake/small.png)     |
+| ![](assets/mapObjects/grass-lake-big/large.png) | ![](assets/mapObjects/grass-lake-big/small.png) |
 
 #### Snow
 
-| Image                                                                                                                                     |
-| ----------------------------------------------------------------------------------------------------------------------------------------- |
-| [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/snow-lake-small/large.png]] |
-| [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/snow-lake/large.png]]       |
-| [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/snow-lake-big/large.png]]   |
+| Image                                            | Small Image                                      |
+| ------------------------------------------------ | ------------------------------------------------ |
+| ![](assets/mapObjects/snow-lake-small/large.png) | ![](assets/mapObjects/snow-lake-small/small.png) |
+| ![](assets/mapObjects/snow-lake/large.png)       | ![](assets/mapObjects/snow-lake/small.png)       |
+| ![](assets/mapObjects/snow-lake-big/large.png)   | ![](assets/mapObjects/snow-lake-big/small.png)   |
 
 #### Swamp
 
-| Image                                                                                                                                    |
-| ---------------------------------------------------------------------------------------------------------------------------------------- |
-| [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/swamp-lake/large.png]]     |
-| [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/swamp-lake-big/large.png]] |
+| Image                                           | Small Image                                     |
+| ----------------------------------------------- | ----------------------------------------------- |
+| ![](assets/mapObjects/swamp-lake/large.png)     | ![](assets/mapObjects/swamp-lake/small.png)     |
+| ![](assets/mapObjects/swamp-lake-big/large.png) | ![](assets/mapObjects/swamp-lake-big/small.png) |
 
 #### Dirt
 
-| Image                                                                                                                                   |
-| --------------------------------------------------------------------------------------------------------------------------------------- |
-| [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/dirt-lake/large.png]]     |
-| [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/dirt-lake-big/large.png]] |
+| Image                                          | Small Image                                    |
+| ---------------------------------------------- | ---------------------------------------------- |
+| ![](assets/mapObjects/dirt-lake/large.png)     | ![](assets/mapObjects/dirt-lake/small.png)     |
+| ![](assets/mapObjects/dirt-lake-big/large.png) | ![](assets/mapObjects/dirt-lake-big/small.png) |
 
 ### Grass
 
-| Image                                                                                                                             |
-| --------------------------------------------------------------------------------------------------------------------------------- |
-| [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/grass1/large.png]]  |
-| [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/grass2/large.png]]  |
-| [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/grass3/large.png]]  |
-| [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/grass4/large.png]]  |
-| [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/grass5/large.png]]  |
-| [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/grass6/large.png]]  |
-| [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/grass7/large.png]]  |
-| [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/grass8/large.png]]  |
-| [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/grass9/large.png]]  |
-| [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/grass10/large.png]] |
+| Image                                    | Small Image                              |
+| ---------------------------------------- | ---------------------------------------- |
+| ![](assets/mapObjects/grass1/large.png)  | ![](assets/mapObjects/grass1/small.png)  |
+| ![](assets/mapObjects/grass2/large.png)  | ![](assets/mapObjects/grass2/small.png)  |
+| ![](assets/mapObjects/grass3/large.png)  | ![](assets/mapObjects/grass3/small.png)  |
+| ![](assets/mapObjects/grass4/large.png)  | ![](assets/mapObjects/grass4/small.png)  |
+| ![](assets/mapObjects/grass5/large.png)  | ![](assets/mapObjects/grass5/small.png)  |
+| ![](assets/mapObjects/grass6/large.png)  | ![](assets/mapObjects/grass6/small.png)  |
+| ![](assets/mapObjects/grass7/large.png)  | ![](assets/mapObjects/grass7/small.png)  |
+| ![](assets/mapObjects/grass8/large.png)  | ![](assets/mapObjects/grass8/small.png)  |
+| ![](assets/mapObjects/grass9/large.png)  | ![](assets/mapObjects/grass9/small.png)  |
+| ![](assets/mapObjects/grass10/large.png) | ![](assets/mapObjects/grass10/small.png) |
 
 ### Snow
 
-| Image                                                                                                                           |
-| ------------------------------------------------------------------------------------------------------------------------------- |
-| [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/snow1/large.png]] |
-| [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/snow2/large.png]] |
-| [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/snow3/large.png]] |
+| Image                                  | Small Image                            |
+| -------------------------------------- | -------------------------------------- |
+| ![](assets/mapObjects/snow1/large.png) | ![](assets/mapObjects/snow1/small.png) |
+| ![](assets/mapObjects/snow2/large.png) | ![](assets/mapObjects/snow2/small.png) |
+| ![](assets/mapObjects/snow3/large.png) | ![](assets/mapObjects/snow3/small.png) |
 
 ### Swamp
 
-| Image                                                                                                                            |
-| -------------------------------------------------------------------------------------------------------------------------------- |
-| [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/swamp1/large.png]] |
-| [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/swamp2/large.png]] |
-| [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/swamp3/large.png]] |
-| [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/swamp4/large.png]] |
-| [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/swamp5/large.png]] |
+| Image                                   | Small Image                             |
+| --------------------------------------- | --------------------------------------- |
+| ![](assets/mapObjects/swamp1/large.png) | ![](assets/mapObjects/swamp1/small.png) |
+| ![](assets/mapObjects/swamp2/large.png) | ![](assets/mapObjects/swamp2/small.png) |
+| ![](assets/mapObjects/swamp3/large.png) | ![](assets/mapObjects/swamp3/small.png) |
+| ![](assets/mapObjects/swamp4/large.png) | ![](assets/mapObjects/swamp4/small.png) |
+| ![](assets/mapObjects/swamp5/large.png) | ![](assets/mapObjects/swamp5/small.png) |
 
 ### Lava
 
-| Image                                                                                                                            |
-| -------------------------------------------------------------------------------------------------------------------------------- |
-| [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/lava1/large.png]]  |
-| [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/lava2/large.png]]  |
-| [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/lava3/large.png]]  |
-| [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/lava4/large.png]]  |
-| [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/lava5/large.png]]  |
-| [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/lava6/large.png]]  |
-| [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/lava7/large.png]]  |
-| [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/lava8/large.png]]  |
-| [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/lava9/large.png]]  |
-| [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/lava10/large.png]] |
+| Image                                   | Small Image                             |
+| --------------------------------------- | --------------------------------------- |
+| ![](assets/mapObjects/lava1/large.png)  | ![](assets/mapObjects/lava1/small.png)  |
+| ![](assets/mapObjects/lava2/large.png)  | ![](assets/mapObjects/lava2/small.png)  |
+| ![](assets/mapObjects/lava3/large.png)  | ![](assets/mapObjects/lava3/small.png)  |
+| ![](assets/mapObjects/lava4/large.png)  | ![](assets/mapObjects/lava4/small.png)  |
+| ![](assets/mapObjects/lava5/large.png)  | ![](assets/mapObjects/lava5/small.png)  |
+| ![](assets/mapObjects/lava6/large.png)  | ![](assets/mapObjects/lava6/small.png)  |
+| ![](assets/mapObjects/lava7/large.png)  | ![](assets/mapObjects/lava7/small.png)  |
+| ![](assets/mapObjects/lava8/large.png)  | ![](assets/mapObjects/lava8/small.png)  |
+| ![](assets/mapObjects/lava9/large.png)  | ![](assets/mapObjects/lava9/small.png)  |
+| ![](assets/mapObjects/lava10/large.png) | ![](assets/mapObjects/lava10/small.png) |
 
 ### Desert
 
-| Image                                                                                                                             |
-| --------------------------------------------------------------------------------------------------------------------------------- |
-| [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/desert1/large.png]] |
-| [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/desert2/large.png]] |
-| [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/desert3/large.png]] |
+| Image                                    | Small Image                              |
+| ---------------------------------------- | ---------------------------------------- |
+| ![](assets/mapObjects/desert1/large.png) | ![](assets/mapObjects/desert1/small.png) |
+| ![](assets/mapObjects/desert2/large.png) | ![](assets/mapObjects/desert2/small.png) |
+| ![](assets/mapObjects/desert3/large.png) | ![](assets/mapObjects/desert3/small.png) |
 
 ### Dirt
 
-| Image                                                                                                                            |
-| -------------------------------------------------------------------------------------------------------------------------------- |
-| [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/dirt1/large.png]]  |
-| [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/dirt2/large.png]]  |
-| [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/dirt3/large.png]]  |
-| [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/dirt4/large.png]]  |
-| [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/dirt5/large.png]]  |
-| [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/dirt6/large.png]]  |
-| [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/dirt7/large.png]]  |
-| [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/dirt8/large.png]]  |
-| [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/dirt9/large.png]]  |
-| [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/dirt10/large.png]] |
-| [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/dirt11/large.png]] |
+| Image                                   | Small Image                             |
+| --------------------------------------- | --------------------------------------- |
+| ![](assets/mapObjects/dirt1/large.png)  | ![](assets/mapObjects/dirt1/small.png)  |
+| ![](assets/mapObjects/dirt2/large.png)  | ![](assets/mapObjects/dirt2/small.png)  |
+| ![](assets/mapObjects/dirt3/large.png)  | ![](assets/mapObjects/dirt3/small.png)  |
+| ![](assets/mapObjects/dirt4/large.png)  | ![](assets/mapObjects/dirt4/small.png)  |
+| ![](assets/mapObjects/dirt5/large.png)  | ![](assets/mapObjects/dirt5/small.png)  |
+| ![](assets/mapObjects/dirt6/large.png)  | ![](assets/mapObjects/dirt6/small.png)  |
+| ![](assets/mapObjects/dirt7/large.png)  | ![](assets/mapObjects/dirt7/small.png)  |
+| ![](assets/mapObjects/dirt8/large.png)  | ![](assets/mapObjects/dirt8/small.png)  |
+| ![](assets/mapObjects/dirt9/large.png)  | ![](assets/mapObjects/dirt9/small.png)  |
+| ![](assets/mapObjects/dirt10/large.png) | ![](assets/mapObjects/dirt10/small.png) |
+| ![](assets/mapObjects/dirt11/large.png) | ![](assets/mapObjects/dirt11/small.png) |
 
 ## Other
