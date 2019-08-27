@@ -105,36 +105,38 @@
 
 ### Generic
 
-[[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/mine/grass/large.png]]
+| Image                                                                                                                                                                                                                      | Small Image                                                                                                                                                                                                                |
+| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ![](assets/mapObjects/mine/grass/large.png) ![](assets/mapObjects/mine/snow/large.png) ![](assets/mapObjects/mine/swamp/large.png) ![](assets/mapObjects/mine/desert/large.png) ![](assets/mapObjects/mine/dirt/large.png) | ![](assets/mapObjects/mine/grass/small.png) ![](assets/mapObjects/mine/snow/small.png) ![](assets/mapObjects/mine/swamp/small.png) ![](assets/mapObjects/mine/desert/small.png) ![](assets/mapObjects/mine/dirt/small.png) |
 
-| Name         | Resource | Amount   | Wagon Image                                                                                                                                 |
-| ------------ | -------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
-| Ore Mine     | Ore      | 2/day    | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/resources/ore/mine-wagon/large.png]]     |
-| Sulfur Mine  | Sulfur   | 1/day    | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/resources/sulfur/mine-wagon/large.png]]  |
-| Crystal Mine | Crystal  | 1/day    | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/resources/crystal/mine-wagon/large.png]] |
-| Gem Mine     | Gems     | 1/day    | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/resources/gems/mine-wagon/large.png]]    |
-| Gold Mine    | Gold     | 1000/day | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/resources/gold/mine-wagon/large.png]]    |
+| Name         | Resource | Amount   | Wagon Image                                        | Small Wagon Image                                  |
+| ------------ | -------- | -------- | -------------------------------------------------- | -------------------------------------------------- |
+| Ore Mine     | Ore      | 2/day    | ![](assets/resources/ore/mine-wagon/large.png)     | ![](assets/resources/ore/mine-wagon/small.png)     |
+| Sulfur Mine  | Sulfur   | 1/day    | ![](assets/resources/sulfur/mine-wagon/large.png)  | ![](assets/resources/sulfur/mine-wagon/small.png)  |
+| Crystal Mine | Crystal  | 1/day    | ![](assets/resources/crystal/mine-wagon/large.png) | ![](assets/resources/crystal/mine-wagon/small.png) |
+| Gem Mine     | Gems     | 1/day    | ![](assets/resources/gems/mine-wagon/large.png)    | ![](assets/resources/gems/mine-wagon/small.png)    |
+| Gold Mine    | Gold     | 1000/day | ![](assets/resources/gold/mine-wagon/large.png)    | ![](assets/resources/gold/mine-wagon/small.png)    |
 
 ### Specific
 
-| Name      | Resource | Amount | Image                                                                                                                                     |
-| --------- | -------- | ------ | ----------------------------------------------------------------------------------------------------------------------------------------- |
-| Sawmill   | Wood     | 2/day  | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/sawmill/large.png]]         |
-| Alchemist | Mercury  | 1/day  | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/mapObjects/alchemist/swamp/large.png]] |
+| Name      | Resource | Amount | Image                                                                                                                                              | Small Image                                                                                                                                        |
+| --------- | -------- | ------ | -------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Sawmill   | Wood     | 2/day  | ![](assets/mapObjects/sawmill/large.png)                                                                                                           | ![](assets/mapObjects/sawmill/small.png)                                                                                                           |
+| Alchemist | Mercury  | 1/day  | ![](assets/mapObjects/alchemist/swamp/large.png) ![](assets/mapObjects/alchemist/lava/large.png) ![](assets/mapObjects/alchemist/desert/large.png) | ![](assets/mapObjects/alchemist/swamp/small.png) ![](assets/mapObjects/alchemist/lava/small.png) ![](assets/mapObjects/alchemist/desert/small.png) |
 
 ## Treasures
 
 ### Resources
 
-| Name    | Resource | Amount                   | Image                                                                                                                                      |
-| ------- | -------- | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------ |
-| Wood    | Wood     | 8-16                     | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/resources/wood/mapObject/large.png]]    |
-| Mercury | Mercury  | 3-7                      | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/resources/mercury/mapObject/large.png]] |
-| Ore     | Ore      | 8-16                     | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/resources/ore/mapObject/large.png]]     |
-| Sulfur  | Sulfur   | 3-7                      | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/resources/sulfur/mapObject/large.png]]  |
-| Crystal | Crystal  | 3-7                      | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/resources/crystal/mapObject/large.png]] |
-| Gems    | Gems     | 3-7                      | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/resources/gems/mapObject/large.png]]    |
-| Gold    | Gold     | 600-1000 (6-10 x 100 ??) | [[https://github.com/tkryskiewicz/heroes-engine/blob/master/packages/heroes-homm1-react-app/assets/resources/gold/mapObject/large.png]]    |
+| Name    | Resource | Amount                   | Image                                             | Small Image                                       |
+| ------- | -------- | ------------------------ | ------------------------------------------------- | ------------------------------------------------- |
+| Wood    | Wood     | 8-16                     | ![](assets/resources/wood/mapObject/large.png)    | ![](assets/resources/wood/mapObject/small.png)    |
+| Mercury | Mercury  | 3-7                      | ![](assets/resources/mercury/mapObject/large.png) | ![](assets/resources/mercury/mapObject/small.png) |
+| Ore     | Ore      | 8-16                     | ![](assets/resources/ore/mapObject/large.png)     | ![](assets/resources/ore/mapObject/small.png)     |
+| Sulfur  | Sulfur   | 3-7                      | ![](assets/resources/sulfur/mapObject/large.png)  | ![](assets/resources/sulfur/mapObject/small.png)  |
+| Crystal | Crystal  | 3-7                      | ![](assets/resources/crystal/mapObject/large.png) | ![](assets/resources/crystal/mapObject/small.png) |
+| Gems    | Gems     | 3-7                      | ![](assets/resources/gems/mapObject/large.png)    | ![](assets/resources/gems/mapObject/small.png)    |
+| Gold    | Gold     | 600-1000 (6-10 x 100 ??) | ![](assets/resources/gold/mapObject/large.png)    | ![](assets/resources/gold/mapObject/small.png)    |
 
 ### Other
 
