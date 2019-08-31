@@ -2,37 +2,6 @@
 
 ## Creatures
 
-| Name      | Small Image                                    | Tiny Image                                    |
-| --------- | ---------------------------------------------- | --------------------------------------------- |
-| Peasant   | ![](assets/creatures/peasant/icon-small.png)   | ![](assets/creatures/peasant/icon-tiny.png)   |
-| Archer    | ![](assets/creatures/archer/icon-small.png)    | ![](assets/creatures/archer/icon-tiny.png)    |
-| Pikeman   | ![](assets/creatures/pikeman/icon-small.png)   | ![](assets/creatures/pikeman/icon-tiny.png)   |
-| Swordsman | ![](assets/creatures/swordsman/icon-small.png) | ![](assets/creatures/swordsman/icon-tiny.png) |
-| Cavalry   | ![](assets/creatures/cavalry/icon-small.png)   | ![](assets/creatures/cavalry/icon-tiny.png)   |
-| Paladin   | ![](assets/creatures/paladin/icon-small.png)   | ![](assets/creatures/paladin/icon-tiny.png)   |
-| Goblin    | ![](assets/creatures/goblin/icon-small.png)    | ![](assets/creatures/goblin/icon-tiny.png)    |
-| Orc       | ![](assets/creatures/orc/icon-small.png)       | ![](assets/creatures/orc/icon-tiny.png)       |
-| Wolf      | ![](assets/creatures/wolf/icon-small.png)      | ![](assets/creatures/wolf/icon-tiny.png)      |
-| Ogre      | ![](assets/creatures/ogre/icon-small.png)      | ![](assets/creatures/ogre/icon-tiny.png)      |
-| Troll     | ![](assets/creatures/troll/icon-small.png)     | ![](assets/creatures/troll/icon-tiny.png)     |
-| Cyclops   | ![](assets/creatures/cyclops/icon-small.png)   | ![](assets/creatures/cyclops/icon-tiny.png)   |
-| Sprite    | ![](assets/creatures/sprite/icon-small.png)    | ![](assets/creatures/sprite/icon-tiny.png)    |
-| Dwarf     | ![](assets/creatures/dwarf/icon-small.png)     | ![](assets/creatures/dwarf/icon-tiny.png)     |
-| Elf       | ![](assets/creatures/elf/icon-small.png)       | ![](assets/creatures/elf/icon-tiny.png)       |
-| Druid     | ![](assets/creatures/druid/icon-small.png)     | ![](assets/creatures/druid/icon-tiny.png)     |
-| Unicorn   | ![](assets/creatures/unicorn/icon-small.png)   | ![](assets/creatures/unicorn/icon-tiny.png)   |
-| Phoenix   | ![](assets/creatures/phoenix/icon-small.png)   | ![](assets/creatures/phoenix/icon-tiny.png)   |
-| Centaur   | ![](assets/creatures/centaur/icon-small.png)   | ![](assets/creatures/centaur/icon-tiny.png)   |
-| Gargoyle  | ![](assets/creatures/gargoyle/icon-small.png)  | ![](assets/creatures/gargoyle/icon-tiny.png)  |
-| Griffin   | ![](assets/creatures/griffin/icon-small.png)   | ![](assets/creatures/griffin/icon-tiny.png)   |
-| Minotaur  | ![](assets/creatures/minotaur/icon-small.png)  | ![](assets/creatures/minotaur/icon-tiny.png)  |
-| Hydra     | ![](assets/creatures/hydra/icon-small.png)     | ![](assets/creatures/hydra/icon-tiny.png)     |
-| Dragon    | ![](assets/creatures/dragon/icon-small.png)    | ![](assets/creatures/dragon/icon-tiny.png)    |
-| Rogue     | ![](assets/creatures/rogue/icon-small.png)     | ![](assets/creatures/rogue/icon-tiny.png)     |
-| Nomad     | ![](assets/creatures/nomad/icon-small.png)     | ![](assets/creatures/nomad/icon-tiny.png)     |
-| Ghost     | ![](assets/creatures/ghost/icon-small.png)     | ![](assets/creatures/ghost/icon-tiny.png)     |
-| Genie     | ![](assets/creatures/genie/icon-small.png)     | ![](assets/creatures/genie/icon-tiny.png)     |
-
 ## Artifacts
 
 | Name                             | Image                                                                      | Small Image                                                                |
