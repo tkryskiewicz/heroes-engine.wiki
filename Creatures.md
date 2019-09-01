@@ -50,20 +50,37 @@
 
 ### Combat
 
-| Selection Image                             |
-| ------------------------------------------- |
-| ![](assets/creatures/peasant/selection.png) |
+| Selection Image                                    |
+| -------------------------------------------------- |
+| ![](assets/creatures/peasant/combat/selection.png) |
 
 #### Walk
 
-| Frame | Image                                    |
-| ----- | ---------------------------------------- |
-| 0     | ![](assets/creatures/peasant/walk/0.png) |
-| 1     | ![](assets/creatures/peasant/walk/1.png) |
-| 2     | ![](assets/creatures/peasant/walk/2.png) |
-| 3     | ![](assets/creatures/peasant/walk/3.png) |
-| 4     | ![](assets/creatures/peasant/walk/4.png) |
-| 5     | ![](assets/creatures/peasant/walk/5.png) |
+| Frame | Image                                           |
+| ----- | ----------------------------------------------- |
+| 0     | ![](assets/creatures/peasant/combat/walk/0.png) |
+| 1     | ![](assets/creatures/peasant/combat/walk/1.png) |
+| 2     | ![](assets/creatures/peasant/combat/walk/2.png) |
+| 3     | ![](assets/creatures/peasant/combat/walk/3.png) |
+| 4     | ![](assets/creatures/peasant/combat/walk/4.png) |
+| 5     | ![](assets/creatures/peasant/combat/walk/5.png) |
+
+#### Attack
+
+| Frame | Image                                                 |
+| ----- | ----------------------------------------------------- |
+| 0     | ![](assets/creatures/peasant/combat/attack/0.png)     |
+| 1     | ![](assets/creatures/peasant/combat/attack/1.png)     |
+| 2     | ![](assets/creatures/peasant/combat/attack/2.png)     |
+| Up    | ![](assets/creatures/peasant/combat/attack/up.png)    |
+| Front | ![](assets/creatures/peasant/combat/attack/front.png) |
+| Down  | ![](assets/creatures/peasant/combat/attack/down.png)  |
+
+#### Damaged
+
+| Image                                            |
+| ------------------------------------------------ |
+| ![](assets/creatures/peasant/combat/damaged.png) |
 
 ## Archer
 
@@ -89,8 +106,8 @@
 
 ### Walk In Place
 
-| Frame | Image                                             |
-| ----- | ------------------------------------------------- |
+| Frame | Image                                            |
+| ----- | ------------------------------------------------ |
 | 0     | ![](assets/creatures/archer/walk-in-place/0.png) |
 | 1     | ![](assets/creatures/archer/walk-in-place/1.png) |
 | 2     | ![](assets/creatures/archer/walk-in-place/2.png) |
@@ -116,20 +133,37 @@
 
 ### Combat
 
-| Selection Image                            |
-| ------------------------------------------ |
-| ![](assets/creatures/archer/selection.png) |
+| Selection Image                                   |
+| ------------------------------------------------- |
+| ![](assets/creatures/archer/combat/selection.png) |
 
 #### Walk
 
-| Frame | Image                                   |
-| ----- | --------------------------------------- |
-| 0     | ![](assets/creatures/archer/walk/0.png) |
-| 1     | ![](assets/creatures/archer/walk/1.png) |
-| 2     | ![](assets/creatures/archer/walk/2.png) |
-| 3     | ![](assets/creatures/archer/walk/3.png) |
-| 4     | ![](assets/creatures/archer/walk/4.png) |
-| 5     | ![](assets/creatures/archer/walk/5.png) |
+| Frame | Image                                          |
+| ----- | ---------------------------------------------- |
+| 0     | ![](assets/creatures/archer/combat/walk/0.png) |
+| 1     | ![](assets/creatures/archer/combat/walk/1.png) |
+| 2     | ![](assets/creatures/archer/combat/walk/2.png) |
+| 3     | ![](assets/creatures/archer/combat/walk/3.png) |
+| 4     | ![](assets/creatures/archer/combat/walk/4.png) |
+| 5     | ![](assets/creatures/archer/combat/walk/5.png) |
+
+#### Attack
+
+| Frame | Image                                                |
+| ----- | ---------------------------------------------------- |
+| 0     | ![](assets/creatures/archer/combat/attack/0.png)     |
+| 1     | ![](assets/creatures/archer/combat/attack/1.png)     |
+| 2     | ![](assets/creatures/archer/combat/attack/2.png)     |
+| Up    | ![](assets/creatures/archer/combat/attack/up.png)    |
+| Front | ![](assets/creatures/archer/combat/attack/front.png) |
+| Down  | ![](assets/creatures/archer/combat/attack/down.png)  |
+
+#### Damaged
+
+| Image                                           |
+| ----------------------------------------------- |
+| ![](assets/creatures/archer/combat/damaged.png) |
 
 ## Pikeman
 
@@ -181,20 +215,37 @@
 
 ### Combat
 
-| Selection Image                             |
-| ------------------------------------------- |
-| ![](assets/creatures/pikeman/selection.png) |
+| Selection Image                                    |
+| -------------------------------------------------- |
+| ![](assets/creatures/pikeman/combat/selection.png) |
 
 #### Walk
 
-| Frame | Image                                    |
-| ----- | ---------------------------------------- |
-| 0     | ![](assets/creatures/pikeman/walk/0.png) |
-| 1     | ![](assets/creatures/pikeman/walk/1.png) |
-| 2     | ![](assets/creatures/pikeman/walk/2.png) |
-| 3     | ![](assets/creatures/pikeman/walk/3.png) |
-| 4     | ![](assets/creatures/pikeman/walk/4.png) |
-| 5     | ![](assets/creatures/pikeman/walk/5.png) |
+| Frame | Image                                           |
+| ----- | ----------------------------------------------- |
+| 0     | ![](assets/creatures/pikeman/combat/walk/0.png) |
+| 1     | ![](assets/creatures/pikeman/combat/walk/1.png) |
+| 2     | ![](assets/creatures/pikeman/combat/walk/2.png) |
+| 3     | ![](assets/creatures/pikeman/combat/walk/3.png) |
+| 4     | ![](assets/creatures/pikeman/combat/walk/4.png) |
+| 5     | ![](assets/creatures/pikeman/combat/walk/5.png) |
+
+#### Attack
+
+| Frame | Image                                                 |
+| ----- | ----------------------------------------------------- |
+| 0     | ![](assets/creatures/pikeman/combat/attack/0.png)     |
+| 1     | ![](assets/creatures/pikeman/combat/attack/1.png)     |
+| 2     | ![](assets/creatures/pikeman/combat/attack/2.png)     |
+| Up    | ![](assets/creatures/pikeman/combat/attack/up.png)    |
+| Front | ![](assets/creatures/pikeman/combat/attack/front.png) |
+| Down  | ![](assets/creatures/pikeman/combat/attack/down.png)  |
+
+#### Damaged
+
+| Image                                            |
+| ------------------------------------------------ |
+| ![](assets/creatures/pikeman/combat/damaged.png) |
 
 ## Swordsman
 
@@ -219,8 +270,8 @@
 
 ### Walk In Place
 
-| Frame | Image                                             |
-| ----- | ------------------------------------------------- |
+| Frame | Image                                               |
+| ----- | --------------------------------------------------- |
 | 0     | ![](assets/creatures/swordsman/walk-in-place/0.png) |
 | 1     | ![](assets/creatures/swordsman/walk-in-place/1.png) |
 | 2     | ![](assets/creatures/swordsman/walk-in-place/2.png) |
@@ -246,20 +297,37 @@
 
 ### Combat
 
-| Selection Image                               |
-| --------------------------------------------- |
-| ![](assets/creatures/swordsman/selection.png) |
+| Selection Image                                      |
+| ---------------------------------------------------- |
+| ![](assets/creatures/swordsman/combat/selection.png) |
 
 #### Walk
 
-| Frame | Image                                      |
-| ----- | ------------------------------------------ |
-| 0     | ![](assets/creatures/swordsman/walk/0.png) |
-| 1     | ![](assets/creatures/swordsman/walk/1.png) |
-| 2     | ![](assets/creatures/swordsman/walk/2.png) |
-| 3     | ![](assets/creatures/swordsman/walk/3.png) |
-| 4     | ![](assets/creatures/swordsman/walk/4.png) |
-| 5     | ![](assets/creatures/swordsman/walk/5.png) |
+| Frame | Image                                             |
+| ----- | ------------------------------------------------- |
+| 0     | ![](assets/creatures/swordsman/combat/walk/0.png) |
+| 1     | ![](assets/creatures/swordsman/combat/walk/1.png) |
+| 2     | ![](assets/creatures/swordsman/combat/walk/2.png) |
+| 3     | ![](assets/creatures/swordsman/combat/walk/3.png) |
+| 4     | ![](assets/creatures/swordsman/combat/walk/4.png) |
+| 5     | ![](assets/creatures/swordsman/combat/walk/5.png) |
+
+#### Attack
+
+| Frame | Image                                                   |
+| ----- | ------------------------------------------------------- |
+| 0     | ![](assets/creatures/swordsman/combat/attack/0.png)     |
+| 1     | ![](assets/creatures/swordsman/combat/attack/1.png)     |
+| 2     | ![](assets/creatures/swordsman/combat/attack/2.png)     |
+| Up    | ![](assets/creatures/swordsman/combat/attack/up.png)    |
+| Front | ![](assets/creatures/swordsman/combat/attack/front.png) |
+| Down  | ![](assets/creatures/swordsman/combat/attack/down.png)  |
+
+#### Damaged
+
+| Image                                              |
+| -------------------------------------------------- |
+| ![](assets/creatures/swordsman/combat/damaged.png) |
 
 ## Cavalry
 
@@ -311,20 +379,37 @@
 
 ### Combat
 
-| Selection Image                             |
-| ------------------------------------------- |
-| ![](assets/creatures/cavalry/selection.png) |
+| Selection Image                                    |
+| -------------------------------------------------- |
+| ![](assets/creatures/cavalry/combat/selection.png) |
 
 #### Walk
 
-| Frame | Image                                    |
-| ----- | ---------------------------------------- |
-| 0     | ![](assets/creatures/cavalry/walk/0.png) |
-| 1     | ![](assets/creatures/cavalry/walk/1.png) |
-| 2     | ![](assets/creatures/cavalry/walk/2.png) |
-| 3     | ![](assets/creatures/cavalry/walk/3.png) |
-| 4     | ![](assets/creatures/cavalry/walk/4.png) |
-| 5     | ![](assets/creatures/cavalry/walk/5.png) |
+| Frame | Image                                           |
+| ----- | ----------------------------------------------- |
+| 0     | ![](assets/creatures/cavalry/combat/walk/0.png) |
+| 1     | ![](assets/creatures/cavalry/combat/walk/1.png) |
+| 2     | ![](assets/creatures/cavalry/combat/walk/2.png) |
+| 3     | ![](assets/creatures/cavalry/combat/walk/3.png) |
+| 4     | ![](assets/creatures/cavalry/combat/walk/4.png) |
+| 5     | ![](assets/creatures/cavalry/combat/walk/5.png) |
+
+#### Attack
+
+| Frame | Image                                                 |
+| ----- | ----------------------------------------------------- |
+| 0     | ![](assets/creatures/cavalry/combat/attack/0.png)     |
+| 1     | ![](assets/creatures/cavalry/combat/attack/1.png)     |
+| 2     | ![](assets/creatures/cavalry/combat/attack/2.png)     |
+| Up    | ![](assets/creatures/cavalry/combat/attack/up.png)    |
+| Front | ![](assets/creatures/cavalry/combat/attack/front.png) |
+| Down  | ![](assets/creatures/cavalry/combat/attack/down.png)  |
+
+#### Damaged
+
+| Image                                            |
+| ------------------------------------------------ |
+| ![](assets/creatures/cavalry/combat/damaged.png) |
 
 ## Paladin
 
@@ -376,20 +461,37 @@
 
 ### Combat
 
-| Selection Image                             |
-| ------------------------------------------- |
-| ![](assets/creatures/paladin/selection.png) |
+| Selection Image                                    |
+| -------------------------------------------------- |
+| ![](assets/creatures/paladin/combat/selection.png) |
 
 #### Walk
 
-| Frame | Image                                    |
-| ----- | ---------------------------------------- |
-| 0     | ![](assets/creatures/paladin/walk/0.png) |
-| 1     | ![](assets/creatures/paladin/walk/1.png) |
-| 2     | ![](assets/creatures/paladin/walk/2.png) |
-| 3     | ![](assets/creatures/paladin/walk/3.png) |
-| 4     | ![](assets/creatures/paladin/walk/4.png) |
-| 5     | ![](assets/creatures/paladin/walk/5.png) |
+| Frame | Image                                           |
+| ----- | ----------------------------------------------- |
+| 0     | ![](assets/creatures/paladin/combat/walk/0.png) |
+| 1     | ![](assets/creatures/paladin/combat/walk/1.png) |
+| 2     | ![](assets/creatures/paladin/combat/walk/2.png) |
+| 3     | ![](assets/creatures/paladin/combat/walk/3.png) |
+| 4     | ![](assets/creatures/paladin/combat/walk/4.png) |
+| 5     | ![](assets/creatures/paladin/combat/walk/5.png) |
+
+#### Attack
+
+| Frame | Image                                                 |
+| ----- | ----------------------------------------------------- |
+| 0     | ![](assets/creatures/paladin/combat/attack/0.png)     |
+| 1     | ![](assets/creatures/paladin/combat/attack/1.png)     |
+| 2     | ![](assets/creatures/paladin/combat/attack/2.png)     |
+| Up    | ![](assets/creatures/paladin/combat/attack/up.png)    |
+| Front | ![](assets/creatures/paladin/combat/attack/front.png) |
+| Down  | ![](assets/creatures/paladin/combat/attack/down.png)  |
+
+#### Damaged
+
+| Image                                            |
+| ------------------------------------------------ |
+| ![](assets/creatures/paladin/combat/damaged.png) |
 
 ## Goblin
 
@@ -414,8 +516,8 @@
 
 ### Walk In Place
 
-| Frame | Image                                             |
-| ----- | ------------------------------------------------- |
+| Frame | Image                                            |
+| ----- | ------------------------------------------------ |
 | 0     | ![](assets/creatures/goblin/walk-in-place/0.png) |
 | 1     | ![](assets/creatures/goblin/walk-in-place/1.png) |
 | 2     | ![](assets/creatures/goblin/walk-in-place/2.png) |
@@ -441,20 +543,37 @@
 
 ### Combat
 
-| Selection Image                            |
-| ------------------------------------------ |
-| ![](assets/creatures/goblin/selection.png) |
+| Selection Image                                   |
+| ------------------------------------------------- |
+| ![](assets/creatures/goblin/combat/selection.png) |
 
 #### Walk
 
-| Frame | Image                                   |
-| ----- | --------------------------------------- |
-| 0     | ![](assets/creatures/goblin/walk/0.png) |
-| 1     | ![](assets/creatures/goblin/walk/1.png) |
-| 2     | ![](assets/creatures/goblin/walk/2.png) |
-| 3     | ![](assets/creatures/goblin/walk/3.png) |
-| 4     | ![](assets/creatures/goblin/walk/4.png) |
-| 5     | ![](assets/creatures/goblin/walk/5.png) |
+| Frame | Image                                          |
+| ----- | ---------------------------------------------- |
+| 0     | ![](assets/creatures/goblin/combat/walk/0.png) |
+| 1     | ![](assets/creatures/goblin/combat/walk/1.png) |
+| 2     | ![](assets/creatures/goblin/combat/walk/2.png) |
+| 3     | ![](assets/creatures/goblin/combat/walk/3.png) |
+| 4     | ![](assets/creatures/goblin/combat/walk/4.png) |
+| 5     | ![](assets/creatures/goblin/combat/walk/5.png) |
+
+#### Attack
+
+| Frame | Image                                                |
+| ----- | ---------------------------------------------------- |
+| 0     | ![](assets/creatures/goblin/combat/attack/0.png)     |
+| 1     | ![](assets/creatures/goblin/combat/attack/1.png)     |
+| 2     | ![](assets/creatures/goblin/combat/attack/2.png)     |
+| Up    | ![](assets/creatures/goblin/combat/attack/up.png)    |
+| Front | ![](assets/creatures/goblin/combat/attack/front.png) |
+| Down  | ![](assets/creatures/goblin/combat/attack/down.png)  |
+
+#### Damaged
+
+| Image                                           |
+| ----------------------------------------------- |
+| ![](assets/creatures/goblin/combat/damaged.png) |
 
 ## Orc
 
@@ -480,8 +599,8 @@
 
 ### Walk In Place
 
-| Frame | Image                                             |
-| ----- | ------------------------------------------------- |
+| Frame | Image                                         |
+| ----- | --------------------------------------------- |
 | 0     | ![](assets/creatures/orc/walk-in-place/0.png) |
 | 1     | ![](assets/creatures/orc/walk-in-place/1.png) |
 | 2     | ![](assets/creatures/orc/walk-in-place/2.png) |
@@ -507,20 +626,37 @@
 
 ### Combat
 
-| Selection Image                         |
-| --------------------------------------- |
-| ![](assets/creatures/orc/selection.png) |
+| Selection Image                                |
+| ---------------------------------------------- |
+| ![](assets/creatures/orc/combat/selection.png) |
 
 #### Walk
 
-| Frame | Image                                |
-| ----- | ------------------------------------ |
-| 0     | ![](assets/creatures/orc/walk/0.png) |
-| 1     | ![](assets/creatures/orc/walk/1.png) |
-| 2     | ![](assets/creatures/orc/walk/2.png) |
-| 3     | ![](assets/creatures/orc/walk/3.png) |
-| 4     | ![](assets/creatures/orc/walk/4.png) |
-| 5     | ![](assets/creatures/orc/walk/5.png) |
+| Frame | Image                                       |
+| ----- | ------------------------------------------- |
+| 0     | ![](assets/creatures/orc/combat/walk/0.png) |
+| 1     | ![](assets/creatures/orc/combat/walk/1.png) |
+| 2     | ![](assets/creatures/orc/combat/walk/2.png) |
+| 3     | ![](assets/creatures/orc/combat/walk/3.png) |
+| 4     | ![](assets/creatures/orc/combat/walk/4.png) |
+| 5     | ![](assets/creatures/orc/combat/walk/5.png) |
+
+#### Attack
+
+| Frame | Image                                             |
+| ----- | ------------------------------------------------- |
+| 0     | ![](assets/creatures/orc/combat/attack/0.png)     |
+| 1     | ![](assets/creatures/orc/combat/attack/1.png)     |
+| 2     | ![](assets/creatures/orc/combat/attack/2.png)     |
+| Up    | ![](assets/creatures/orc/combat/attack/up.png)    |
+| Front | ![](assets/creatures/orc/combat/attack/front.png) |
+| Down  | ![](assets/creatures/orc/combat/attack/down.png)  |
+
+#### Damaged
+
+| Image                                        |
+| -------------------------------------------- |
+| ![](assets/creatures/orc/combat/damaged.png) |
 
 ## Wolf
 
@@ -545,8 +681,8 @@
 
 ### Walk In Place
 
-| Frame | Image                                             |
-| ----- | ------------------------------------------------- |
+| Frame | Image                                          |
+| ----- | ---------------------------------------------- |
 | 0     | ![](assets/creatures/wolf/walk-in-place/0.png) |
 | 1     | ![](assets/creatures/wolf/walk-in-place/1.png) |
 | 2     | ![](assets/creatures/wolf/walk-in-place/2.png) |
@@ -572,20 +708,36 @@
 
 ### Combat
 
-| Selection Image                          |
-| ---------------------------------------- |
-| ![](assets/creatures/wolf/selection.png) |
+| Selection Image                                 |
+| ----------------------------------------------- |
+| ![](assets/creatures/wolf/combat/selection.png) |
 
 #### Walk
 
-| Frame | Image                                 |
-| ----- | ------------------------------------- |
-| 0     | ![](assets/creatures/wolf/walk/0.png) |
-| 1     | ![](assets/creatures/wolf/walk/1.png) |
-| 2     | ![](assets/creatures/wolf/walk/2.png) |
-| 3     | ![](assets/creatures/wolf/walk/3.png) |
-| 4     | ![](assets/creatures/wolf/walk/4.png) |
-| 5     | ![](assets/creatures/wolf/walk/5.png) |
+| Frame | Image                                        |
+| ----- | -------------------------------------------- |
+| 0     | ![](assets/creatures/wolf/combat/walk/0.png) |
+| 1     | ![](assets/creatures/wolf/combat/walk/1.png) |
+| 2     | ![](assets/creatures/wolf/combat/walk/2.png) |
+| 3     | ![](assets/creatures/wolf/combat/walk/3.png) |
+| 4     | ![](assets/creatures/wolf/combat/walk/4.png) |
+| 5     | ![](assets/creatures/wolf/combat/walk/5.png) |
+
+#### Attack
+
+| Frame | Image                                              |
+| ----- | -------------------------------------------------- |
+| 0     | ![](assets/creatures/wolf/combat/attack/0.png)     |
+| 1     | ![](assets/creatures/wolf/combat/attack/1.png)     |
+| Up    | ![](assets/creatures/wolf/combat/attack/up.png)    |
+| Front | ![](assets/creatures/wolf/combat/attack/front.png) |
+| Down  | ![](assets/creatures/wolf/combat/attack/down.png)  |
+
+#### Damaged
+
+| Image                                         |
+| --------------------------------------------- |
+| ![](assets/creatures/wolf/combat/damaged.png) |
 
 ## Ogre
 
@@ -610,8 +762,8 @@
 
 ### Walk In Place
 
-| Frame | Image                                             |
-| ----- | ------------------------------------------------- |
+| Frame | Image                                          |
+| ----- | ---------------------------------------------- |
 | 0     | ![](assets/creatures/ogre/walk-in-place/0.png) |
 | 1     | ![](assets/creatures/ogre/walk-in-place/1.png) |
 | 2     | ![](assets/creatures/ogre/walk-in-place/2.png) |
@@ -637,20 +789,37 @@
 
 ### Combat
 
-| Selection Image                          |
-| ---------------------------------------- |
-| ![](assets/creatures/ogre/selection.png) |
+| Selection Image                                 |
+| ----------------------------------------------- |
+| ![](assets/creatures/ogre/combat/selection.png) |
 
 #### Walk
 
-| Frame | Image                                 |
-| ----- | ------------------------------------- |
-| 0     | ![](assets/creatures/ogre/walk/0.png) |
-| 1     | ![](assets/creatures/ogre/walk/1.png) |
-| 2     | ![](assets/creatures/ogre/walk/2.png) |
-| 3     | ![](assets/creatures/ogre/walk/3.png) |
-| 4     | ![](assets/creatures/ogre/walk/4.png) |
-| 5     | ![](assets/creatures/ogre/walk/5.png) |
+| Frame | Image                                        |
+| ----- | -------------------------------------------- |
+| 0     | ![](assets/creatures/ogre/combat/walk/0.png) |
+| 1     | ![](assets/creatures/ogre/combat/walk/1.png) |
+| 2     | ![](assets/creatures/ogre/combat/walk/2.png) |
+| 3     | ![](assets/creatures/ogre/combat/walk/3.png) |
+| 4     | ![](assets/creatures/ogre/combat/walk/4.png) |
+| 5     | ![](assets/creatures/ogre/combat/walk/5.png) |
+
+#### Attack
+
+| Frame | Image                                              |
+| ----- | -------------------------------------------------- |
+| 0     | ![](assets/creatures/ogre/combat/attack/0.png)     |
+| 1     | ![](assets/creatures/ogre/combat/attack/1.png)     |
+| 2     | ![](assets/creatures/ogre/combat/attack/2.png)     |
+| Up    | ![](assets/creatures/ogre/combat/attack/up.png)    |
+| Front | ![](assets/creatures/ogre/combat/attack/front.png) |
+| Down  | ![](assets/creatures/ogre/combat/attack/down.png)  |
+
+#### Damaged
+
+| Image                                         |
+| --------------------------------------------- |
+| ![](assets/creatures/ogre/combat/damaged.png) |
 
 ## Troll
 
@@ -676,8 +845,8 @@
 
 ### Walk In Place
 
-| Frame | Image                                             |
-| ----- | ------------------------------------------------- |
+| Frame | Image                                           |
+| ----- | ----------------------------------------------- |
 | 0     | ![](assets/creatures/troll/walk-in-place/0.png) |
 | 1     | ![](assets/creatures/troll/walk-in-place/1.png) |
 | 2     | ![](assets/creatures/troll/walk-in-place/2.png) |
@@ -703,20 +872,37 @@
 
 ### Combat
 
-| Selection Image                           |
-| ----------------------------------------- |
-| ![](assets/creatures/troll/selection.png) |
+| Selection Image                                  |
+| ------------------------------------------------ |
+| ![](assets/creatures/troll/combat/selection.png) |
 
 #### Walk
 
-| Frame | Image                                  |
-| ----- | -------------------------------------- |
-| 0     | ![](assets/creatures/troll/walk/0.png) |
-| 1     | ![](assets/creatures/troll/walk/1.png) |
-| 2     | ![](assets/creatures/troll/walk/2.png) |
-| 3     | ![](assets/creatures/troll/walk/3.png) |
-| 4     | ![](assets/creatures/troll/walk/4.png) |
-| 5     | ![](assets/creatures/troll/walk/5.png) |
+| Frame | Image                                         |
+| ----- | --------------------------------------------- |
+| 0     | ![](assets/creatures/troll/combat/walk/0.png) |
+| 1     | ![](assets/creatures/troll/combat/walk/1.png) |
+| 2     | ![](assets/creatures/troll/combat/walk/2.png) |
+| 3     | ![](assets/creatures/troll/combat/walk/3.png) |
+| 4     | ![](assets/creatures/troll/combat/walk/4.png) |
+| 5     | ![](assets/creatures/troll/combat/walk/5.png) |
+
+#### Attack
+
+| Frame | Image                                               |
+| ----- | --------------------------------------------------- |
+| 0     | ![](assets/creatures/troll/combat/attack/0.png)     |
+| 1     | ![](assets/creatures/troll/combat/attack/1.png)     |
+| 2     | ![](assets/creatures/troll/combat/attack/2.png)     |
+| Up    | ![](assets/creatures/troll/combat/attack/up.png)    |
+| Front | ![](assets/creatures/troll/combat/attack/front.png) |
+| Down  | ![](assets/creatures/troll/combat/attack/down.png)  |
+
+#### Damaged
+
+| Image                                          |
+| ---------------------------------------------- |
+| ![](assets/creatures/troll/combat/damaged.png) |
 
 ## Cyclops
 
@@ -768,20 +954,37 @@
 
 ### Combat
 
-| Selection Image                             |
-| ------------------------------------------- |
-| ![](assets/creatures/cyclops/selection.png) |
+| Selection Image                                    |
+| -------------------------------------------------- |
+| ![](assets/creatures/cyclops/combat/selection.png) |
 
 #### Walk
 
-| Frame | Image                                    |
-| ----- | ---------------------------------------- |
-| 0     | ![](assets/creatures/cyclops/walk/0.png) |
-| 1     | ![](assets/creatures/cyclops/walk/1.png) |
-| 2     | ![](assets/creatures/cyclops/walk/2.png) |
-| 3     | ![](assets/creatures/cyclops/walk/3.png) |
-| 4     | ![](assets/creatures/cyclops/walk/4.png) |
-| 5     | ![](assets/creatures/cyclops/walk/5.png) |
+| Frame | Image                                           |
+| ----- | ----------------------------------------------- |
+| 0     | ![](assets/creatures/cyclops/combat/walk/0.png) |
+| 1     | ![](assets/creatures/cyclops/combat/walk/1.png) |
+| 2     | ![](assets/creatures/cyclops/combat/walk/2.png) |
+| 3     | ![](assets/creatures/cyclops/combat/walk/3.png) |
+| 4     | ![](assets/creatures/cyclops/combat/walk/4.png) |
+| 5     | ![](assets/creatures/cyclops/combat/walk/5.png) |
+
+#### Attack
+
+| Frame | Image                                                                                                                                                                   |
+| ----- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 0     | ![](assets/creatures/cyclops/combat/attack/0.png)                                                                                                                       |
+| 1     | ![](assets/creatures/cyclops/combat/attack/1.png)                                                                                                                       |
+| 2     | ![](assets/creatures/cyclops/combat/attack/2.png)                                                                                                                       |
+| Up    | ![](assets/creatures/cyclops/combat/attack/up-0.png) ![](assets/creatures/cyclops/combat/attack/up-1.png) ![](assets/creatures/cyclops/combat/attack/up-2.png)          |
+| Front | ![](assets/creatures/cyclops/combat/attack/front-0.png) ![](assets/creatures/cyclops/combat/attack/front-1.png) ![](assets/creatures/cyclops/combat/attack/front-2.png) |
+| Down  | ![](assets/creatures/cyclops/combat/attack/down-0.png) ![](assets/creatures/cyclops/combat/attack/down-1.png) ![](assets/creatures/cyclops/combat/attack/down-2.png)    |
+
+#### Damaged
+
+| Image                                            |
+| ------------------------------------------------ |
+| ![](assets/creatures/cyclops/combat/damaged.png) |
 
 ## Sprite
 
@@ -822,20 +1025,37 @@
 
 ### Combat
 
-| Selection Image                            |
-| ------------------------------------------ |
-| ![](assets/creatures/sprite/selection.png) |
+| Selection Image                                   |
+| ------------------------------------------------- |
+| ![](assets/creatures/sprite/combat/selection.png) |
 
 #### Walk
 
-| Frame | Image                                   |
-| ----- | --------------------------------------- |
-| 0     | ![](assets/creatures/sprite/walk/0.png) |
-| 1     | ![](assets/creatures/sprite/walk/1.png) |
-| 2     | ![](assets/creatures/sprite/walk/2.png) |
-| 3     | ![](assets/creatures/sprite/walk/3.png) |
-| 4     | ![](assets/creatures/sprite/walk/4.png) |
-| 5     | ![](assets/creatures/sprite/walk/5.png) |
+| Frame | Image                                          |
+| ----- | ---------------------------------------------- |
+| 0     | ![](assets/creatures/sprite/combat/walk/0.png) |
+| 1     | ![](assets/creatures/sprite/combat/walk/1.png) |
+| 2     | ![](assets/creatures/sprite/combat/walk/2.png) |
+| 3     | ![](assets/creatures/sprite/combat/walk/3.png) |
+| 4     | ![](assets/creatures/sprite/combat/walk/4.png) |
+| 5     | ![](assets/creatures/sprite/combat/walk/5.png) |
+
+#### Attack
+
+| Frame | Image                                                |
+| ----- | ---------------------------------------------------- |
+| 0     | ![](assets/creatures/sprite/combat/attack/0.png)     |
+| 1     | ![](assets/creatures/sprite/combat/attack/1.png)     |
+| 2     | ![](assets/creatures/sprite/combat/attack/2.png)     |
+| Up    | ![](assets/creatures/sprite/combat/attack/up.png)    |
+| Front | ![](assets/creatures/sprite/combat/attack/front.png) |
+| Down  | ![](assets/creatures/sprite/combat/attack/down.png)  |
+
+#### Damaged
+
+| Image                                           |
+| ----------------------------------------------- |
+| ![](assets/creatures/sprite/combat/damaged.png) |
 
 ## Dwarf
 
@@ -860,8 +1080,8 @@
 
 ### Walk In Place
 
-| Frame | Image                                             |
-| ----- | ------------------------------------------------- |
+| Frame | Image                                           |
+| ----- | ----------------------------------------------- |
 | 0     | ![](assets/creatures/dwarf/walk-in-place/0.png) |
 | 1     | ![](assets/creatures/dwarf/walk-in-place/1.png) |
 | 2     | ![](assets/creatures/dwarf/walk-in-place/2.png) |
@@ -887,20 +1107,37 @@
 
 ### Combat
 
-| Selection Image                           |
-| ----------------------------------------- |
-| ![](assets/creatures/dwarf/selection.png) |
+| Selection Image                                  |
+| ------------------------------------------------ |
+| ![](assets/creatures/dwarf/combat/selection.png) |
 
 #### Walk
 
-| Frame | Image                                  |
-| ----- | -------------------------------------- |
-| 0     | ![](assets/creatures/dwarf/walk/0.png) |
-| 1     | ![](assets/creatures/dwarf/walk/1.png) |
-| 2     | ![](assets/creatures/dwarf/walk/2.png) |
-| 3     | ![](assets/creatures/dwarf/walk/3.png) |
-| 4     | ![](assets/creatures/dwarf/walk/4.png) |
-| 5     | ![](assets/creatures/dwarf/walk/5.png) |
+| Frame | Image                                         |
+| ----- | --------------------------------------------- |
+| 0     | ![](assets/creatures/dwarf/combat/walk/0.png) |
+| 1     | ![](assets/creatures/dwarf/combat/walk/1.png) |
+| 2     | ![](assets/creatures/dwarf/combat/walk/2.png) |
+| 3     | ![](assets/creatures/dwarf/combat/walk/3.png) |
+| 4     | ![](assets/creatures/dwarf/combat/walk/4.png) |
+| 5     | ![](assets/creatures/dwarf/combat/walk/5.png) |
+
+#### Attack
+
+| Frame | Image                                               |
+| ----- | --------------------------------------------------- |
+| 0     | ![](assets/creatures/dwarf/combat/attack/0.png)     |
+| 1     | ![](assets/creatures/dwarf/combat/attack/1.png)     |
+| 2     | ![](assets/creatures/dwarf/combat/attack/2.png)     |
+| Up    | ![](assets/creatures/dwarf/combat/attack/up.png)    |
+| Front | ![](assets/creatures/dwarf/combat/attack/front.png) |
+| Down  | ![](assets/creatures/dwarf/combat/attack/down.png)  |
+
+#### Damaged
+
+| Image                                          |
+| ---------------------------------------------- |
+| ![](assets/creatures/dwarf/combat/damaged.png) |
 
 ## Elf
 
@@ -926,8 +1163,8 @@
 
 ### Walk In Place
 
-| Frame | Image                                             |
-| ----- | ------------------------------------------------- |
+| Frame | Image                                         |
+| ----- | --------------------------------------------- |
 | 0     | ![](assets/creatures/elf/walk-in-place/0.png) |
 | 1     | ![](assets/creatures/elf/walk-in-place/1.png) |
 | 2     | ![](assets/creatures/elf/walk-in-place/2.png) |
@@ -953,20 +1190,37 @@
 
 ### Combat
 
-| Selection Image                         |
-| --------------------------------------- |
-| ![](assets/creatures/elf/selection.png) |
+| Selection Image                                |
+| ---------------------------------------------- |
+| ![](assets/creatures/elf/combat/selection.png) |
 
 #### Walk
 
-| Frame | Image                                |
-| ----- | ------------------------------------ |
-| 0     | ![](assets/creatures/elf/walk/0.png) |
-| 1     | ![](assets/creatures/elf/walk/1.png) |
-| 2     | ![](assets/creatures/elf/walk/2.png) |
-| 3     | ![](assets/creatures/elf/walk/3.png) |
-| 4     | ![](assets/creatures/elf/walk/4.png) |
-| 5     | ![](assets/creatures/elf/walk/5.png) |
+| Frame | Image                                       |
+| ----- | ------------------------------------------- |
+| 0     | ![](assets/creatures/elf/combat/walk/0.png) |
+| 1     | ![](assets/creatures/elf/combat/walk/1.png) |
+| 2     | ![](assets/creatures/elf/combat/walk/2.png) |
+| 3     | ![](assets/creatures/elf/combat/walk/3.png) |
+| 4     | ![](assets/creatures/elf/combat/walk/4.png) |
+| 5     | ![](assets/creatures/elf/combat/walk/5.png) |
+
+#### Attack
+
+| Frame | Image                                             |
+| ----- | ------------------------------------------------- |
+| 0     | ![](assets/creatures/elf/combat/attack/0.png)     |
+| 1     | ![](assets/creatures/elf/combat/attack/1.png)     |
+| 2     | ![](assets/creatures/elf/combat/attack/2.png)     |
+| Up    | ![](assets/creatures/elf/combat/attack/up.png)    |
+| Front | ![](assets/creatures/elf/combat/attack/front.png) |
+| Down  | ![](assets/creatures/elf/combat/attack/down.png)  |
+
+#### Damaged
+
+| Image                                        |
+| -------------------------------------------- |
+| ![](assets/creatures/elf/combat/damaged.png) |
 
 ## Druid
 
@@ -992,8 +1246,8 @@
 
 ### Walk In Place
 
-| Frame | Image                                             |
-| ----- | ------------------------------------------------- |
+| Frame | Image                                           |
+| ----- | ----------------------------------------------- |
 | 0     | ![](assets/creatures/druid/walk-in-place/0.png) |
 | 1     | ![](assets/creatures/druid/walk-in-place/1.png) |
 | 2     | ![](assets/creatures/druid/walk-in-place/2.png) |
@@ -1019,20 +1273,37 @@
 
 ### Combat
 
-| Selection Image                           |
-| ----------------------------------------- |
-| ![](assets/creatures/druid/selection.png) |
+| Selection Image                                  |
+| ------------------------------------------------ |
+| ![](assets/creatures/druid/combat/selection.png) |
 
 #### Walk
 
-| Frame | Image                                  |
-| ----- | -------------------------------------- |
-| 0     | ![](assets/creatures/druid/walk/0.png) |
-| 1     | ![](assets/creatures/druid/walk/1.png) |
-| 2     | ![](assets/creatures/druid/walk/2.png) |
-| 3     | ![](assets/creatures/druid/walk/3.png) |
-| 4     | ![](assets/creatures/druid/walk/4.png) |
-| 5     | ![](assets/creatures/druid/walk/5.png) |
+| Frame | Image                                         |
+| ----- | --------------------------------------------- |
+| 0     | ![](assets/creatures/druid/combat/walk/0.png) |
+| 1     | ![](assets/creatures/druid/combat/walk/1.png) |
+| 2     | ![](assets/creatures/druid/combat/walk/2.png) |
+| 3     | ![](assets/creatures/druid/combat/walk/3.png) |
+| 4     | ![](assets/creatures/druid/combat/walk/4.png) |
+| 5     | ![](assets/creatures/druid/combat/walk/5.png) |
+
+#### Attack
+
+| Frame | Image                                               |
+| ----- | --------------------------------------------------- |
+| 0     | ![](assets/creatures/druid/combat/attack/0.png)     |
+| 1     | ![](assets/creatures/druid/combat/attack/1.png)     |
+| 2     | ![](assets/creatures/druid/combat/attack/2.png)     |
+| Up    | ![](assets/creatures/druid/combat/attack/up.png)    |
+| Front | ![](assets/creatures/druid/combat/attack/front.png) |
+| Down  | ![](assets/creatures/druid/combat/attack/down.png)  |
+
+#### Damaged
+
+| Image                                          |
+| ---------------------------------------------- |
+| ![](assets/creatures/druid/combat/damaged.png) |
 
 ## Unicorn
 
@@ -1084,20 +1355,37 @@
 
 ### Combat
 
-| Selection Image                             |
-| ------------------------------------------- |
-| ![](assets/creatures/unicorn/selection.png) |
+| Selection Image                                    |
+| -------------------------------------------------- |
+| ![](assets/creatures/unicorn/combat/selection.png) |
 
 #### Walk
 
-| Frame | Image                                    |
-| ----- | ---------------------------------------- |
-| 0     | ![](assets/creatures/unicorn/walk/0.png) |
-| 1     | ![](assets/creatures/unicorn/walk/1.png) |
-| 2     | ![](assets/creatures/unicorn/walk/2.png) |
-| 3     | ![](assets/creatures/unicorn/walk/3.png) |
-| 4     | ![](assets/creatures/unicorn/walk/4.png) |
-| 5     | ![](assets/creatures/unicorn/walk/5.png) |
+| Frame | Image                                           |
+| ----- | ----------------------------------------------- |
+| 0     | ![](assets/creatures/unicorn/combat/walk/0.png) |
+| 1     | ![](assets/creatures/unicorn/combat/walk/1.png) |
+| 2     | ![](assets/creatures/unicorn/combat/walk/2.png) |
+| 3     | ![](assets/creatures/unicorn/combat/walk/3.png) |
+| 4     | ![](assets/creatures/unicorn/combat/walk/4.png) |
+| 5     | ![](assets/creatures/unicorn/combat/walk/5.png) |
+
+#### Attack
+
+| Frame | Image                                                 |
+| ----- | ----------------------------------------------------- |
+| 0     | ![](assets/creatures/unicorn/combat/attack/0.png)     |
+| 1     | ![](assets/creatures/unicorn/combat/attack/1.png)     |
+| 2     | ![](assets/creatures/unicorn/combat/attack/2.png)     |
+| Up    | ![](assets/creatures/unicorn/combat/attack/up.png)    |
+| Front | ![](assets/creatures/unicorn/combat/attack/front.png) |
+| Down  | ![](assets/creatures/unicorn/combat/attack/down.png)  |
+
+#### Damaged
+
+| Image                                            |
+| ------------------------------------------------ |
+| ![](assets/creatures/unicorn/combat/damaged.png) |
 
 ## Phoenix
 
@@ -1138,20 +1426,37 @@
 
 ### Combat
 
-| Selection Image                             |
-| ------------------------------------------- |
-| ![](assets/creatures/phoenix/selection.png) |
+| Selection Image                                    |
+| -------------------------------------------------- |
+| ![](assets/creatures/phoenix/combat/selection.png) |
 
 #### Walk
 
-| Frame | Image                                    |
-| ----- | ---------------------------------------- |
-| 0     | ![](assets/creatures/phoenix/walk/0.png) |
-| 1     | ![](assets/creatures/phoenix/walk/1.png) |
-| 2     | ![](assets/creatures/phoenix/walk/2.png) |
-| 3     | ![](assets/creatures/phoenix/walk/3.png) |
-| 4     | ![](assets/creatures/phoenix/walk/4.png) |
-| 5     | ![](assets/creatures/phoenix/walk/5.png) |
+| Frame | Image                                           |
+| ----- | ----------------------------------------------- |
+| 0     | ![](assets/creatures/phoenix/combat/walk/0.png) |
+| 1     | ![](assets/creatures/phoenix/combat/walk/1.png) |
+| 2     | ![](assets/creatures/phoenix/combat/walk/2.png) |
+| 3     | ![](assets/creatures/phoenix/combat/walk/3.png) |
+| 4     | ![](assets/creatures/phoenix/combat/walk/4.png) |
+| 5     | ![](assets/creatures/phoenix/combat/walk/5.png) |
+
+#### Attack
+
+| Frame | Image                                                                                                                                                                   |
+| ----- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 0     | ![](assets/creatures/phoenix/combat/attack/0.png)                                                                                                                       |
+| 1     | ![](assets/creatures/phoenix/combat/attack/1.png)                                                                                                                       |
+| 2     | ![](assets/creatures/phoenix/combat/attack/2.png)                                                                                                                       |
+| Up    | ![](assets/creatures/phoenix/combat/attack/up-0.png) ![](assets/creatures/phoenix/combat/attack/up-1.png) ![](assets/creatures/phoenix/combat/attack/up-2.png)          |
+| Front | ![](assets/creatures/phoenix/combat/attack/front-0.png) ![](assets/creatures/phoenix/combat/attack/front-1.png) ![](assets/creatures/phoenix/combat/attack/front-2.png) |
+| Down  | ![](assets/creatures/phoenix/combat/attack/down-0.png) ![](assets/creatures/phoenix/combat/attack/down-1.png) ![](assets/creatures/phoenix/combat/attack/down-2.png)    |
+
+#### Damaged
+
+| Image                                            |
+| ------------------------------------------------ |
+| ![](assets/creatures/phoenix/combat/damaged.png) |
 
 ## Centaur
 
@@ -1204,20 +1509,37 @@
 
 ### Combat
 
-| Selection Image                             |
-| ------------------------------------------- |
-| ![](assets/creatures/centaur/selection.png) |
+| Selection Image                                    |
+| -------------------------------------------------- |
+| ![](assets/creatures/centaur/combat/selection.png) |
 
 #### Walk
 
-| Frame | Image                                    |
-| ----- | ---------------------------------------- |
-| 0     | ![](assets/creatures/centaur/walk/0.png) |
-| 1     | ![](assets/creatures/centaur/walk/1.png) |
-| 2     | ![](assets/creatures/centaur/walk/2.png) |
-| 3     | ![](assets/creatures/centaur/walk/3.png) |
-| 4     | ![](assets/creatures/centaur/walk/4.png) |
-| 5     | ![](assets/creatures/centaur/walk/5.png) |
+| Frame | Image                                           |
+| ----- | ----------------------------------------------- |
+| 0     | ![](assets/creatures/centaur/combat/walk/0.png) |
+| 1     | ![](assets/creatures/centaur/combat/walk/1.png) |
+| 2     | ![](assets/creatures/centaur/combat/walk/2.png) |
+| 3     | ![](assets/creatures/centaur/combat/walk/3.png) |
+| 4     | ![](assets/creatures/centaur/combat/walk/4.png) |
+| 5     | ![](assets/creatures/centaur/combat/walk/5.png) |
+
+#### Attack
+
+| Frame | Image                                                 |
+| ----- | ----------------------------------------------------- |
+| 0     | ![](assets/creatures/centaur/combat/attack/0.png)     |
+| 1     | ![](assets/creatures/centaur/combat/attack/1.png)     |
+| 2     | ![](assets/creatures/centaur/combat/attack/2.png)     |
+| Up    | ![](assets/creatures/centaur/combat/attack/up.png)    |
+| Front | ![](assets/creatures/centaur/combat/attack/front.png) |
+| Down  | ![](assets/creatures/centaur/combat/attack/down.png)  |
+
+#### Damaged
+
+| Image                                            |
+| ------------------------------------------------ |
+| ![](assets/creatures/centaur/combat/damaged.png) |
 
 ## Gargoyle
 
@@ -1258,20 +1580,36 @@
 
 ### Combat
 
-| Selection Image                              |
-| -------------------------------------------- |
-| ![](assets/creatures/gargoyle/selection.png) |
+| Selection Image                                     |
+| --------------------------------------------------- |
+| ![](assets/creatures/gargoyle/combat/selection.png) |
 
 #### Walk
 
-| Frame | Image                                     |
-| ----- | ----------------------------------------- |
-| 0     | ![](assets/creatures/gargoyle/walk/0.png) |
-| 1     | ![](assets/creatures/gargoyle/walk/1.png) |
-| 2     | ![](assets/creatures/gargoyle/walk/2.png) |
-| 3     | ![](assets/creatures/gargoyle/walk/3.png) |
-| 4     | ![](assets/creatures/gargoyle/walk/4.png) |
-| 5     | ![](assets/creatures/gargoyle/walk/5.png) |
+| Frame | Image                                            |
+| ----- | ------------------------------------------------ |
+| 0     | ![](assets/creatures/gargoyle/combat/walk/0.png) |
+| 1     | ![](assets/creatures/gargoyle/combat/walk/1.png) |
+| 2     | ![](assets/creatures/gargoyle/combat/walk/2.png) |
+| 3     | ![](assets/creatures/gargoyle/combat/walk/3.png) |
+| 4     | ![](assets/creatures/gargoyle/combat/walk/4.png) |
+| 5     | ![](assets/creatures/gargoyle/combat/walk/5.png) |
+
+#### Attack
+
+| Frame | Image                                                  |
+| ----- | ------------------------------------------------------ |
+| 0     | ![](assets/creatures/gargoyle/combat/attack/0.png)     |
+| 1     | ![](assets/creatures/gargoyle/combat/attack/1.png)     |
+| Up    | ![](assets/creatures/gargoyle/combat/attack/up.png)    |
+| Front | ![](assets/creatures/gargoyle/combat/attack/front.png) |
+| Down  | ![](assets/creatures/gargoyle/combat/attack/down.png)  |
+
+#### Damaged
+
+| Image                                             |
+| ------------------------------------------------- |
+| ![](assets/creatures/gargoyle/combat/damaged.png) |
 
 ## Griffin
 
@@ -1312,20 +1650,36 @@
 
 ### Combat
 
-| Selection Image                             |
-| ------------------------------------------- |
-| ![](assets/creatures/griffin/selection.png) |
+| Selection Image                                    |
+| -------------------------------------------------- |
+| ![](assets/creatures/griffin/combat/selection.png) |
 
 #### Walk
 
-| Frame | Image                                    |
-| ----- | ---------------------------------------- |
-| 0     | ![](assets/creatures/griffin/walk/0.png) |
-| 1     | ![](assets/creatures/griffin/walk/1.png) |
-| 2     | ![](assets/creatures/griffin/walk/2.png) |
-| 3     | ![](assets/creatures/griffin/walk/3.png) |
-| 4     | ![](assets/creatures/griffin/walk/4.png) |
-| 5     | ![](assets/creatures/griffin/walk/5.png) |
+| Frame | Image                                           |
+| ----- | ----------------------------------------------- |
+| 0     | ![](assets/creatures/griffin/combat/walk/0.png) |
+| 1     | ![](assets/creatures/griffin/combat/walk/1.png) |
+| 2     | ![](assets/creatures/griffin/combat/walk/2.png) |
+| 3     | ![](assets/creatures/griffin/combat/walk/3.png) |
+| 4     | ![](assets/creatures/griffin/combat/walk/4.png) |
+| 5     | ![](assets/creatures/griffin/combat/walk/5.png) |
+
+#### Attack
+
+| Frame | Image                                                 |
+| ----- | ----------------------------------------------------- |
+| 0     | ![](assets/creatures/griffin/combat/attack/0.png)     |
+| 1     | ![](assets/creatures/griffin/combat/attack/1.png)     |
+| Up    | ![](assets/creatures/griffin/combat/attack/up.png)    |
+| Front | ![](assets/creatures/griffin/combat/attack/front.png) |
+| Down  | ![](assets/creatures/griffin/combat/attack/down.png)  |
+
+#### Damaged
+
+| Image                                            |
+| ------------------------------------------------ |
+| ![](assets/creatures/griffin/combat/damaged.png) |
 
 ## Minotaur
 
@@ -1350,8 +1704,8 @@
 
 ### Walk In Place
 
-| Frame | Image                                             |
-| ----- | ------------------------------------------------- |
+| Frame | Image                                              |
+| ----- | -------------------------------------------------- |
 | 0     | ![](assets/creatures/minotaur/walk-in-place/0.png) |
 | 1     | ![](assets/creatures/minotaur/walk-in-place/1.png) |
 | 2     | ![](assets/creatures/minotaur/walk-in-place/2.png) |
@@ -1377,20 +1731,37 @@
 
 ### Combat
 
-| Selection Image                              |
-| -------------------------------------------- |
-| ![](assets/creatures/minotaur/selection.png) |
+| Selection Image                                     |
+| --------------------------------------------------- |
+| ![](assets/creatures/minotaur/combat/selection.png) |
 
 #### Walk
 
-| Frame | Image                                     |
-| ----- | ----------------------------------------- |
-| 0     | ![](assets/creatures/minotaur/walk/0.png) |
-| 1     | ![](assets/creatures/minotaur/walk/1.png) |
-| 2     | ![](assets/creatures/minotaur/walk/2.png) |
-| 3     | ![](assets/creatures/minotaur/walk/3.png) |
-| 4     | ![](assets/creatures/minotaur/walk/4.png) |
-| 5     | ![](assets/creatures/minotaur/walk/5.png) |
+| Frame | Image                                            |
+| ----- | ------------------------------------------------ |
+| 0     | ![](assets/creatures/minotaur/combat/walk/0.png) |
+| 1     | ![](assets/creatures/minotaur/combat/walk/1.png) |
+| 2     | ![](assets/creatures/minotaur/combat/walk/2.png) |
+| 3     | ![](assets/creatures/minotaur/combat/walk/3.png) |
+| 4     | ![](assets/creatures/minotaur/combat/walk/4.png) |
+| 5     | ![](assets/creatures/minotaur/combat/walk/5.png) |
+
+#### Attack
+
+| Frame | Image                                                  |
+| ----- | ------------------------------------------------------ |
+| 0     | ![](assets/creatures/minotaur/combat/attack/0.png)     |
+| 1     | ![](assets/creatures/minotaur/combat/attack/1.png)     |
+| 2     | ![](assets/creatures/minotaur/combat/attack/2.png)     |
+| Up    | ![](assets/creatures/minotaur/combat/attack/up.png)    |
+| Front | ![](assets/creatures/minotaur/combat/attack/front.png) |
+| Down  | ![](assets/creatures/minotaur/combat/attack/down.png)  |
+
+#### Damaged
+
+| Image                                             |
+| ------------------------------------------------- |
+| ![](assets/creatures/minotaur/combat/damaged.png) |
 
 ## Hydra
 
@@ -1415,8 +1786,8 @@
 
 ### Walk In Place
 
-| Frame | Image                                             |
-| ----- | ------------------------------------------------- |
+| Frame | Image                                           |
+| ----- | ----------------------------------------------- |
 | 0     | ![](assets/creatures/hydra/walk-in-place/0.png) |
 | 1     | ![](assets/creatures/hydra/walk-in-place/1.png) |
 | 2     | ![](assets/creatures/hydra/walk-in-place/2.png) |
@@ -1442,20 +1813,36 @@
 
 ### Combat
 
-| Selection Image                           |
-| ----------------------------------------- |
-| ![](assets/creatures/hydra/selection.png) |
+| Selection Image                                  |
+| ------------------------------------------------ |
+| ![](assets/creatures/hydra/combat/selection.png) |
 
 #### Walk
 
-| Frame | Image                                  |
-| ----- | -------------------------------------- |
-| 0     | ![](assets/creatures/hydra/walk/0.png) |
-| 1     | ![](assets/creatures/hydra/walk/1.png) |
-| 2     | ![](assets/creatures/hydra/walk/2.png) |
-| 3     | ![](assets/creatures/hydra/walk/3.png) |
-| 4     | ![](assets/creatures/hydra/walk/4.png) |
-| 5     | ![](assets/creatures/hydra/walk/5.png) |
+| Frame | Image                                         |
+| ----- | --------------------------------------------- |
+| 0     | ![](assets/creatures/hydra/combat/walk/0.png) |
+| 1     | ![](assets/creatures/hydra/combat/walk/1.png) |
+| 2     | ![](assets/creatures/hydra/combat/walk/2.png) |
+| 3     | ![](assets/creatures/hydra/combat/walk/3.png) |
+| 4     | ![](assets/creatures/hydra/combat/walk/4.png) |
+| 5     | ![](assets/creatures/hydra/combat/walk/5.png) |
+
+#### Attack
+
+| Frame | Image                                           |
+| ----- | ----------------------------------------------- |
+| 0     | ![](assets/creatures/hydra/combat/attack/0.png) |
+| 1     | ![](assets/creatures/hydra/combat/attack/1.png) |
+| 2     | ![](assets/creatures/hydra/combat/attack/2.png) |
+| 3     | ![](assets/creatures/hydra/combat/attack/3.png) |
+| 4     | ![](assets/creatures/hydra/combat/attack/4.png) |
+
+#### Damaged
+
+| Image                                          |
+| ---------------------------------------------- |
+| ![](assets/creatures/hydra/combat/damaged.png) |
 
 ## Dragon
 
@@ -1496,20 +1883,37 @@
 
 ### Combat
 
-| Selection Image                            |
-| ------------------------------------------ |
-| ![](assets/creatures/dragon/selection.png) |
+| Selection Image                                   |
+| ------------------------------------------------- |
+| ![](assets/creatures/dragon/combat/selection.png) |
 
 #### Walk
 
-| Frame | Image                                   |
-| ----- | --------------------------------------- |
-| 0     | ![](assets/creatures/dragon/walk/0.png) |
-| 1     | ![](assets/creatures/dragon/walk/1.png) |
-| 2     | ![](assets/creatures/dragon/walk/2.png) |
-| 3     | ![](assets/creatures/dragon/walk/3.png) |
-| 4     | ![](assets/creatures/dragon/walk/4.png) |
-| 5     | ![](assets/creatures/dragon/walk/5.png) |
+| Frame | Image                                          |
+| ----- | ---------------------------------------------- |
+| 0     | ![](assets/creatures/dragon/combat/walk/0.png) |
+| 1     | ![](assets/creatures/dragon/combat/walk/1.png) |
+| 2     | ![](assets/creatures/dragon/combat/walk/2.png) |
+| 3     | ![](assets/creatures/dragon/combat/walk/3.png) |
+| 4     | ![](assets/creatures/dragon/combat/walk/4.png) |
+| 5     | ![](assets/creatures/dragon/combat/walk/5.png) |
+
+#### Attack
+
+| Frame | Image                                                                                                                                                                |
+| ----- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 0     | ![](assets/creatures/dragon/combat/attack/0.png)                                                                                                                     |
+| 1     | ![](assets/creatures/dragon/combat/attack/1.png)                                                                                                                     |
+| 2     | ![](assets/creatures/dragon/combat/attack/2.png)                                                                                                                     |
+| Up    | ![](assets/creatures/dragon/combat/attack/up-0.png) ![](assets/creatures/dragon/combat/attack/up-1.png) ![](assets/creatures/dragon/combat/attack/up-2.png)          |
+| Front | ![](assets/creatures/dragon/combat/attack/front-0.png) ![](assets/creatures/dragon/combat/attack/front-1.png) ![](assets/creatures/dragon/combat/attack/front-2.png) |
+| Down  | ![](assets/creatures/dragon/combat/attack/down-0.png) ![](assets/creatures/dragon/combat/attack/down-1.png) ![](assets/creatures/dragon/combat/attack/down-2.png)    |
+
+#### Damaged
+
+| Image                                           |
+| ----------------------------------------------- |
+| ![](assets/creatures/dragon/combat/damaged.png) |
 
 ## Rogue
 
@@ -1534,8 +1938,8 @@
 
 ### Walk In Place
 
-| Frame | Image                                             |
-| ----- | ------------------------------------------------- |
+| Frame | Image                                           |
+| ----- | ----------------------------------------------- |
 | 0     | ![](assets/creatures/rogue/walk-in-place/0.png) |
 | 1     | ![](assets/creatures/rogue/walk-in-place/1.png) |
 | 2     | ![](assets/creatures/rogue/walk-in-place/2.png) |
@@ -1561,20 +1965,37 @@
 
 ### Combat
 
-| Selection Image                           |
-| ----------------------------------------- |
-| ![](assets/creatures/rogue/selection.png) |
+| Selection Image                                  |
+| ------------------------------------------------ |
+| ![](assets/creatures/rogue/combat/selection.png) |
 
 #### Walk
 
-| Frame | Image                                  |
-| ----- | -------------------------------------- |
-| 0     | ![](assets/creatures/rogue/walk/0.png) |
-| 1     | ![](assets/creatures/rogue/walk/1.png) |
-| 2     | ![](assets/creatures/rogue/walk/2.png) |
-| 3     | ![](assets/creatures/rogue/walk/3.png) |
-| 4     | ![](assets/creatures/rogue/walk/4.png) |
-| 5     | ![](assets/creatures/rogue/walk/5.png) |
+| Frame | Image                                         |
+| ----- | --------------------------------------------- |
+| 0     | ![](assets/creatures/rogue/combat/walk/0.png) |
+| 1     | ![](assets/creatures/rogue/combat/walk/1.png) |
+| 2     | ![](assets/creatures/rogue/combat/walk/2.png) |
+| 3     | ![](assets/creatures/rogue/combat/walk/3.png) |
+| 4     | ![](assets/creatures/rogue/combat/walk/4.png) |
+| 5     | ![](assets/creatures/rogue/combat/walk/5.png) |
+
+#### Attack
+
+| Frame | Image                                               |
+| ----- | --------------------------------------------------- |
+| 0     | ![](assets/creatures/rogue/combat/attack/0.png)     |
+| 1     | ![](assets/creatures/rogue/combat/attack/1.png)     |
+| 2     | ![](assets/creatures/rogue/combat/attack/2.png)     |
+| Up    | ![](assets/creatures/rogue/combat/attack/up.png)    |
+| Front | ![](assets/creatures/rogue/combat/attack/front.png) |
+| Down  | ![](assets/creatures/rogue/combat/attack/down.png)  |
+
+#### Damaged
+
+| Image                                          |
+| ---------------------------------------------- |
+| ![](assets/creatures/rogue/combat/damaged.png) |
 
 ## Nomad
 
@@ -1599,8 +2020,8 @@
 
 ### Walk In Place
 
-| Frame | Image                                             |
-| ----- | ------------------------------------------------- |
+| Frame | Image                                           |
+| ----- | ----------------------------------------------- |
 | 0     | ![](assets/creatures/nomad/walk-in-place/0.png) |
 | 1     | ![](assets/creatures/nomad/walk-in-place/1.png) |
 | 2     | ![](assets/creatures/nomad/walk-in-place/2.png) |
@@ -1626,20 +2047,37 @@
 
 ### Combat
 
-| Selection Image                           |
-| ----------------------------------------- |
-| ![](assets/creatures/nomad/selection.png) |
+| Selection Image                                  |
+| ------------------------------------------------ |
+| ![](assets/creatures/nomad/combat/selection.png) |
 
 #### Walk
 
-| Frame | Image                                  |
-| ----- | -------------------------------------- |
-| 0     | ![](assets/creatures/nomad/walk/0.png) |
-| 1     | ![](assets/creatures/nomad/walk/1.png) |
-| 2     | ![](assets/creatures/nomad/walk/2.png) |
-| 3     | ![](assets/creatures/nomad/walk/3.png) |
-| 4     | ![](assets/creatures/nomad/walk/4.png) |
-| 5     | ![](assets/creatures/nomad/walk/5.png) |
+| Frame | Image                                         |
+| ----- | --------------------------------------------- |
+| 0     | ![](assets/creatures/nomad/combat/walk/0.png) |
+| 1     | ![](assets/creatures/nomad/combat/walk/1.png) |
+| 2     | ![](assets/creatures/nomad/combat/walk/2.png) |
+| 3     | ![](assets/creatures/nomad/combat/walk/3.png) |
+| 4     | ![](assets/creatures/nomad/combat/walk/4.png) |
+| 5     | ![](assets/creatures/nomad/combat/walk/5.png) |
+
+#### Attack
+
+| Frame | Image                                               |
+| ----- | --------------------------------------------------- |
+| 0     | ![](assets/creatures/nomad/combat/attack/0.png)     |
+| 1     | ![](assets/creatures/nomad/combat/attack/1.png)     |
+| 2     | ![](assets/creatures/nomad/combat/attack/2.png)     |
+| Up    | ![](assets/creatures/nomad/combat/attack/up.png)    |
+| Front | ![](assets/creatures/nomad/combat/attack/front.png) |
+| Down  | ![](assets/creatures/nomad/combat/attack/down.png)  |
+
+#### Damaged
+
+| Image                                          |
+| ---------------------------------------------- |
+| ![](assets/creatures/nomad/combat/damaged.png) |
 
 ## Ghost
 
@@ -1680,20 +2118,37 @@
 
 ### Combat
 
-| Selection Image                           |
-| ----------------------------------------- |
-| ![](assets/creatures/ghost/selection.png) |
+| Selection Image                                  |
+| ------------------------------------------------ |
+| ![](assets/creatures/ghost/combat/selection.png) |
 
 #### Walk
 
-| Frame | Image                                  |
-| ----- | -------------------------------------- |
-| 0     | ![](assets/creatures/ghost/walk/0.png) |
-| 1     | ![](assets/creatures/ghost/walk/1.png) |
-| 2     | ![](assets/creatures/ghost/walk/2.png) |
-| 3     | ![](assets/creatures/ghost/walk/3.png) |
-| 4     | ![](assets/creatures/ghost/walk/4.png) |
-| 5     | ![](assets/creatures/ghost/walk/5.png) |
+| Frame | Image                                         |
+| ----- | --------------------------------------------- |
+| 0     | ![](assets/creatures/ghost/combat/walk/0.png) |
+| 1     | ![](assets/creatures/ghost/combat/walk/1.png) |
+| 2     | ![](assets/creatures/ghost/combat/walk/2.png) |
+| 3     | ![](assets/creatures/ghost/combat/walk/3.png) |
+| 4     | ![](assets/creatures/ghost/combat/walk/4.png) |
+| 5     | ![](assets/creatures/ghost/combat/walk/5.png) |
+
+#### Attack
+
+| Frame | Image                                               |
+| ----- | --------------------------------------------------- |
+| 0     | ![](assets/creatures/ghost/combat/attack/0.png)     |
+| 1     | ![](assets/creatures/ghost/combat/attack/1.png)     |
+| 2     | ![](assets/creatures/ghost/combat/attack/2.png)     |
+| Up    | ![](assets/creatures/ghost/combat/attack/up.png)    |
+| Front | ![](assets/creatures/ghost/combat/attack/front.png) |
+| Down  | ![](assets/creatures/ghost/combat/attack/down.png)  |
+
+#### Damaged
+
+| Image                                          |
+| ---------------------------------------------- |
+| ![](assets/creatures/ghost/combat/damaged.png) |
 
 ## Genie
 
@@ -1734,17 +2189,34 @@
 
 ### Combat
 
-| Selection Image                           |
-| ----------------------------------------- |
-| ![](assets/creatures/genie/selection.png) |
+| Selection Image                                  |
+| ------------------------------------------------ |
+| ![](assets/creatures/genie/combat/selection.png) |
 
 #### Walk
 
-| Frame | Image                                  |
-| ----- | -------------------------------------- |
-| 0     | ![](assets/creatures/genie/walk/0.png) |
-| 1     | ![](assets/creatures/genie/walk/1.png) |
-| 2     | ![](assets/creatures/genie/walk/2.png) |
-| 3     | ![](assets/creatures/genie/walk/3.png) |
-| 4     | ![](assets/creatures/genie/walk/4.png) |
-| 5     | ![](assets/creatures/genie/walk/5.png) |
+| Frame | Image                                         |
+| ----- | --------------------------------------------- |
+| 0     | ![](assets/creatures/genie/combat/walk/0.png) |
+| 1     | ![](assets/creatures/genie/combat/walk/1.png) |
+| 2     | ![](assets/creatures/genie/combat/walk/2.png) |
+| 3     | ![](assets/creatures/genie/combat/walk/3.png) |
+| 4     | ![](assets/creatures/genie/combat/walk/4.png) |
+| 5     | ![](assets/creatures/genie/combat/walk/5.png) |
+
+#### Attack
+
+| Frame | Image                                               |
+| ----- | --------------------------------------------------- |
+| 0     | ![](assets/creatures/genie/combat/attack/0.png)     |
+| 1     | ![](assets/creatures/genie/combat/attack/1.png)     |
+| 2     | ![](assets/creatures/genie/combat/attack/2.png)     |
+| Up    | ![](assets/creatures/genie/combat/attack/up.png)    |
+| Front | ![](assets/creatures/genie/combat/attack/front.png) |
+| Down  | ![](assets/creatures/genie/combat/attack/down.png)  |
+
+#### Damaged
+
+| Image                                          |
+| ---------------------------------------------- |
+| ![](assets/creatures/genie/combat/damaged.png) |
