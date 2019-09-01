@@ -43,6 +43,17 @@
 | ------------------------------------------- |
 | ![](assets/creatures/peasant/selection.png) |
 
+#### Walk
+
+| Frame | Image                                    |
+| ----- | ---------------------------------------- |
+| 0     | ![](assets/creatures/peasant/walk/0.png) |
+| 1     | ![](assets/creatures/peasant/walk/1.png) |
+| 2     | ![](assets/creatures/peasant/walk/2.png) |
+| 3     | ![](assets/creatures/peasant/walk/3.png) |
+| 4     | ![](assets/creatures/peasant/walk/4.png) |
+| 5     | ![](assets/creatures/peasant/walk/5.png) |
+
 ## Archer
 
 | Field       | Value    |
@@ -71,8 +82,8 @@
 | ------------------------------------------- | ------------------------------------------ |
 | ![](assets/creatures/archer/icon-small.png) | ![](assets/creatures/archer/icon-tiny.png) |
 
-| Frame | Image                                         |
-| ----- | --------------------------------------------- |
+| Frame | Image                                        |
+| ----- | -------------------------------------------- |
 | 0     | ![](assets/creatures/archer/mapObject/0.png) |
 | 1     | ![](assets/creatures/archer/mapObject/1.png) |
 | 2     | ![](assets/creatures/archer/mapObject/2.png) |
@@ -86,6 +97,17 @@
 | Selection Image                            |
 | ------------------------------------------ |
 | ![](assets/creatures/archer/selection.png) |
+
+#### Walk
+
+| Frame | Image                                   |
+| ----- | --------------------------------------- |
+| 0     | ![](assets/creatures/archer/walk/0.png) |
+| 1     | ![](assets/creatures/archer/walk/1.png) |
+| 2     | ![](assets/creatures/archer/walk/2.png) |
+| 3     | ![](assets/creatures/archer/walk/3.png) |
+| 4     | ![](assets/creatures/archer/walk/4.png) |
+| 5     | ![](assets/creatures/archer/walk/5.png) |
 
 ## Pikeman
 
@@ -130,6 +152,17 @@
 | ------------------------------------------- |
 | ![](assets/creatures/pikeman/selection.png) |
 
+#### Walk
+
+| Frame | Image                                    |
+| ----- | ---------------------------------------- |
+| 0     | ![](assets/creatures/pikeman/walk/0.png) |
+| 1     | ![](assets/creatures/pikeman/walk/1.png) |
+| 2     | ![](assets/creatures/pikeman/walk/2.png) |
+| 3     | ![](assets/creatures/pikeman/walk/3.png) |
+| 4     | ![](assets/creatures/pikeman/walk/4.png) |
+| 5     | ![](assets/creatures/pikeman/walk/5.png) |
+
 ## Swordsman
 
 | Field       | Value     |
@@ -157,8 +190,8 @@
 | ---------------------------------------------- | --------------------------------------------- |
 | ![](assets/creatures/swordsman/icon-small.png) | ![](assets/creatures/swordsman/icon-tiny.png) |
 
-| Frame | Image                                         |
-| ----- | --------------------------------------------- |
+| Frame | Image                                           |
+| ----- | ----------------------------------------------- |
 | 0     | ![](assets/creatures/swordsman/mapObject/0.png) |
 | 1     | ![](assets/creatures/swordsman/mapObject/1.png) |
 | 2     | ![](assets/creatures/swordsman/mapObject/2.png) |
@@ -172,6 +205,17 @@
 | Selection Image                               |
 | --------------------------------------------- |
 | ![](assets/creatures/swordsman/selection.png) |
+
+#### Walk
+
+| Frame | Image                                      |
+| ----- | ------------------------------------------ |
+| 0     | ![](assets/creatures/swordsman/walk/0.png) |
+| 1     | ![](assets/creatures/swordsman/walk/1.png) |
+| 2     | ![](assets/creatures/swordsman/walk/2.png) |
+| 3     | ![](assets/creatures/swordsman/walk/3.png) |
+| 4     | ![](assets/creatures/swordsman/walk/4.png) |
+| 5     | ![](assets/creatures/swordsman/walk/5.png) |
 
 ## Cavalry
 
@@ -216,6 +260,17 @@
 | ------------------------------------------- |
 | ![](assets/creatures/cavalry/selection.png) |
 
+#### Walk
+
+| Frame | Image                                    |
+| ----- | ---------------------------------------- |
+| 0     | ![](assets/creatures/cavalry/walk/0.png) |
+| 1     | ![](assets/creatures/cavalry/walk/1.png) |
+| 2     | ![](assets/creatures/cavalry/walk/2.png) |
+| 3     | ![](assets/creatures/cavalry/walk/3.png) |
+| 4     | ![](assets/creatures/cavalry/walk/4.png) |
+| 5     | ![](assets/creatures/cavalry/walk/5.png) |
+
 ## Paladin
 
 | Field       | Value         |
@@ -259,6 +314,17 @@
 | ------------------------------------------- |
 | ![](assets/creatures/paladin/selection.png) |
 
+#### Walk
+
+| Frame | Image                                    |
+| ----- | ---------------------------------------- |
+| 0     | ![](assets/creatures/paladin/walk/0.png) |
+| 1     | ![](assets/creatures/paladin/walk/1.png) |
+| 2     | ![](assets/creatures/paladin/walk/2.png) |
+| 3     | ![](assets/creatures/paladin/walk/3.png) |
+| 4     | ![](assets/creatures/paladin/walk/4.png) |
+| 5     | ![](assets/creatures/paladin/walk/5.png) |
+
 ## Goblin
 
 | Field       | Value   |
@@ -286,8 +352,8 @@
 | ------------------------------------------- | ------------------------------------------ |
 | ![](assets/creatures/goblin/icon-small.png) | ![](assets/creatures/goblin/icon-tiny.png) |
 
-| Frame | Image                                         |
-| ----- | --------------------------------------------- |
+| Frame | Image                                        |
+| ----- | -------------------------------------------- |
 | 0     | ![](assets/creatures/goblin/mapObject/0.png) |
 | 1     | ![](assets/creatures/goblin/mapObject/1.png) |
 | 2     | ![](assets/creatures/goblin/mapObject/2.png) |
@@ -301,6 +367,17 @@
 | Selection Image                            |
 | ------------------------------------------ |
 | ![](assets/creatures/goblin/selection.png) |
+
+#### Walk
+
+| Frame | Image                                   |
+| ----- | --------------------------------------- |
+| 0     | ![](assets/creatures/goblin/walk/0.png) |
+| 1     | ![](assets/creatures/goblin/walk/1.png) |
+| 2     | ![](assets/creatures/goblin/walk/2.png) |
+| 3     | ![](assets/creatures/goblin/walk/3.png) |
+| 4     | ![](assets/creatures/goblin/walk/4.png) |
+| 5     | ![](assets/creatures/goblin/walk/5.png) |
 
 ## Orc
 
@@ -330,8 +407,8 @@
 | ---------------------------------------- | --------------------------------------- |
 | ![](assets/creatures/orc/icon-small.png) | ![](assets/creatures/orc/icon-tiny.png) |
 
-| Frame | Image                                         |
-| ----- | --------------------------------------------- |
+| Frame | Image                                     |
+| ----- | ----------------------------------------- |
 | 0     | ![](assets/creatures/orc/mapObject/0.png) |
 | 1     | ![](assets/creatures/orc/mapObject/1.png) |
 | 2     | ![](assets/creatures/orc/mapObject/2.png) |
@@ -345,6 +422,17 @@
 | Selection Image                         |
 | --------------------------------------- |
 | ![](assets/creatures/orc/selection.png) |
+
+#### Walk
+
+| Frame | Image                                |
+| ----- | ------------------------------------ |
+| 0     | ![](assets/creatures/orc/walk/0.png) |
+| 1     | ![](assets/creatures/orc/walk/1.png) |
+| 2     | ![](assets/creatures/orc/walk/2.png) |
+| 3     | ![](assets/creatures/orc/walk/3.png) |
+| 4     | ![](assets/creatures/orc/walk/4.png) |
+| 5     | ![](assets/creatures/orc/walk/5.png) |
 
 ## Wolf
 
@@ -373,8 +461,8 @@
 | ----------------------------------------- | ---------------------------------------- |
 | ![](assets/creatures/wolf/icon-small.png) | ![](assets/creatures/wolf/icon-tiny.png) |
 
-| Frame | Image                                         |
-| ----- | --------------------------------------------- |
+| Frame | Image                                      |
+| ----- | ------------------------------------------ |
 | 0     | ![](assets/creatures/wolf/mapObject/0.png) |
 | 1     | ![](assets/creatures/wolf/mapObject/1.png) |
 | 2     | ![](assets/creatures/wolf/mapObject/2.png) |
@@ -388,6 +476,17 @@
 | Selection Image                          |
 | ---------------------------------------- |
 | ![](assets/creatures/wolf/selection.png) |
+
+#### Walk
+
+| Frame | Image                                 |
+| ----- | ------------------------------------- |
+| 0     | ![](assets/creatures/wolf/walk/0.png) |
+| 1     | ![](assets/creatures/wolf/walk/1.png) |
+| 2     | ![](assets/creatures/wolf/walk/2.png) |
+| 3     | ![](assets/creatures/wolf/walk/3.png) |
+| 4     | ![](assets/creatures/wolf/walk/4.png) |
+| 5     | ![](assets/creatures/wolf/walk/5.png) |
 
 ## Ogre
 
@@ -416,8 +515,8 @@
 | ----------------------------------------- | ---------------------------------------- |
 | ![](assets/creatures/ogre/icon-small.png) | ![](assets/creatures/ogre/icon-tiny.png) |
 
-| Frame | Image                                         |
-| ----- | --------------------------------------------- |
+| Frame | Image                                      |
+| ----- | ------------------------------------------ |
 | 0     | ![](assets/creatures/ogre/mapObject/0.png) |
 | 1     | ![](assets/creatures/ogre/mapObject/1.png) |
 | 2     | ![](assets/creatures/ogre/mapObject/2.png) |
@@ -431,6 +530,17 @@
 | Selection Image                          |
 | ---------------------------------------- |
 | ![](assets/creatures/ogre/selection.png) |
+
+#### Walk
+
+| Frame | Image                                 |
+| ----- | ------------------------------------- |
+| 0     | ![](assets/creatures/ogre/walk/0.png) |
+| 1     | ![](assets/creatures/ogre/walk/1.png) |
+| 2     | ![](assets/creatures/ogre/walk/2.png) |
+| 3     | ![](assets/creatures/ogre/walk/3.png) |
+| 4     | ![](assets/creatures/ogre/walk/4.png) |
+| 5     | ![](assets/creatures/ogre/walk/5.png) |
 
 ## Troll
 
@@ -460,8 +570,8 @@
 | ------------------------------------------ | ----------------------------------------- |
 | ![](assets/creatures/troll/icon-small.png) | ![](assets/creatures/troll/icon-tiny.png) |
 
-| Frame | Image                                         |
-| ----- | --------------------------------------------- |
+| Frame | Image                                       |
+| ----- | ------------------------------------------- |
 | 0     | ![](assets/creatures/troll/mapObject/0.png) |
 | 1     | ![](assets/creatures/troll/mapObject/1.png) |
 | 2     | ![](assets/creatures/troll/mapObject/2.png) |
@@ -475,6 +585,17 @@
 | Selection Image                           |
 | ----------------------------------------- |
 | ![](assets/creatures/troll/selection.png) |
+
+#### Walk
+
+| Frame | Image                                  |
+| ----- | -------------------------------------- |
+| 0     | ![](assets/creatures/troll/walk/0.png) |
+| 1     | ![](assets/creatures/troll/walk/1.png) |
+| 2     | ![](assets/creatures/troll/walk/2.png) |
+| 3     | ![](assets/creatures/troll/walk/3.png) |
+| 4     | ![](assets/creatures/troll/walk/4.png) |
+| 5     | ![](assets/creatures/troll/walk/5.png) |
 
 ## Cyclops
 
@@ -519,6 +640,17 @@
 | ------------------------------------------- |
 | ![](assets/creatures/cyclops/selection.png) |
 
+#### Walk
+
+| Frame | Image                                    |
+| ----- | ---------------------------------------- |
+| 0     | ![](assets/creatures/cyclops/walk/0.png) |
+| 1     | ![](assets/creatures/cyclops/walk/1.png) |
+| 2     | ![](assets/creatures/cyclops/walk/2.png) |
+| 3     | ![](assets/creatures/cyclops/walk/3.png) |
+| 4     | ![](assets/creatures/cyclops/walk/4.png) |
+| 5     | ![](assets/creatures/cyclops/walk/5.png) |
+
 ## Sprite
 
 | Field       | Value                     |
@@ -546,8 +678,8 @@
 | ------------------------------------------- | ------------------------------------------ |
 | ![](assets/creatures/sprite/icon-small.png) | ![](assets/creatures/sprite/icon-tiny.png) |
 
-| Frame | Image                                         |
-| ----- | --------------------------------------------- |
+| Frame | Image                                        |
+| ----- | -------------------------------------------- |
 | 0     | ![](assets/creatures/sprite/mapObject/0.png) |
 | 1     | ![](assets/creatures/sprite/mapObject/1.png) |
 | 2     | ![](assets/creatures/sprite/mapObject/2.png) |
@@ -561,6 +693,17 @@
 | Selection Image                            |
 | ------------------------------------------ |
 | ![](assets/creatures/sprite/selection.png) |
+
+#### Walk
+
+| Frame | Image                                   |
+| ----- | --------------------------------------- |
+| 0     | ![](assets/creatures/sprite/walk/0.png) |
+| 1     | ![](assets/creatures/sprite/walk/1.png) |
+| 2     | ![](assets/creatures/sprite/walk/2.png) |
+| 3     | ![](assets/creatures/sprite/walk/3.png) |
+| 4     | ![](assets/creatures/sprite/walk/4.png) |
+| 5     | ![](assets/creatures/sprite/walk/5.png) |
 
 ## Dwarf
 
@@ -589,8 +732,8 @@
 | ------------------------------------------ | ----------------------------------------- |
 | ![](assets/creatures/dwarf/icon-small.png) | ![](assets/creatures/dwarf/icon-tiny.png) |
 
-| Frame | Image                                         |
-| ----- | --------------------------------------------- |
+| Frame | Image                                       |
+| ----- | ------------------------------------------- |
 | 0     | ![](assets/creatures/dwarf/mapObject/0.png) |
 | 1     | ![](assets/creatures/dwarf/mapObject/1.png) |
 | 2     | ![](assets/creatures/dwarf/mapObject/2.png) |
@@ -604,6 +747,17 @@
 | Selection Image                           |
 | ----------------------------------------- |
 | ![](assets/creatures/dwarf/selection.png) |
+
+#### Walk
+
+| Frame | Image                                  |
+| ----- | -------------------------------------- |
+| 0     | ![](assets/creatures/dwarf/walk/0.png) |
+| 1     | ![](assets/creatures/dwarf/walk/1.png) |
+| 2     | ![](assets/creatures/dwarf/walk/2.png) |
+| 3     | ![](assets/creatures/dwarf/walk/3.png) |
+| 4     | ![](assets/creatures/dwarf/walk/4.png) |
+| 5     | ![](assets/creatures/dwarf/walk/5.png) |
 
 ## Elf
 
@@ -633,8 +787,8 @@
 | ---------------------------------------- | --------------------------------------- |
 | ![](assets/creatures/elf/icon-small.png) | ![](assets/creatures/elf/icon-tiny.png) |
 
-| Frame | Image                                         |
-| ----- | --------------------------------------------- |
+| Frame | Image                                     |
+| ----- | ----------------------------------------- |
 | 0     | ![](assets/creatures/elf/mapObject/0.png) |
 | 1     | ![](assets/creatures/elf/mapObject/1.png) |
 | 2     | ![](assets/creatures/elf/mapObject/2.png) |
@@ -648,6 +802,17 @@
 | Selection Image                         |
 | --------------------------------------- |
 | ![](assets/creatures/elf/selection.png) |
+
+#### Walk
+
+| Frame | Image                                |
+| ----- | ------------------------------------ |
+| 0     | ![](assets/creatures/elf/walk/0.png) |
+| 1     | ![](assets/creatures/elf/walk/1.png) |
+| 2     | ![](assets/creatures/elf/walk/2.png) |
+| 3     | ![](assets/creatures/elf/walk/3.png) |
+| 4     | ![](assets/creatures/elf/walk/4.png) |
+| 5     | ![](assets/creatures/elf/walk/5.png) |
 
 ## Druid
 
@@ -677,8 +842,8 @@
 | ------------------------------------------ | ----------------------------------------- |
 | ![](assets/creatures/druid/icon-small.png) | ![](assets/creatures/druid/icon-tiny.png) |
 
-| Frame | Image                                         |
-| ----- | --------------------------------------------- |
+| Frame | Image                                       |
+| ----- | ------------------------------------------- |
 | 0     | ![](assets/creatures/druid/mapObject/0.png) |
 | 1     | ![](assets/creatures/druid/mapObject/1.png) |
 | 2     | ![](assets/creatures/druid/mapObject/2.png) |
@@ -692,6 +857,17 @@
 | Selection Image                           |
 | ----------------------------------------- |
 | ![](assets/creatures/druid/selection.png) |
+
+#### Walk
+
+| Frame | Image                                  |
+| ----- | -------------------------------------- |
+| 0     | ![](assets/creatures/druid/walk/0.png) |
+| 1     | ![](assets/creatures/druid/walk/1.png) |
+| 2     | ![](assets/creatures/druid/walk/2.png) |
+| 3     | ![](assets/creatures/druid/walk/3.png) |
+| 4     | ![](assets/creatures/druid/walk/4.png) |
+| 5     | ![](assets/creatures/druid/walk/5.png) |
 
 ## Unicorn
 
@@ -736,6 +912,17 @@
 | ------------------------------------------- |
 | ![](assets/creatures/unicorn/selection.png) |
 
+#### Walk
+
+| Frame | Image                                    |
+| ----- | ---------------------------------------- |
+| 0     | ![](assets/creatures/unicorn/walk/0.png) |
+| 1     | ![](assets/creatures/unicorn/walk/1.png) |
+| 2     | ![](assets/creatures/unicorn/walk/2.png) |
+| 3     | ![](assets/creatures/unicorn/walk/3.png) |
+| 4     | ![](assets/creatures/unicorn/walk/4.png) |
+| 5     | ![](assets/creatures/unicorn/walk/5.png) |
+
 ## Phoenix
 
 | Field       | Value                    |
@@ -778,6 +965,17 @@
 | Selection Image                             |
 | ------------------------------------------- |
 | ![](assets/creatures/phoenix/selection.png) |
+
+#### Walk
+
+| Frame | Image                                    |
+| ----- | ---------------------------------------- |
+| 0     | ![](assets/creatures/phoenix/walk/0.png) |
+| 1     | ![](assets/creatures/phoenix/walk/1.png) |
+| 2     | ![](assets/creatures/phoenix/walk/2.png) |
+| 3     | ![](assets/creatures/phoenix/walk/3.png) |
+| 4     | ![](assets/creatures/phoenix/walk/4.png) |
+| 5     | ![](assets/creatures/phoenix/walk/5.png) |
 
 ## Centaur
 
@@ -823,6 +1021,17 @@
 | ------------------------------------------- |
 | ![](assets/creatures/centaur/selection.png) |
 
+#### Walk
+
+| Frame | Image                                    |
+| ----- | ---------------------------------------- |
+| 0     | ![](assets/creatures/centaur/walk/0.png) |
+| 1     | ![](assets/creatures/centaur/walk/1.png) |
+| 2     | ![](assets/creatures/centaur/walk/2.png) |
+| 3     | ![](assets/creatures/centaur/walk/3.png) |
+| 4     | ![](assets/creatures/centaur/walk/4.png) |
+| 5     | ![](assets/creatures/centaur/walk/5.png) |
+
 ## Gargoyle
 
 | Field       | Value     |
@@ -850,8 +1059,8 @@
 | --------------------------------------------- | -------------------------------------------- |
 | ![](assets/creatures/gargoyle/icon-small.png) | ![](assets/creatures/gargoyle/icon-tiny.png) |
 
-| Frame | Image                                         |
-| ----- | --------------------------------------------- |
+| Frame | Image                                          |
+| ----- | ---------------------------------------------- |
 | 0     | ![](assets/creatures/gargoyle/mapObject/0.png) |
 | 1     | ![](assets/creatures/gargoyle/mapObject/1.png) |
 | 2     | ![](assets/creatures/gargoyle/mapObject/2.png) |
@@ -865,6 +1074,17 @@
 | Selection Image                              |
 | -------------------------------------------- |
 | ![](assets/creatures/gargoyle/selection.png) |
+
+#### Walk
+
+| Frame | Image                                     |
+| ----- | ----------------------------------------- |
+| 0     | ![](assets/creatures/gargoyle/walk/0.png) |
+| 1     | ![](assets/creatures/gargoyle/walk/1.png) |
+| 2     | ![](assets/creatures/gargoyle/walk/2.png) |
+| 3     | ![](assets/creatures/gargoyle/walk/3.png) |
+| 4     | ![](assets/creatures/gargoyle/walk/4.png) |
+| 5     | ![](assets/creatures/gargoyle/walk/5.png) |
 
 ## Griffin
 
@@ -909,6 +1129,17 @@
 | ------------------------------------------- |
 | ![](assets/creatures/griffin/selection.png) |
 
+#### Walk
+
+| Frame | Image                                    |
+| ----- | ---------------------------------------- |
+| 0     | ![](assets/creatures/griffin/walk/0.png) |
+| 1     | ![](assets/creatures/griffin/walk/1.png) |
+| 2     | ![](assets/creatures/griffin/walk/2.png) |
+| 3     | ![](assets/creatures/griffin/walk/3.png) |
+| 4     | ![](assets/creatures/griffin/walk/4.png) |
+| 5     | ![](assets/creatures/griffin/walk/5.png) |
+
 ## Minotaur
 
 | Field       | Value     |
@@ -936,8 +1167,8 @@
 | --------------------------------------------- | -------------------------------------------- |
 | ![](assets/creatures/minotaur/icon-small.png) | ![](assets/creatures/minotaur/icon-tiny.png) |
 
-| Frame | Image                                         |
-| ----- | --------------------------------------------- |
+| Frame | Image                                          |
+| ----- | ---------------------------------------------- |
 | 0     | ![](assets/creatures/minotaur/mapObject/0.png) |
 | 1     | ![](assets/creatures/minotaur/mapObject/1.png) |
 | 2     | ![](assets/creatures/minotaur/mapObject/2.png) |
@@ -951,6 +1182,17 @@
 | Selection Image                              |
 | -------------------------------------------- |
 | ![](assets/creatures/minotaur/selection.png) |
+
+#### Walk
+
+| Frame | Image                                     |
+| ----- | ----------------------------------------- |
+| 0     | ![](assets/creatures/minotaur/walk/0.png) |
+| 1     | ![](assets/creatures/minotaur/walk/1.png) |
+| 2     | ![](assets/creatures/minotaur/walk/2.png) |
+| 3     | ![](assets/creatures/minotaur/walk/3.png) |
+| 4     | ![](assets/creatures/minotaur/walk/4.png) |
+| 5     | ![](assets/creatures/minotaur/walk/5.png) |
 
 ## Hydra
 
@@ -979,8 +1221,8 @@
 | ------------------------------------------ | ----------------------------------------- |
 | ![](assets/creatures/hydra/icon-small.png) | ![](assets/creatures/hydra/icon-tiny.png) |
 
-| Frame | Image                                         |
-| ----- | --------------------------------------------- |
+| Frame | Image                                       |
+| ----- | ------------------------------------------- |
 | 0     | ![](assets/creatures/hydra/mapObject/0.png) |
 | 1     | ![](assets/creatures/hydra/mapObject/1.png) |
 | 2     | ![](assets/creatures/hydra/mapObject/2.png) |
@@ -994,6 +1236,17 @@
 | Selection Image                           |
 | ----------------------------------------- |
 | ![](assets/creatures/hydra/selection.png) |
+
+#### Walk
+
+| Frame | Image                                  |
+| ----- | -------------------------------------- |
+| 0     | ![](assets/creatures/hydra/walk/0.png) |
+| 1     | ![](assets/creatures/hydra/walk/1.png) |
+| 2     | ![](assets/creatures/hydra/walk/2.png) |
+| 3     | ![](assets/creatures/hydra/walk/3.png) |
+| 4     | ![](assets/creatures/hydra/walk/4.png) |
+| 5     | ![](assets/creatures/hydra/walk/5.png) |
 
 ## Dragon
 
@@ -1022,8 +1275,8 @@
 | ------------------------------------------- | ------------------------------------------ |
 | ![](assets/creatures/dragon/icon-small.png) | ![](assets/creatures/dragon/icon-tiny.png) |
 
-| Frame | Image                                         |
-| ----- | --------------------------------------------- |
+| Frame | Image                                        |
+| ----- | -------------------------------------------- |
 | 0     | ![](assets/creatures/dragon/mapObject/0.png) |
 | 1     | ![](assets/creatures/dragon/mapObject/1.png) |
 | 2     | ![](assets/creatures/dragon/mapObject/2.png) |
@@ -1037,6 +1290,17 @@
 | Selection Image                            |
 | ------------------------------------------ |
 | ![](assets/creatures/dragon/selection.png) |
+
+#### Walk
+
+| Frame | Image                                   |
+| ----- | --------------------------------------- |
+| 0     | ![](assets/creatures/dragon/walk/0.png) |
+| 1     | ![](assets/creatures/dragon/walk/1.png) |
+| 2     | ![](assets/creatures/dragon/walk/2.png) |
+| 3     | ![](assets/creatures/dragon/walk/3.png) |
+| 4     | ![](assets/creatures/dragon/walk/4.png) |
+| 5     | ![](assets/creatures/dragon/walk/5.png) |
 
 ## Rogue
 
@@ -1065,8 +1329,8 @@
 | ------------------------------------------ | ----------------------------------------- |
 | ![](assets/creatures/rogue/icon-small.png) | ![](assets/creatures/rogue/icon-tiny.png) |
 
-| Frame | Image                                         |
-| ----- | --------------------------------------------- |
+| Frame | Image                                       |
+| ----- | ------------------------------------------- |
 | 0     | ![](assets/creatures/rogue/mapObject/0.png) |
 | 1     | ![](assets/creatures/rogue/mapObject/1.png) |
 | 2     | ![](assets/creatures/rogue/mapObject/2.png) |
@@ -1080,6 +1344,17 @@
 | Selection Image                           |
 | ----------------------------------------- |
 | ![](assets/creatures/rogue/selection.png) |
+
+#### Walk
+
+| Frame | Image                                  |
+| ----- | -------------------------------------- |
+| 0     | ![](assets/creatures/rogue/walk/0.png) |
+| 1     | ![](assets/creatures/rogue/walk/1.png) |
+| 2     | ![](assets/creatures/rogue/walk/2.png) |
+| 3     | ![](assets/creatures/rogue/walk/3.png) |
+| 4     | ![](assets/creatures/rogue/walk/4.png) |
+| 5     | ![](assets/creatures/rogue/walk/5.png) |
 
 ## Nomad
 
@@ -1108,8 +1383,8 @@
 | ------------------------------------------ | ----------------------------------------- |
 | ![](assets/creatures/nomad/icon-small.png) | ![](assets/creatures/nomad/icon-tiny.png) |
 
-| Frame | Image                                         |
-| ----- | --------------------------------------------- |
+| Frame | Image                                       |
+| ----- | ------------------------------------------- |
 | 0     | ![](assets/creatures/nomad/mapObject/0.png) |
 | 1     | ![](assets/creatures/nomad/mapObject/1.png) |
 | 2     | ![](assets/creatures/nomad/mapObject/2.png) |
@@ -1123,6 +1398,17 @@
 | Selection Image                           |
 | ----------------------------------------- |
 | ![](assets/creatures/nomad/selection.png) |
+
+#### Walk
+
+| Frame | Image                                  |
+| ----- | -------------------------------------- |
+| 0     | ![](assets/creatures/nomad/walk/0.png) |
+| 1     | ![](assets/creatures/nomad/walk/1.png) |
+| 2     | ![](assets/creatures/nomad/walk/2.png) |
+| 3     | ![](assets/creatures/nomad/walk/3.png) |
+| 4     | ![](assets/creatures/nomad/walk/4.png) |
+| 5     | ![](assets/creatures/nomad/walk/5.png) |
 
 ## Ghost
 
@@ -1151,8 +1437,8 @@
 | ------------------------------------------ | ----------------------------------------- |
 | ![](assets/creatures/ghost/icon-small.png) | ![](assets/creatures/ghost/icon-tiny.png) |
 
-| Frame | Image                                         |
-| ----- | --------------------------------------------- |
+| Frame | Image                                       |
+| ----- | ------------------------------------------- |
 | 0     | ![](assets/creatures/ghost/mapObject/0.png) |
 | 1     | ![](assets/creatures/ghost/mapObject/1.png) |
 | 2     | ![](assets/creatures/ghost/mapObject/2.png) |
@@ -1166,6 +1452,17 @@
 | Selection Image                           |
 | ----------------------------------------- |
 | ![](assets/creatures/ghost/selection.png) |
+
+#### Walk
+
+| Frame | Image                                  |
+| ----- | -------------------------------------- |
+| 0     | ![](assets/creatures/ghost/walk/0.png) |
+| 1     | ![](assets/creatures/ghost/walk/1.png) |
+| 2     | ![](assets/creatures/ghost/walk/2.png) |
+| 3     | ![](assets/creatures/ghost/walk/3.png) |
+| 4     | ![](assets/creatures/ghost/walk/4.png) |
+| 5     | ![](assets/creatures/ghost/walk/5.png) |
 
 ## Genie
 
@@ -1194,8 +1491,8 @@
 | ------------------------------------------ | ----------------------------------------- |
 | ![](assets/creatures/genie/icon-small.png) | ![](assets/creatures/genie/icon-tiny.png) |
 
-| Frame | Image                                         |
-| ----- | --------------------------------------------- |
+| Frame | Image                                       |
+| ----- | ------------------------------------------- |
 | 0     | ![](assets/creatures/genie/mapObject/0.png) |
 | 1     | ![](assets/creatures/genie/mapObject/1.png) |
 | 2     | ![](assets/creatures/genie/mapObject/2.png) |
@@ -1209,3 +1506,14 @@
 | Selection Image                           |
 | ----------------------------------------- |
 | ![](assets/creatures/genie/selection.png) |
+
+#### Walk
+
+| Frame | Image                                  |
+| ----- | -------------------------------------- |
+| 0     | ![](assets/creatures/genie/walk/0.png) |
+| 1     | ![](assets/creatures/genie/walk/1.png) |
+| 2     | ![](assets/creatures/genie/walk/2.png) |
+| 3     | ![](assets/creatures/genie/walk/3.png) |
+| 4     | ![](assets/creatures/genie/walk/4.png) |
+| 5     | ![](assets/creatures/genie/walk/5.png) |
