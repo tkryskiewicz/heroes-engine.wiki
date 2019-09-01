@@ -159,6 +159,24 @@
 | Front | ![](assets/creatures/archer/combat/attack/front.png) |
 | Down  | ![](assets/creatures/archer/combat/attack/down.png)  |
 
+#### Shoot
+
+| Frame | Image                                           |
+| ----- | ----------------------------------------------- |
+| 0     | ![](assets/creatures/archer/combat/shoot/0.png) |
+| 1     | ![](assets/creatures/archer/combat/shoot/1.png) |
+| 2     | ![](assets/creatures/archer/combat/shoot/2.png) |
+| 3     | ![](assets/creatures/archer/combat/shoot/3.png) |
+| 4     | ![](assets/creatures/archer/combat/shoot/4.png) |
+
+| Direction  | Image                                                               |
+| ---------- | ------------------------------------------------------------------- |
+| Up         | ![](assets/creatures/archer/combat/shoot/projectile/up.png)         |
+| Front-Up   | ![](assets/creatures/archer/combat/shoot/projectile/front-up.png)   |
+| Front      | ![](assets/creatures/archer/combat/shoot/projectile/front.png)      |
+| Front-Down | ![](assets/creatures/archer/combat/shoot/projectile/front-down.png) |
+| Down       | ![](assets/creatures/archer/combat/shoot/projectile/down.png)       |
+
 #### Damaged
 
 | Image                                           |
@@ -652,6 +670,24 @@
 | Front | ![](assets/creatures/orc/combat/attack/front.png) |
 | Down  | ![](assets/creatures/orc/combat/attack/down.png)  |
 
+#### Shoot
+
+| Frame | Image                                        |
+| ----- | -------------------------------------------- |
+| 0     | ![](assets/creatures/orc/combat/shoot/0.png) |
+| 1     | ![](assets/creatures/orc/combat/shoot/1.png) |
+| 2     | ![](assets/creatures/orc/combat/shoot/2.png) |
+| 3     | ![](assets/creatures/orc/combat/shoot/3.png) |
+| 4     | ![](assets/creatures/orc/combat/shoot/4.png) |
+
+| Direction  | Image                                                            |
+| ---------- | ---------------------------------------------------------------- |
+| Up         | ![](assets/creatures/orc/combat/shoot/projectile/up.png)         |
+| Front-Up   | ![](assets/creatures/orc/combat/shoot/projectile/front-up.png)   |
+| Front      | ![](assets/creatures/orc/combat/shoot/projectile/front.png)      |
+| Front-Down | ![](assets/creatures/orc/combat/shoot/projectile/front-down.png) |
+| Down       | ![](assets/creatures/orc/combat/shoot/projectile/down.png)       |
+
 #### Damaged
 
 | Image                                        |
@@ -897,6 +933,24 @@
 | Up    | ![](assets/creatures/troll/combat/attack/up.png)    |
 | Front | ![](assets/creatures/troll/combat/attack/front.png) |
 | Down  | ![](assets/creatures/troll/combat/attack/down.png)  |
+
+#### Shoot
+
+| Frame | Image                                          |
+| ----- | ---------------------------------------------- |
+| 0     | ![](assets/creatures/troll/combat/shoot/0.png) |
+| 1     | ![](assets/creatures/troll/combat/shoot/1.png) |
+| 2     | ![](assets/creatures/troll/combat/shoot/2.png) |
+| 3     | ![](assets/creatures/troll/combat/shoot/3.png) |
+| 4     | ![](assets/creatures/troll/combat/shoot/4.png) |
+
+| Direction  | Image                                                              |
+| ---------- | ------------------------------------------------------------------ |
+| Up         | ![](assets/creatures/troll/combat/shoot/projectile/up.png)         |
+| Front-Up   | ![](assets/creatures/troll/combat/shoot/projectile/front-up.png)   |
+| Front      | ![](assets/creatures/troll/combat/shoot/projectile/front.png)      |
+| Front-Down | ![](assets/creatures/troll/combat/shoot/projectile/front-down.png) |
+| Down       | ![](assets/creatures/troll/combat/shoot/projectile/down.png)       |
 
 #### Damaged
 
@@ -1216,6 +1270,24 @@
 | Front | ![](assets/creatures/elf/combat/attack/front.png) |
 | Down  | ![](assets/creatures/elf/combat/attack/down.png)  |
 
+#### Shoot
+
+| Frame | Image                                        |
+| ----- | -------------------------------------------- |
+| 0     | ![](assets/creatures/elf/combat/shoot/0.png) |
+| 1     | ![](assets/creatures/elf/combat/shoot/1.png) |
+| 2     | ![](assets/creatures/elf/combat/shoot/2.png) |
+| 3     | ![](assets/creatures/elf/combat/shoot/3.png) |
+| 4     | ![](assets/creatures/elf/combat/shoot/4.png) |
+
+| Direction  | Image                                                            |
+| ---------- | ---------------------------------------------------------------- |
+| Up         | ![](assets/creatures/elf/combat/shoot/projectile/up.png)         |
+| Front-Up   | ![](assets/creatures/elf/combat/shoot/projectile/front-up.png)   |
+| Front      | ![](assets/creatures/elf/combat/shoot/projectile/front.png)      |
+| Front-Down | ![](assets/creatures/elf/combat/shoot/projectile/front-down.png) |
+| Down       | ![](assets/creatures/elf/combat/shoot/projectile/down.png)       |
+
 #### Damaged
 
 | Image                                        |
@@ -1298,6 +1370,24 @@
 | Up    | ![](assets/creatures/druid/combat/attack/up.png)    |
 | Front | ![](assets/creatures/druid/combat/attack/front.png) |
 | Down  | ![](assets/creatures/druid/combat/attack/down.png)  |
+
+#### Shoot
+
+| Frame | Image                                          |
+| ----- | ---------------------------------------------- |
+| 0     | ![](assets/creatures/druid/combat/shoot/0.png) |
+| 1     | ![](assets/creatures/druid/combat/shoot/1.png) |
+| 2     | ![](assets/creatures/druid/combat/shoot/2.png) |
+| 3     | ![](assets/creatures/druid/combat/shoot/3.png) |
+| 4     | ![](assets/creatures/druid/combat/shoot/4.png) |
+
+| Direction  | Image                                                              |
+| ---------- | ------------------------------------------------------------------ |
+| Up         | ![](assets/creatures/druid/combat/shoot/projectile/up.png)         |
+| Front-Up   | ![](assets/creatures/druid/combat/shoot/projectile/front-up.png)   |
+| Front      | ![](assets/creatures/druid/combat/shoot/projectile/front.png)      |
+| Front-Down | ![](assets/creatures/druid/combat/shoot/projectile/front-down.png) |
+| Down       | ![](assets/creatures/druid/combat/shoot/projectile/down.png)       |
 
 #### Damaged
 
@@ -1534,6 +1624,24 @@
 | Up    | ![](assets/creatures/centaur/combat/attack/up.png)    |
 | Front | ![](assets/creatures/centaur/combat/attack/front.png) |
 | Down  | ![](assets/creatures/centaur/combat/attack/down.png)  |
+
+#### Shoot
+
+| Frame | Image                                            |
+| ----- | ------------------------------------------------ |
+| 0     | ![](assets/creatures/centaur/combat/shoot/0.png) |
+| 1     | ![](assets/creatures/centaur/combat/shoot/1.png) |
+| 2     | ![](assets/creatures/centaur/combat/shoot/2.png) |
+| 3     | ![](assets/creatures/centaur/combat/shoot/3.png) |
+| 4     | ![](assets/creatures/centaur/combat/shoot/4.png) |
+
+| Direction  | Image                                                                |
+| ---------- | -------------------------------------------------------------------- |
+| Up         | ![](assets/creatures/centaur/combat/shoot/projectile/up.png)         |
+| Front-Up   | ![](assets/creatures/centaur/combat/shoot/projectile/front-up.png)   |
+| Front      | ![](assets/creatures/centaur/combat/shoot/projectile/front.png)      |
+| Front-Down | ![](assets/creatures/centaur/combat/shoot/projectile/front-down.png) |
+| Down       | ![](assets/creatures/centaur/combat/shoot/projectile/down.png)       |
 
 #### Damaged
 
