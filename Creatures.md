@@ -21,6 +21,17 @@
 | -------------------------------------------- | --------------------------------------------- |
 | ![](assets/creatures/peasant/icon-large.png) | ![](assets/creatures/peasant/icon-medium.png) |
 
+### Walk In Place
+
+| Frame | Image                                             |
+| ----- | ------------------------------------------------- |
+| 0     | ![](assets/creatures/peasant/walk-in-place/0.png) |
+| 1     | ![](assets/creatures/peasant/walk-in-place/1.png) |
+| 2     | ![](assets/creatures/peasant/walk-in-place/2.png) |
+| 3     | ![](assets/creatures/peasant/walk-in-place/3.png) |
+| 4     | ![](assets/creatures/peasant/walk-in-place/4.png) |
+| 5     | ![](assets/creatures/peasant/walk-in-place/5.png) |
+
 ### Map Object
 
 | Image                                        | Small Image                                 |
@@ -76,6 +87,17 @@
 | ------------------------------------------- | -------------------------------------------- |
 | ![](assets/creatures/archer/icon-large.png) | ![](assets/creatures/archer/icon-medium.png) |
 
+### Walk In Place
+
+| Frame | Image                                             |
+| ----- | ------------------------------------------------- |
+| 0     | ![](assets/creatures/archer/walk-in-place/0.png) |
+| 1     | ![](assets/creatures/archer/walk-in-place/1.png) |
+| 2     | ![](assets/creatures/archer/walk-in-place/2.png) |
+| 3     | ![](assets/creatures/archer/walk-in-place/3.png) |
+| 4     | ![](assets/creatures/archer/walk-in-place/4.png) |
+| 5     | ![](assets/creatures/archer/walk-in-place/5.png) |
+
 ### Map Object
 
 | Image                                       | Small Image                                |
@@ -129,6 +151,17 @@
 | Large Image                                  | Medium Image                                  |
 | -------------------------------------------- | --------------------------------------------- |
 | ![](assets/creatures/pikeman/icon-large.png) | ![](assets/creatures/pikeman/icon-medium.png) |
+
+### Walk In Place
+
+| Frame | Image                                             |
+| ----- | ------------------------------------------------- |
+| 0     | ![](assets/creatures/pikeman/walk-in-place/0.png) |
+| 1     | ![](assets/creatures/pikeman/walk-in-place/1.png) |
+| 2     | ![](assets/creatures/pikeman/walk-in-place/2.png) |
+| 3     | ![](assets/creatures/pikeman/walk-in-place/3.png) |
+| 4     | ![](assets/creatures/pikeman/walk-in-place/4.png) |
+| 5     | ![](assets/creatures/pikeman/walk-in-place/5.png) |
 
 ### Map Object
 
@@ -184,6 +217,17 @@
 | ---------------------------------------------- | ----------------------------------------------- |
 | ![](assets/creatures/swordsman/icon-large.png) | ![](assets/creatures/swordsman/icon-medium.png) |
 
+### Walk In Place
+
+| Frame | Image                                             |
+| ----- | ------------------------------------------------- |
+| 0     | ![](assets/creatures/swordsman/walk-in-place/0.png) |
+| 1     | ![](assets/creatures/swordsman/walk-in-place/1.png) |
+| 2     | ![](assets/creatures/swordsman/walk-in-place/2.png) |
+| 3     | ![](assets/creatures/swordsman/walk-in-place/3.png) |
+| 4     | ![](assets/creatures/swordsman/walk-in-place/4.png) |
+| 5     | ![](assets/creatures/swordsman/walk-in-place/5.png) |
+
 ### Map Object
 
 | Image                                          | Small Image                                   |
@@ -237,6 +281,17 @@
 | Large Image                                  | Medium Image                                  |
 | -------------------------------------------- | --------------------------------------------- |
 | ![](assets/creatures/cavalry/icon-large.png) | ![](assets/creatures/cavalry/icon-medium.png) |
+
+### Walk In Place
+
+| Frame | Image                                             |
+| ----- | ------------------------------------------------- |
+| 0     | ![](assets/creatures/cavalry/walk-in-place/0.png) |
+| 1     | ![](assets/creatures/cavalry/walk-in-place/1.png) |
+| 2     | ![](assets/creatures/cavalry/walk-in-place/2.png) |
+| 3     | ![](assets/creatures/cavalry/walk-in-place/3.png) |
+| 4     | ![](assets/creatures/cavalry/walk-in-place/4.png) |
+| 5     | ![](assets/creatures/cavalry/walk-in-place/5.png) |
 
 ### Map Object
 
@@ -292,6 +347,17 @@
 | -------------------------------------------- | --------------------------------------------- |
 | ![](assets/creatures/paladin/icon-large.png) | ![](assets/creatures/paladin/icon-medium.png) |
 
+### Walk In Place
+
+| Frame | Image                                             |
+| ----- | ------------------------------------------------- |
+| 0     | ![](assets/creatures/paladin/walk-in-place/0.png) |
+| 1     | ![](assets/creatures/paladin/walk-in-place/1.png) |
+| 2     | ![](assets/creatures/paladin/walk-in-place/2.png) |
+| 3     | ![](assets/creatures/paladin/walk-in-place/3.png) |
+| 4     | ![](assets/creatures/paladin/walk-in-place/4.png) |
+| 5     | ![](assets/creatures/paladin/walk-in-place/5.png) |
+
 ### Map Object
 
 | Image                                        | Small Image                                 |
@@ -345,6 +411,17 @@
 | Large Image                                 | Medium Image                                 |
 | ------------------------------------------- | -------------------------------------------- |
 | ![](assets/creatures/goblin/icon-large.png) | ![](assets/creatures/goblin/icon-medium.png) |
+
+### Walk In Place
+
+| Frame | Image                                             |
+| ----- | ------------------------------------------------- |
+| 0     | ![](assets/creatures/goblin/walk-in-place/0.png) |
+| 1     | ![](assets/creatures/goblin/walk-in-place/1.png) |
+| 2     | ![](assets/creatures/goblin/walk-in-place/2.png) |
+| 3     | ![](assets/creatures/goblin/walk-in-place/3.png) |
+| 4     | ![](assets/creatures/goblin/walk-in-place/4.png) |
+| 5     | ![](assets/creatures/goblin/walk-in-place/5.png) |
 
 ### Map Object
 
@@ -401,6 +478,17 @@
 | ---------------------------------------- | ----------------------------------------- |
 | ![](assets/creatures/orc/icon-large.png) | ![](assets/creatures/orc/icon-medium.png) |
 
+### Walk In Place
+
+| Frame | Image                                             |
+| ----- | ------------------------------------------------- |
+| 0     | ![](assets/creatures/orc/walk-in-place/0.png) |
+| 1     | ![](assets/creatures/orc/walk-in-place/1.png) |
+| 2     | ![](assets/creatures/orc/walk-in-place/2.png) |
+| 3     | ![](assets/creatures/orc/walk-in-place/3.png) |
+| 4     | ![](assets/creatures/orc/walk-in-place/4.png) |
+| 5     | ![](assets/creatures/orc/walk-in-place/5.png) |
+
 ### Map Object
 
 | Image                                    | Small Image                             |
@@ -455,6 +543,17 @@
 | ----------------------------------------- | ------------------------------------------ |
 | ![](assets/creatures/wolf/icon-large.png) | ![](assets/creatures/wolf/icon-medium.png) |
 
+### Walk In Place
+
+| Frame | Image                                             |
+| ----- | ------------------------------------------------- |
+| 0     | ![](assets/creatures/wolf/walk-in-place/0.png) |
+| 1     | ![](assets/creatures/wolf/walk-in-place/1.png) |
+| 2     | ![](assets/creatures/wolf/walk-in-place/2.png) |
+| 3     | ![](assets/creatures/wolf/walk-in-place/3.png) |
+| 4     | ![](assets/creatures/wolf/walk-in-place/4.png) |
+| 5     | ![](assets/creatures/wolf/walk-in-place/5.png) |
+
 ### Map Object
 
 | Image                                     | Small Image                              |
@@ -508,6 +607,17 @@
 | Large Image                               | Medium Image                               |
 | ----------------------------------------- | ------------------------------------------ |
 | ![](assets/creatures/ogre/icon-large.png) | ![](assets/creatures/ogre/icon-medium.png) |
+
+### Walk In Place
+
+| Frame | Image                                             |
+| ----- | ------------------------------------------------- |
+| 0     | ![](assets/creatures/ogre/walk-in-place/0.png) |
+| 1     | ![](assets/creatures/ogre/walk-in-place/1.png) |
+| 2     | ![](assets/creatures/ogre/walk-in-place/2.png) |
+| 3     | ![](assets/creatures/ogre/walk-in-place/3.png) |
+| 4     | ![](assets/creatures/ogre/walk-in-place/4.png) |
+| 5     | ![](assets/creatures/ogre/walk-in-place/5.png) |
 
 ### Map Object
 
@@ -564,6 +674,17 @@
 | ------------------------------------------ | ------------------------------------------- |
 | ![](assets/creatures/troll/icon-large.png) | ![](assets/creatures/troll/icon-medium.png) |
 
+### Walk In Place
+
+| Frame | Image                                             |
+| ----- | ------------------------------------------------- |
+| 0     | ![](assets/creatures/troll/walk-in-place/0.png) |
+| 1     | ![](assets/creatures/troll/walk-in-place/1.png) |
+| 2     | ![](assets/creatures/troll/walk-in-place/2.png) |
+| 3     | ![](assets/creatures/troll/walk-in-place/3.png) |
+| 4     | ![](assets/creatures/troll/walk-in-place/4.png) |
+| 5     | ![](assets/creatures/troll/walk-in-place/5.png) |
+
 ### Map Object
 
 | Image                                      | Small Image                               |
@@ -617,6 +738,17 @@
 | Large Image                                  | Medium Image                                  |
 | -------------------------------------------- | --------------------------------------------- |
 | ![](assets/creatures/cyclops/icon-large.png) | ![](assets/creatures/cyclops/icon-medium.png) |
+
+### Walk In Place
+
+| Frame | Image                                             |
+| ----- | ------------------------------------------------- |
+| 0     | ![](assets/creatures/cyclops/walk-in-place/0.png) |
+| 1     | ![](assets/creatures/cyclops/walk-in-place/1.png) |
+| 2     | ![](assets/creatures/cyclops/walk-in-place/2.png) |
+| 3     | ![](assets/creatures/cyclops/walk-in-place/3.png) |
+| 4     | ![](assets/creatures/cyclops/walk-in-place/4.png) |
+| 5     | ![](assets/creatures/cyclops/walk-in-place/5.png) |
 
 ### Map Object
 
@@ -726,6 +858,17 @@
 | ------------------------------------------ | ------------------------------------------- |
 | ![](assets/creatures/dwarf/icon-large.png) | ![](assets/creatures/dwarf/icon-medium.png) |
 
+### Walk In Place
+
+| Frame | Image                                             |
+| ----- | ------------------------------------------------- |
+| 0     | ![](assets/creatures/dwarf/walk-in-place/0.png) |
+| 1     | ![](assets/creatures/dwarf/walk-in-place/1.png) |
+| 2     | ![](assets/creatures/dwarf/walk-in-place/2.png) |
+| 3     | ![](assets/creatures/dwarf/walk-in-place/3.png) |
+| 4     | ![](assets/creatures/dwarf/walk-in-place/4.png) |
+| 5     | ![](assets/creatures/dwarf/walk-in-place/5.png) |
+
 ### Map Object
 
 | Image                                      | Small Image                               |
@@ -780,6 +923,17 @@
 | Large Image                              | Medium Image                              |
 | ---------------------------------------- | ----------------------------------------- |
 | ![](assets/creatures/elf/icon-large.png) | ![](assets/creatures/elf/icon-medium.png) |
+
+### Walk In Place
+
+| Frame | Image                                             |
+| ----- | ------------------------------------------------- |
+| 0     | ![](assets/creatures/elf/walk-in-place/0.png) |
+| 1     | ![](assets/creatures/elf/walk-in-place/1.png) |
+| 2     | ![](assets/creatures/elf/walk-in-place/2.png) |
+| 3     | ![](assets/creatures/elf/walk-in-place/3.png) |
+| 4     | ![](assets/creatures/elf/walk-in-place/4.png) |
+| 5     | ![](assets/creatures/elf/walk-in-place/5.png) |
 
 ### Map Object
 
@@ -836,6 +990,17 @@
 | ------------------------------------------ | ------------------------------------------- |
 | ![](assets/creatures/druid/icon-large.png) | ![](assets/creatures/druid/icon-medium.png) |
 
+### Walk In Place
+
+| Frame | Image                                             |
+| ----- | ------------------------------------------------- |
+| 0     | ![](assets/creatures/druid/walk-in-place/0.png) |
+| 1     | ![](assets/creatures/druid/walk-in-place/1.png) |
+| 2     | ![](assets/creatures/druid/walk-in-place/2.png) |
+| 3     | ![](assets/creatures/druid/walk-in-place/3.png) |
+| 4     | ![](assets/creatures/druid/walk-in-place/4.png) |
+| 5     | ![](assets/creatures/druid/walk-in-place/5.png) |
+
 ### Map Object
 
 | Image                                      | Small Image                               |
@@ -889,6 +1054,17 @@
 | Large Image                                  | Medium Image                                  |
 | -------------------------------------------- | --------------------------------------------- |
 | ![](assets/creatures/unicorn/icon-large.png) | ![](assets/creatures/unicorn/icon-medium.png) |
+
+### Walk In Place
+
+| Frame | Image                                             |
+| ----- | ------------------------------------------------- |
+| 0     | ![](assets/creatures/unicorn/walk-in-place/0.png) |
+| 1     | ![](assets/creatures/unicorn/walk-in-place/1.png) |
+| 2     | ![](assets/creatures/unicorn/walk-in-place/2.png) |
+| 3     | ![](assets/creatures/unicorn/walk-in-place/3.png) |
+| 4     | ![](assets/creatures/unicorn/walk-in-place/4.png) |
+| 5     | ![](assets/creatures/unicorn/walk-in-place/5.png) |
 
 ### Map Object
 
@@ -998,6 +1174,17 @@
 | Large Image                                  | Medium Image                                  |
 | -------------------------------------------- | --------------------------------------------- |
 | ![](assets/creatures/centaur/icon-large.png) | ![](assets/creatures/centaur/icon-medium.png) |
+
+### Walk In Place
+
+| Frame | Image                                             |
+| ----- | ------------------------------------------------- |
+| 0     | ![](assets/creatures/centaur/walk-in-place/0.png) |
+| 1     | ![](assets/creatures/centaur/walk-in-place/1.png) |
+| 2     | ![](assets/creatures/centaur/walk-in-place/2.png) |
+| 3     | ![](assets/creatures/centaur/walk-in-place/3.png) |
+| 4     | ![](assets/creatures/centaur/walk-in-place/4.png) |
+| 5     | ![](assets/creatures/centaur/walk-in-place/5.png) |
 
 ### Map Object
 
@@ -1161,6 +1348,17 @@
 | --------------------------------------------- | ---------------------------------------------- |
 | ![](assets/creatures/minotaur/icon-large.png) | ![](assets/creatures/minotaur/icon-medium.png) |
 
+### Walk In Place
+
+| Frame | Image                                             |
+| ----- | ------------------------------------------------- |
+| 0     | ![](assets/creatures/minotaur/walk-in-place/0.png) |
+| 1     | ![](assets/creatures/minotaur/walk-in-place/1.png) |
+| 2     | ![](assets/creatures/minotaur/walk-in-place/2.png) |
+| 3     | ![](assets/creatures/minotaur/walk-in-place/3.png) |
+| 4     | ![](assets/creatures/minotaur/walk-in-place/4.png) |
+| 5     | ![](assets/creatures/minotaur/walk-in-place/5.png) |
+
 ### Map Object
 
 | Image                                         | Small Image                                  |
@@ -1214,6 +1412,17 @@
 | Large Image                                | Medium Image                                |
 | ------------------------------------------ | ------------------------------------------- |
 | ![](assets/creatures/hydra/icon-large.png) | ![](assets/creatures/hydra/icon-medium.png) |
+
+### Walk In Place
+
+| Frame | Image                                             |
+| ----- | ------------------------------------------------- |
+| 0     | ![](assets/creatures/hydra/walk-in-place/0.png) |
+| 1     | ![](assets/creatures/hydra/walk-in-place/1.png) |
+| 2     | ![](assets/creatures/hydra/walk-in-place/2.png) |
+| 3     | ![](assets/creatures/hydra/walk-in-place/3.png) |
+| 4     | ![](assets/creatures/hydra/walk-in-place/4.png) |
+| 5     | ![](assets/creatures/hydra/walk-in-place/5.png) |
 
 ### Map Object
 
@@ -1323,6 +1532,17 @@
 | ------------------------------------------ | ------------------------------------------- |
 | ![](assets/creatures/rogue/icon-large.png) | ![](assets/creatures/rogue/icon-medium.png) |
 
+### Walk In Place
+
+| Frame | Image                                             |
+| ----- | ------------------------------------------------- |
+| 0     | ![](assets/creatures/rogue/walk-in-place/0.png) |
+| 1     | ![](assets/creatures/rogue/walk-in-place/1.png) |
+| 2     | ![](assets/creatures/rogue/walk-in-place/2.png) |
+| 3     | ![](assets/creatures/rogue/walk-in-place/3.png) |
+| 4     | ![](assets/creatures/rogue/walk-in-place/4.png) |
+| 5     | ![](assets/creatures/rogue/walk-in-place/5.png) |
+
 ### Map Object
 
 | Image                                      | Small Image                               |
@@ -1376,6 +1596,17 @@
 | Large Image                                | Medium Image                                |
 | ------------------------------------------ | ------------------------------------------- |
 | ![](assets/creatures/nomad/icon-large.png) | ![](assets/creatures/nomad/icon-medium.png) |
+
+### Walk In Place
+
+| Frame | Image                                             |
+| ----- | ------------------------------------------------- |
+| 0     | ![](assets/creatures/nomad/walk-in-place/0.png) |
+| 1     | ![](assets/creatures/nomad/walk-in-place/1.png) |
+| 2     | ![](assets/creatures/nomad/walk-in-place/2.png) |
+| 3     | ![](assets/creatures/nomad/walk-in-place/3.png) |
+| 4     | ![](assets/creatures/nomad/walk-in-place/4.png) |
+| 5     | ![](assets/creatures/nomad/walk-in-place/5.png) |
 
 ### Map Object
 
