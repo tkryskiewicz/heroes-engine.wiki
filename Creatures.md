@@ -54,9 +54,9 @@
 | --------------------------------------------- |
 | ![](assets/creatures/peasant/combat/idle.png) |
 
-| Selection Image                                    |
+| Highlight Image                                    |
 | -------------------------------------------------- |
-| ![](assets/creatures/peasant/combat/selection.png) |
+| ![](assets/creatures/peasant/combat/highlight.png) |
 
 #### Walk
 
@@ -141,9 +141,9 @@
 | -------------------------------------------- |
 | ![](assets/creatures/archer/combat/idle.png) |
 
-| Selection Image                                   |
+| Highlight Image                                   |
 | ------------------------------------------------- |
-| ![](assets/creatures/archer/combat/selection.png) |
+| ![](assets/creatures/archer/combat/highlight.png) |
 
 #### Walk
 
@@ -245,9 +245,9 @@
 | --------------------------------------------- |
 | ![](assets/creatures/pikeman/combat/idle.png) |
 
-| Selection Image                                    |
+| Highlight Image                                    |
 | -------------------------------------------------- |
-| ![](assets/creatures/pikeman/combat/selection.png) |
+| ![](assets/creatures/pikeman/combat/highlight.png) |
 
 #### Walk
 
@@ -331,9 +331,9 @@
 | ----------------------------------------------- |
 | ![](assets/creatures/swordsman/combat/idle.png) |
 
-| Selection Image                                      |
+| Highlight Image                                      |
 | ---------------------------------------------------- |
-| ![](assets/creatures/swordsman/combat/selection.png) |
+| ![](assets/creatures/swordsman/combat/highlight.png) |
 
 #### Walk
 
@@ -417,9 +417,9 @@
 | --------------------------------------------- |
 | ![](assets/creatures/cavalry/combat/idle.png) |
 
-| Selection Image                                    |
+| Highlight Image                                    |
 | -------------------------------------------------- |
-| ![](assets/creatures/cavalry/combat/selection.png) |
+| ![](assets/creatures/cavalry/combat/highlight.png) |
 
 #### Walk
 
@@ -503,9 +503,9 @@
 | --------------------------------------------- |
 | ![](assets/creatures/paladin/combat/idle.png) |
 
-| Selection Image                                    |
+| Highlight Image                                    |
 | -------------------------------------------------- |
-| ![](assets/creatures/paladin/combat/selection.png) |
+| ![](assets/creatures/paladin/combat/highlight.png) |
 
 #### Walk
 
@@ -589,9 +589,9 @@
 | -------------------------------------------- |
 | ![](assets/creatures/goblin/combat/idle.png) |
 
-| Selection Image                                   |
+| Highlight Image                                   |
 | ------------------------------------------------- |
-| ![](assets/creatures/goblin/combat/selection.png) |
+| ![](assets/creatures/goblin/combat/highlight.png) |
 
 #### Walk
 
@@ -676,9 +676,9 @@
 | ----------------------------------------- |
 | ![](assets/creatures/orc/combat/idle.png) |
 
-| Selection Image                                |
+| Highlight Image                                |
 | ---------------------------------------------- |
-| ![](assets/creatures/orc/combat/selection.png) |
+| ![](assets/creatures/orc/combat/highlight.png) |
 
 #### Walk
 
@@ -780,9 +780,9 @@
 | ------------------------------------------ |
 | ![](assets/creatures/wolf/combat/idle.png) |
 
-| Selection Image                                 |
+| Highlight Image                                 |
 | ----------------------------------------------- |
-| ![](assets/creatures/wolf/combat/selection.png) |
+| ![](assets/creatures/wolf/combat/highlight.png) |
 
 #### Walk
 
@@ -865,9 +865,9 @@
 | ------------------------------------------ |
 | ![](assets/creatures/ogre/combat/idle.png) |
 
-| Selection Image                                 |
+| Highlight Image                                 |
 | ----------------------------------------------- |
-| ![](assets/creatures/ogre/combat/selection.png) |
+| ![](assets/creatures/ogre/combat/highlight.png) |
 
 #### Walk
 
@@ -952,9 +952,9 @@
 | ------------------------------------------- |
 | ![](assets/creatures/troll/combat/idle.png) |
 
-| Selection Image                                  |
+| Highlight Image                                  |
 | ------------------------------------------------ |
-| ![](assets/creatures/troll/combat/selection.png) |
+| ![](assets/creatures/troll/combat/highlight.png) |
 
 #### Walk
 
@@ -1056,9 +1056,9 @@
 | --------------------------------------------- |
 | ![](assets/creatures/cyclops/combat/idle.png) |
 
-| Selection Image                                    |
+| Highlight Image                                    |
 | -------------------------------------------------- |
-| ![](assets/creatures/cyclops/combat/selection.png) |
+| ![](assets/creatures/cyclops/combat/highlight.png) |
 
 #### Walk
 
@@ -1131,9 +1131,9 @@
 | -------------------------------------------- |
 | ![](assets/creatures/sprite/combat/idle.png) |
 
-| Selection Image                                   |
+| Highlight Image                                   |
 | ------------------------------------------------- |
-| ![](assets/creatures/sprite/combat/selection.png) |
+| ![](assets/creatures/sprite/combat/highlight.png) |
 
 #### Walk
 
@@ -1217,9 +1217,9 @@
 | ------------------------------------------- |
 | ![](assets/creatures/dwarf/combat/idle.png) |
 
-| Selection Image                                  |
+| Highlight Image                                  |
 | ------------------------------------------------ |
-| ![](assets/creatures/dwarf/combat/selection.png) |
+| ![](assets/creatures/dwarf/combat/highlight.png) |
 
 #### Walk
 
@@ -1304,9 +1304,9 @@
 | ----------------------------------------- |
 | ![](assets/creatures/elf/combat/idle.png) |
 
-| Selection Image                                |
+| Highlight Image                                |
 | ---------------------------------------------- |
-| ![](assets/creatures/elf/combat/selection.png) |
+| ![](assets/creatures/elf/combat/highlight.png) |
 
 #### Walk
 
@@ -1409,9 +1409,9 @@
 | ------------------------------------------- |
 | ![](assets/creatures/druid/combat/idle.png) |
 
-| Selection Image                                  |
+| Highlight Image                                  |
 | ------------------------------------------------ |
-| ![](assets/creatures/druid/combat/selection.png) |
+| ![](assets/creatures/druid/combat/highlight.png) |
 
 #### Walk
 
@@ -1513,9 +1513,9 @@
 | --------------------------------------------- |
 | ![](assets/creatures/unicorn/combat/idle.png) |
 
-| Selection Image                                    |
+| Highlight Image                                    |
 | -------------------------------------------------- |
-| ![](assets/creatures/unicorn/combat/selection.png) |
+| ![](assets/creatures/unicorn/combat/highlight.png) |
 
 #### Walk
 
@@ -1588,9 +1588,9 @@
 | --------------------------------------------- |
 | ![](assets/creatures/phoenix/combat/idle.png) |
 
-| Selection Image                                    |
+| Highlight Image                                    |
 | -------------------------------------------------- |
-| ![](assets/creatures/phoenix/combat/selection.png) |
+| ![](assets/creatures/phoenix/combat/highlight.png) |
 
 #### Walk
 
@@ -1675,9 +1675,9 @@
 | --------------------------------------------- |
 | ![](assets/creatures/centaur/combat/idle.png) |
 
-| Selection Image                                    |
+| Highlight Image                                    |
 | -------------------------------------------------- |
-| ![](assets/creatures/centaur/combat/selection.png) |
+| ![](assets/creatures/centaur/combat/highlight.png) |
 
 #### Walk
 
@@ -1768,9 +1768,9 @@
 | ---------------------------------------------- |
 | ![](assets/creatures/gargoyle/combat/idle.png) |
 
-| Selection Image                                     |
+| Highlight Image                                     |
 | --------------------------------------------------- |
-| ![](assets/creatures/gargoyle/combat/selection.png) |
+| ![](assets/creatures/gargoyle/combat/highlight.png) |
 
 #### Walk
 
@@ -1842,9 +1842,9 @@
 | --------------------------------------------- |
 | ![](assets/creatures/griffin/combat/idle.png) |
 
-| Selection Image                                    |
+| Highlight Image                                    |
 | -------------------------------------------------- |
-| ![](assets/creatures/griffin/combat/selection.png) |
+| ![](assets/creatures/griffin/combat/highlight.png) |
 
 #### Walk
 
@@ -1927,9 +1927,9 @@
 | ---------------------------------------------- |
 | ![](assets/creatures/minotaur/combat/idle.png) |
 
-| Selection Image                                     |
+| Highlight Image                                     |
 | --------------------------------------------------- |
-| ![](assets/creatures/minotaur/combat/selection.png) |
+| ![](assets/creatures/minotaur/combat/highlight.png) |
 
 #### Walk
 
@@ -2013,9 +2013,9 @@
 | ------------------------------------------- |
 | ![](assets/creatures/hydra/combat/idle.png) |
 
-| Selection Image                                  |
+| Highlight Image                                  |
 | ------------------------------------------------ |
-| ![](assets/creatures/hydra/combat/selection.png) |
+| ![](assets/creatures/hydra/combat/highlight.png) |
 
 #### Walk
 
@@ -2087,9 +2087,9 @@
 | -------------------------------------------- |
 | ![](assets/creatures/dragon/combat/idle.png) |
 
-| Selection Image                                   |
+| Highlight Image                                   |
 | ------------------------------------------------- |
-| ![](assets/creatures/dragon/combat/selection.png) |
+| ![](assets/creatures/dragon/combat/highlight.png) |
 
 #### Walk
 
@@ -2173,9 +2173,9 @@
 | ------------------------------------------- |
 | ![](assets/creatures/rogue/combat/idle.png) |
 
-| Selection Image                                  |
+| Highlight Image                                  |
 | ------------------------------------------------ |
-| ![](assets/creatures/rogue/combat/selection.png) |
+| ![](assets/creatures/rogue/combat/highlight.png) |
 
 #### Walk
 
@@ -2259,9 +2259,9 @@
 | ------------------------------------------- |
 | ![](assets/creatures/nomad/combat/idle.png) |
 
-| Selection Image                                  |
+| Highlight Image                                  |
 | ------------------------------------------------ |
-| ![](assets/creatures/nomad/combat/selection.png) |
+| ![](assets/creatures/nomad/combat/highlight.png) |
 
 #### Walk
 
@@ -2334,9 +2334,9 @@
 | ------------------------------------------- |
 | ![](assets/creatures/ghost/combat/idle.png) |
 
-| Selection Image                                  |
+| Highlight Image                                  |
 | ------------------------------------------------ |
-| ![](assets/creatures/ghost/combat/selection.png) |
+| ![](assets/creatures/ghost/combat/highlight.png) |
 
 #### Walk
 
@@ -2409,9 +2409,9 @@
 | ------------------------------------------- |
 | ![](assets/creatures/genie/combat/idle.png) |
 
-| Selection Image                                  |
+| Highlight Image                                  |
 | ------------------------------------------------ |
-| ![](assets/creatures/genie/combat/selection.png) |
+| ![](assets/creatures/genie/combat/highlight.png) |
 
 #### Walk
 
