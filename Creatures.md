@@ -14,6 +14,7 @@
 | Hit points  | 1        |
 | Size        | Small    |
 | Speed       | Slow     |
+| Shots       | None     |
 | Special     | None     |
 | Cost        | 20 gold  |
 
@@ -205,6 +206,7 @@
 | Hit points  | 15       |
 | Size        | Small    |
 | Speed       | Medium   |
+| Shots       | None     |
 | Special     | None     |
 | Cost        | 200 gold |
 
@@ -291,6 +293,7 @@
 | Hit points  | 25        |
 | Size        | Small     |
 | Speed       | Medium    |
+| Shots       | None      |
 | Special     | None      |
 | Cost        | 250 gold  |
 
@@ -377,6 +380,7 @@
 | Hit points  | 30        |
 | Size        | Big       |
 | Speed       | Fast      |
+| Shots       | None      |
 | Special     | None      |
 | Cost        | 300 gold  |
 
@@ -463,6 +467,7 @@
 | Hit points  | 50            |
 | Size        | Small         |
 | Speed       | Fast          |
+| Shots       | None          |
 | Special     | Attacks twice |
 | Cost        | 600 gold      |
 
@@ -549,6 +554,7 @@
 | Hit points  | 3       |
 | Size        | Small   |
 | Speed       | Medium  |
+| Shots       | None    |
 | Special     | None    |
 | Cost        | 40 gold |
 
@@ -740,6 +746,7 @@
 | Hit points  | 20            |
 | Size        | Big           |
 | Speed       | Fast          |
+| Shots       | None          |
 | Special     | Attacks twice |
 | Cost        | 200 gold      |
 
@@ -825,6 +832,7 @@
 | Hit points  | 40       |
 | Size        | Small    |
 | Speed       | Slow     |
+| Shots       | None     |
 | Special     | None     |
 | Cost        | 300 gold |
 
@@ -1016,6 +1024,7 @@
 | Hit points  | 80                                                     |
 | Size        | Small                                                  |
 | Speed       | Medium                                                 |
+| Shots       | None                                                   |
 | Special     | 20% chance to paralyze (for 3 turns)<br/>Breath attack |
 | Cost        | 750 gold + 1 crystal                                   |
 
@@ -1102,6 +1111,7 @@
 | Hit points  | 2                         |
 | Size        | Small                     |
 | Speed       | Medium                    |
+| Shots       | None                      |
 | Special     | Flying<br/>No retaliation |
 | Cost        | 50 golf                   |
 
@@ -1177,6 +1187,7 @@
 | Hit points  | 20                 |
 | Size        | Small              |
 | Speed       | Slow               |
+| Shots       | None               |
 | Special     | Resistant to magic |
 | Cost        | 200 gold           |
 
@@ -1473,6 +1484,7 @@
 | Hit points  | 40                                |
 | Size        | Big                               |
 | Speed       | Medium                            |
+| Shots       | None                              |
 | Special     | 20% chance to blind (for 3 turns) |
 | Cost        | 500 gold                          |
 
@@ -1559,6 +1571,7 @@
 | Hit points  | 100                      |
 | Size        | Big                      |
 | Speed       | Fast                     |
+| Shots       | None                     |
 | Special     | Flying<br/>Breath attack |
 | Cost        | 1500 gold + 1 mercury    |
 
@@ -1739,6 +1752,7 @@
 | Hit points  | 15        |
 | Size        | Small     |
 | Speed       | Fast      |
+| Shots       | None      |
 | Special     | Flying    |
 | Cost        | 200 gold  |
 
@@ -1813,6 +1827,7 @@
 | Hit points  | 25                           |
 | Size        | Big                          |
 | Speed       | Medium                       |
+| Shots       | None                         |
 | Special     | Flying<br/>Always retaliates |
 | Cost        | 300 gold                     |
 
@@ -1887,6 +1902,7 @@
 | Hit points  | 35        |
 | Size        | Small     |
 | Speed       | Medium    |
+| Shots       | None      |
 | Special     | None      |
 | Cost        | 400 gold  |
 
@@ -1973,6 +1989,7 @@
 | Hit points  | 75                                              |
 | Size        | Big                                             |
 | Speed       | Slow                                            |
+| Shots       | None                                            |
 | Special     | Attacks all adjacent enemies<br/>No retaliation |
 | Cost        | 800 gold                                        |
 
@@ -2058,6 +2075,7 @@
 | Hit points  | 200                                          |
 | Size        | Big                                          |
 | Speed       | Medium                                       |
+| Shots       | None                                         |
 | Special     | Flying<br/>Immune to magic<br/>Breath attack |
 | Cost        | 3000 gold + 1 sulfur                         |
 
@@ -2133,6 +2151,7 @@
 | Hit points  | 200            |
 | Size        | Small          |
 | Speed       | Medium         |
+| Shots       | None           |
 | Special     | No retaliation |
 | Cost        | 50 gold        |
 
@@ -2219,6 +2238,7 @@
 | Hit points  | 20       |
 | Size        | Big      |
 | Speed       | Fast     |
+| Shots       | None     |
 | Special     | None     |
 | Cost        | 200 gold |
 
@@ -2305,6 +2325,7 @@
 | Hit points  | 20                                    |
 | Size        | Small                                 |
 | Speed       | Medium                                |
+| Shots       | None                                  |
 | Special     | Undead<br/>Killed units become ghosts |
 | Cost        | N/A                                   |
 
@@ -2380,6 +2401,7 @@
 | Hit points  | 50                                         |
 | Size        | Small                                      |
 | Speed       | Fast                                       |
+| Shots       | None                                       |
 | Special     | Flying<br/>20% chance to halve enemy troop |
 | Cost        | 650 gold + 1 gems                          |
 
