@@ -17,9 +17,9 @@
 | Special     | None     |
 | Cost        | 20 gold  |
 
-| Large Image                                  | Medium Image                                  |
-| -------------------------------------------- | --------------------------------------------- |
-| ![](assets/creatures/peasant/icon-large.png) | ![](assets/creatures/peasant/icon-medium.png) |
+| Medium Image                                  |
+| --------------------------------------------- |
+| ![](assets/creatures/peasant/icon-medium.png) |
 
 ### Walk In Place
 
@@ -49,6 +49,10 @@
 | 6     | ![](assets/creatures/peasant/mapObject/6.png) |
 
 ### Combat
+
+| Image                                         |
+| --------------------------------------------- |
+| ![](assets/creatures/peasant/combat/idle.png) |
 
 | Selection Image                                    |
 | -------------------------------------------------- |
@@ -100,9 +104,9 @@
 | Special     | None     |
 | Cost        | 150 gold |
 
-| Large Image                                 | Medium Image                                 |
-| ------------------------------------------- | -------------------------------------------- |
-| ![](assets/creatures/archer/icon-large.png) | ![](assets/creatures/archer/icon-medium.png) |
+| Medium Image                                 |
+| -------------------------------------------- |
+| ![](assets/creatures/archer/icon-medium.png) |
 
 ### Walk In Place
 
@@ -132,6 +136,10 @@
 | 6     | ![](assets/creatures/archer/mapObject/6.png) |
 
 ### Combat
+
+| Image                                        |
+| -------------------------------------------- |
+| ![](assets/creatures/archer/combat/idle.png) |
 
 | Selection Image                                   |
 | ------------------------------------------------- |
@@ -200,9 +208,9 @@
 | Special     | None     |
 | Cost        | 200 gold |
 
-| Large Image                                  | Medium Image                                  |
-| -------------------------------------------- | --------------------------------------------- |
-| ![](assets/creatures/pikeman/icon-large.png) | ![](assets/creatures/pikeman/icon-medium.png) |
+| Medium Image                                  |
+| --------------------------------------------- |
+| ![](assets/creatures/pikeman/icon-medium.png) |
 
 ### Walk In Place
 
@@ -232,6 +240,10 @@
 | 6     | ![](assets/creatures/pikeman/mapObject/6.png) |
 
 ### Combat
+
+| Image                                         |
+| --------------------------------------------- |
+| ![](assets/creatures/pikeman/combat/idle.png) |
 
 | Selection Image                                    |
 | -------------------------------------------------- |
@@ -282,9 +294,9 @@
 | Special     | None      |
 | Cost        | 250 gold  |
 
-| Large Image                                    | Medium Image                                    |
-| ---------------------------------------------- | ----------------------------------------------- |
-| ![](assets/creatures/swordsman/icon-large.png) | ![](assets/creatures/swordsman/icon-medium.png) |
+| Medium Image                                    |
+| ----------------------------------------------- |
+| ![](assets/creatures/swordsman/icon-medium.png) |
 
 ### Walk In Place
 
@@ -314,6 +326,10 @@
 | 6     | ![](assets/creatures/swordsman/mapObject/6.png) |
 
 ### Combat
+
+| Image                                           |
+| ----------------------------------------------- |
+| ![](assets/creatures/swordsman/combat/idle.png) |
 
 | Selection Image                                      |
 | ---------------------------------------------------- |
@@ -364,9 +380,9 @@
 | Special     | None      |
 | Cost        | 300 gold  |
 
-| Large Image                                  | Medium Image                                  |
-| -------------------------------------------- | --------------------------------------------- |
-| ![](assets/creatures/cavalry/icon-large.png) | ![](assets/creatures/cavalry/icon-medium.png) |
+| Medium Image                                  |
+| --------------------------------------------- |
+| ![](assets/creatures/cavalry/icon-medium.png) |
 
 ### Walk In Place
 
@@ -396,6 +412,10 @@
 | 6     | ![](assets/creatures/cavalry/mapObject/6.png) |
 
 ### Combat
+
+| Image                                         |
+| --------------------------------------------- |
+| ![](assets/creatures/cavalry/combat/idle.png) |
 
 | Selection Image                                    |
 | -------------------------------------------------- |
@@ -446,9 +466,9 @@
 | Special     | Attacks twice |
 | Cost        | 600 gold      |
 
-| Large Image                                  | Medium Image                                  |
-| -------------------------------------------- | --------------------------------------------- |
-| ![](assets/creatures/paladin/icon-large.png) | ![](assets/creatures/paladin/icon-medium.png) |
+| Medium Image                                  |
+| --------------------------------------------- |
+| ![](assets/creatures/paladin/icon-medium.png) |
 
 ### Walk In Place
 
@@ -478,6 +498,10 @@
 | 6     | ![](assets/creatures/paladin/mapObject/6.png) |
 
 ### Combat
+
+| Image                                         |
+| --------------------------------------------- |
+| ![](assets/creatures/paladin/combat/idle.png) |
 
 | Selection Image                                    |
 | -------------------------------------------------- |
@@ -528,9 +552,9 @@
 | Special     | None    |
 | Cost        | 40 gold |
 
-| Large Image                                 | Medium Image                                 |
-| ------------------------------------------- | -------------------------------------------- |
-| ![](assets/creatures/goblin/icon-large.png) | ![](assets/creatures/goblin/icon-medium.png) |
+| Medium Image                                 |
+| -------------------------------------------- |
+| ![](assets/creatures/goblin/icon-medium.png) |
 
 ### Walk In Place
 
@@ -560,6 +584,10 @@
 | 6     | ![](assets/creatures/goblin/mapObject/6.png) |
 
 ### Combat
+
+| Image                                        |
+| -------------------------------------------- |
+| ![](assets/creatures/goblin/combat/idle.png) |
 
 | Selection Image                                   |
 | ------------------------------------------------- |
@@ -611,9 +639,9 @@
 | Special     | None     |
 | Cost        | 140 gold |
 
-| Large Image                              | Medium Image                              |
-| ---------------------------------------- | ----------------------------------------- |
-| ![](assets/creatures/orc/icon-large.png) | ![](assets/creatures/orc/icon-medium.png) |
+| Medium Image                              |
+| ----------------------------------------- |
+| ![](assets/creatures/orc/icon-medium.png) |
 
 ### Walk In Place
 
@@ -643,6 +671,10 @@
 | 6     | ![](assets/creatures/orc/mapObject/6.png) |
 
 ### Combat
+
+| Image                                     |
+| ----------------------------------------- |
+| ![](assets/creatures/orc/combat/idle.png) |
 
 | Selection Image                                |
 | ---------------------------------------------- |
@@ -711,9 +743,9 @@
 | Special     | Attacks twice |
 | Cost        | 200 gold      |
 
-| Large Image                               | Medium Image                               |
-| ----------------------------------------- | ------------------------------------------ |
-| ![](assets/creatures/wolf/icon-large.png) | ![](assets/creatures/wolf/icon-medium.png) |
+| Medium Image                               |
+| ------------------------------------------ |
+| ![](assets/creatures/wolf/icon-medium.png) |
 
 ### Walk In Place
 
@@ -743,6 +775,10 @@
 | 6     | ![](assets/creatures/wolf/mapObject/6.png) |
 
 ### Combat
+
+| Image                                      |
+| ------------------------------------------ |
+| ![](assets/creatures/wolf/combat/idle.png) |
 
 | Selection Image                                 |
 | ----------------------------------------------- |
@@ -792,9 +828,9 @@
 | Special     | None     |
 | Cost        | 300 gold |
 
-| Large Image                               | Medium Image                               |
-| ----------------------------------------- | ------------------------------------------ |
-| ![](assets/creatures/ogre/icon-large.png) | ![](assets/creatures/ogre/icon-medium.png) |
+| Medium Image                               |
+| ------------------------------------------ |
+| ![](assets/creatures/ogre/icon-medium.png) |
 
 ### Walk In Place
 
@@ -824,6 +860,10 @@
 | 6     | ![](assets/creatures/ogre/mapObject/6.png) |
 
 ### Combat
+
+| Image                                      |
+| ------------------------------------------ |
+| ![](assets/creatures/ogre/combat/idle.png) |
 
 | Selection Image                                 |
 | ----------------------------------------------- |
@@ -875,9 +915,9 @@
 | Special     | Regeneration |
 | Cost        | 600 gold     |
 
-| Large Image                                | Medium Image                                |
-| ------------------------------------------ | ------------------------------------------- |
-| ![](assets/creatures/troll/icon-large.png) | ![](assets/creatures/troll/icon-medium.png) |
+| Medium Image                                |
+| ------------------------------------------- |
+| ![](assets/creatures/troll/icon-medium.png) |
 
 ### Walk In Place
 
@@ -907,6 +947,10 @@
 | 6     | ![](assets/creatures/troll/mapObject/6.png) |
 
 ### Combat
+
+| Image                                       |
+| ------------------------------------------- |
+| ![](assets/creatures/troll/combat/idle.png) |
 
 | Selection Image                                  |
 | ------------------------------------------------ |
@@ -975,9 +1019,9 @@
 | Special     | 20% chance to paralyze (for 3 turns)<br/>Breath attack |
 | Cost        | 750 gold + 1 crystal                                   |
 
-| Large Image                                  | Medium Image                                  |
-| -------------------------------------------- | --------------------------------------------- |
-| ![](assets/creatures/cyclops/icon-large.png) | ![](assets/creatures/cyclops/icon-medium.png) |
+| Medium Image                                  |
+| --------------------------------------------- |
+| ![](assets/creatures/cyclops/icon-medium.png) |
 
 ### Walk In Place
 
@@ -1007,6 +1051,10 @@
 | 6     | ![](assets/creatures/cyclops/mapObject/6.png) |
 
 ### Combat
+
+| Image                                         |
+| --------------------------------------------- |
+| ![](assets/creatures/cyclops/combat/idle.png) |
 
 | Selection Image                                    |
 | -------------------------------------------------- |
@@ -1057,9 +1105,9 @@
 | Special     | Flying<br/>No retaliation |
 | Cost        | 50 golf                   |
 
-| Large Image                                 | Medium Image                                 |
-| ------------------------------------------- | -------------------------------------------- |
-| ![](assets/creatures/sprite/icon-large.png) | ![](assets/creatures/sprite/icon-medium.png) |
+| Medium Image                                 |
+| -------------------------------------------- |
+| ![](assets/creatures/sprite/icon-medium.png) |
 
 ### Map Object
 
@@ -1078,6 +1126,10 @@
 | 6     | ![](assets/creatures/sprite/mapObject/6.png) |
 
 ### Combat
+
+| Image                                        |
+| -------------------------------------------- |
+| ![](assets/creatures/sprite/combat/idle.png) |
 
 | Selection Image                                   |
 | ------------------------------------------------- |
@@ -1128,9 +1180,9 @@
 | Special     | Resistant to magic |
 | Cost        | 200 gold           |
 
-| Large Image                                | Medium Image                                |
-| ------------------------------------------ | ------------------------------------------- |
-| ![](assets/creatures/dwarf/icon-large.png) | ![](assets/creatures/dwarf/icon-medium.png) |
+| Medium Image                                |
+| ------------------------------------------- |
+| ![](assets/creatures/dwarf/icon-medium.png) |
 
 ### Walk In Place
 
@@ -1160,6 +1212,10 @@
 | 6     | ![](assets/creatures/dwarf/mapObject/6.png) |
 
 ### Combat
+
+| Image                                       |
+| ------------------------------------------- |
+| ![](assets/creatures/dwarf/combat/idle.png) |
 
 | Selection Image                                  |
 | ------------------------------------------------ |
@@ -1211,9 +1267,9 @@
 | Special     | Shoots twice |
 | Cost        | 250 gold     |
 
-| Large Image                              | Medium Image                              |
-| ---------------------------------------- | ----------------------------------------- |
-| ![](assets/creatures/elf/icon-large.png) | ![](assets/creatures/elf/icon-medium.png) |
+| Medium Image                              |
+| ----------------------------------------- |
+| ![](assets/creatures/elf/icon-medium.png) |
 
 ### Walk In Place
 
@@ -1243,6 +1299,10 @@
 | 6     | ![](assets/creatures/elf/mapObject/6.png) |
 
 ### Combat
+
+| Image                                     |
+| ----------------------------------------- |
+| ![](assets/creatures/elf/combat/idle.png) |
 
 | Selection Image                                |
 | ---------------------------------------------- |
@@ -1312,9 +1372,9 @@
 | Special     | None     |
 | Cost        | 350 gold |
 
-| Large Image                                | Medium Image                                |
-| ------------------------------------------ | ------------------------------------------- |
-| ![](assets/creatures/druid/icon-large.png) | ![](assets/creatures/druid/icon-medium.png) |
+| Medium Image                                |
+| ------------------------------------------- |
+| ![](assets/creatures/druid/icon-medium.png) |
 
 ### Walk In Place
 
@@ -1344,6 +1404,10 @@
 | 6     | ![](assets/creatures/druid/mapObject/6.png) |
 
 ### Combat
+
+| Image                                       |
+| ------------------------------------------- |
+| ![](assets/creatures/druid/combat/idle.png) |
 
 | Selection Image                                  |
 | ------------------------------------------------ |
@@ -1412,9 +1476,9 @@
 | Special     | 20% chance to blind (for 3 turns) |
 | Cost        | 500 gold                          |
 
-| Large Image                                  | Medium Image                                  |
-| -------------------------------------------- | --------------------------------------------- |
-| ![](assets/creatures/unicorn/icon-large.png) | ![](assets/creatures/unicorn/icon-medium.png) |
+| Medium Image                                  |
+| --------------------------------------------- |
+| ![](assets/creatures/unicorn/icon-medium.png) |
 
 ### Walk In Place
 
@@ -1444,6 +1508,10 @@
 | 6     | ![](assets/creatures/unicorn/mapObject/6.png) |
 
 ### Combat
+
+| Image                                         |
+| --------------------------------------------- |
+| ![](assets/creatures/unicorn/combat/idle.png) |
 
 | Selection Image                                    |
 | -------------------------------------------------- |
@@ -1494,9 +1562,9 @@
 | Special     | Flying<br/>Breath attack |
 | Cost        | 1500 gold + 1 mercury    |
 
-| Large Image                                  | Medium Image                                  |
-| -------------------------------------------- | --------------------------------------------- |
-| ![](assets/creatures/phoenix/icon-large.png) | ![](assets/creatures/phoenix/icon-medium.png) |
+| Medium Image                                  |
+| --------------------------------------------- |
+| ![](assets/creatures/phoenix/icon-medium.png) |
 
 ### Map Object
 
@@ -1515,6 +1583,10 @@
 | 6     | ![](assets/creatures/phoenix/mapObject/6.png) |
 
 ### Combat
+
+| Image                                         |
+| --------------------------------------------- |
+| ![](assets/creatures/phoenix/combat/idle.png) |
 
 | Selection Image                                    |
 | -------------------------------------------------- |
@@ -1566,9 +1638,9 @@
 | Special     | None     |
 | Cost        | 60 gold  |
 
-| Large Image                                  | Medium Image                                  |
-| -------------------------------------------- | --------------------------------------------- |
-| ![](assets/creatures/centaur/icon-large.png) | ![](assets/creatures/centaur/icon-medium.png) |
+| Medium Image                                  |
+| --------------------------------------------- |
+| ![](assets/creatures/centaur/icon-medium.png) |
 
 ### Walk In Place
 
@@ -1598,6 +1670,10 @@
 | 6     | ![](assets/creatures/centaur/mapObject/6.png) |
 
 ### Combat
+
+| Image                                         |
+| --------------------------------------------- |
+| ![](assets/creatures/centaur/combat/idle.png) |
 
 | Selection Image                                    |
 | -------------------------------------------------- |
@@ -1666,9 +1742,9 @@
 | Special     | Flying    |
 | Cost        | 200 gold  |
 
-| Large Image                                   | Medium Image                                   |
-| --------------------------------------------- | ---------------------------------------------- |
-| ![](assets/creatures/gargoyle/icon-large.png) | ![](assets/creatures/gargoyle/icon-medium.png) |
+| Medium Image                                   |
+| ---------------------------------------------- |
+| ![](assets/creatures/gargoyle/icon-medium.png) |
 
 ### Map Object
 
@@ -1687,6 +1763,10 @@
 | 6     | ![](assets/creatures/gargoyle/mapObject/6.png) |
 
 ### Combat
+
+| Image                                          |
+| ---------------------------------------------- |
+| ![](assets/creatures/gargoyle/combat/idle.png) |
 
 | Selection Image                                     |
 | --------------------------------------------------- |
@@ -1736,9 +1816,9 @@
 | Special     | Flying<br/>Always retaliates |
 | Cost        | 300 gold                     |
 
-| Large Image                                  | Medium Image                                  |
-| -------------------------------------------- | --------------------------------------------- |
-| ![](assets/creatures/griffin/icon-large.png) | ![](assets/creatures/griffin/icon-medium.png) |
+| Medium Image                                  |
+| --------------------------------------------- |
+| ![](assets/creatures/griffin/icon-medium.png) |
 
 ### Map Object
 
@@ -1757,6 +1837,10 @@
 | 6     | ![](assets/creatures/griffin/mapObject/6.png) |
 
 ### Combat
+
+| Image                                         |
+| --------------------------------------------- |
+| ![](assets/creatures/griffin/combat/idle.png) |
 
 | Selection Image                                    |
 | -------------------------------------------------- |
@@ -1806,9 +1890,9 @@
 | Special     | None      |
 | Cost        | 400 gold  |
 
-| Large Image                                   | Medium Image                                   |
-| --------------------------------------------- | ---------------------------------------------- |
-| ![](assets/creatures/minotaur/icon-large.png) | ![](assets/creatures/minotaur/icon-medium.png) |
+| Medium Image                                   |
+| ---------------------------------------------- |
+| ![](assets/creatures/minotaur/icon-medium.png) |
 
 ### Walk In Place
 
@@ -1838,6 +1922,10 @@
 | 6     | ![](assets/creatures/minotaur/mapObject/6.png) |
 
 ### Combat
+
+| Image                                          |
+| ---------------------------------------------- |
+| ![](assets/creatures/minotaur/combat/idle.png) |
 
 | Selection Image                                     |
 | --------------------------------------------------- |
@@ -1888,9 +1976,9 @@
 | Special     | Attacks all adjacent enemies<br/>No retaliation |
 | Cost        | 800 gold                                        |
 
-| Large Image                                | Medium Image                                |
-| ------------------------------------------ | ------------------------------------------- |
-| ![](assets/creatures/hydra/icon-large.png) | ![](assets/creatures/hydra/icon-medium.png) |
+| Medium Image                                |
+| ------------------------------------------- |
+| ![](assets/creatures/hydra/icon-medium.png) |
 
 ### Walk In Place
 
@@ -1920,6 +2008,10 @@
 | 6     | ![](assets/creatures/hydra/mapObject/6.png) |
 
 ### Combat
+
+| Image                                       |
+| ------------------------------------------- |
+| ![](assets/creatures/hydra/combat/idle.png) |
 
 | Selection Image                                  |
 | ------------------------------------------------ |
@@ -1969,9 +2061,9 @@
 | Special     | Flying<br/>Immune to magic<br/>Breath attack |
 | Cost        | 3000 gold + 1 sulfur                         |
 
-| Large Image                                 | Medium Image                                 |
-| ------------------------------------------- | -------------------------------------------- |
-| ![](assets/creatures/dragon/icon-large.png) | ![](assets/creatures/dragon/icon-medium.png) |
+| Medium Image                                 |
+| -------------------------------------------- |
+| ![](assets/creatures/dragon/icon-medium.png) |
 
 ### Map Object
 
@@ -1990,6 +2082,10 @@
 | 6     | ![](assets/creatures/dragon/mapObject/6.png) |
 
 ### Combat
+
+| Image                                        |
+| -------------------------------------------- |
+| ![](assets/creatures/dragon/combat/idle.png) |
 
 | Selection Image                                   |
 | ------------------------------------------------- |
@@ -2040,9 +2136,9 @@
 | Special     | No retaliation |
 | Cost        | 50 gold        |
 
-| Large Image                                | Medium Image                                |
-| ------------------------------------------ | ------------------------------------------- |
-| ![](assets/creatures/rogue/icon-large.png) | ![](assets/creatures/rogue/icon-medium.png) |
+| Medium Image                                |
+| ------------------------------------------- |
+| ![](assets/creatures/rogue/icon-medium.png) |
 
 ### Walk In Place
 
@@ -2072,6 +2168,10 @@
 | 6     | ![](assets/creatures/rogue/mapObject/6.png) |
 
 ### Combat
+
+| Image                                       |
+| ------------------------------------------- |
+| ![](assets/creatures/rogue/combat/idle.png) |
 
 | Selection Image                                  |
 | ------------------------------------------------ |
@@ -2122,9 +2222,9 @@
 | Special     | None     |
 | Cost        | 200 gold |
 
-| Large Image                                | Medium Image                                |
-| ------------------------------------------ | ------------------------------------------- |
-| ![](assets/creatures/nomad/icon-large.png) | ![](assets/creatures/nomad/icon-medium.png) |
+| Medium Image                                |
+| ------------------------------------------- |
+| ![](assets/creatures/nomad/icon-medium.png) |
 
 ### Walk In Place
 
@@ -2154,6 +2254,10 @@
 | 6     | ![](assets/creatures/nomad/mapObject/6.png) |
 
 ### Combat
+
+| Image                                       |
+| ------------------------------------------- |
+| ![](assets/creatures/nomad/combat/idle.png) |
 
 | Selection Image                                  |
 | ------------------------------------------------ |
@@ -2204,9 +2308,9 @@
 | Special     | Undead<br/>Killed units become ghosts |
 | Cost        | N/A                                   |
 
-| Large Image                                | Medium Image                                |
-| ------------------------------------------ | ------------------------------------------- |
-| ![](assets/creatures/ghost/icon-large.png) | ![](assets/creatures/ghost/icon-medium.png) |
+| Medium Image                                |
+| ------------------------------------------- |
+| ![](assets/creatures/ghost/icon-medium.png) |
 
 ### Map Object
 
@@ -2225,6 +2329,10 @@
 | 6     | ![](assets/creatures/ghost/mapObject/6.png) |
 
 ### Combat
+
+| Image                                       |
+| ------------------------------------------- |
+| ![](assets/creatures/ghost/combat/idle.png) |
 
 | Selection Image                                  |
 | ------------------------------------------------ |
@@ -2275,9 +2383,9 @@
 | Special     | Flying<br/>20% chance to halve enemy troop |
 | Cost        | 650 gold + 1 gems                          |
 
-| Large Image                                | Medium Image                                |
-| ------------------------------------------ | ------------------------------------------- |
-| ![](assets/creatures/genie/icon-large.png) | ![](assets/creatures/genie/icon-medium.png) |
+| Medium Image                                |
+| ------------------------------------------- |
+| ![](assets/creatures/genie/icon-medium.png) |
 
 ### Map Object
 
@@ -2296,6 +2404,10 @@
 | 6     | ![](assets/creatures/genie/mapObject/6.png) |
 
 ### Combat
+
+| Image                                       |
+| ------------------------------------------- |
+| ![](assets/creatures/genie/combat/idle.png) |
 
 | Selection Image                                  |
 | ------------------------------------------------ |
