@@ -35,9 +35,9 @@
 
 ### Map Object
 
-| Image                                        | Small Image                                 |
-| -------------------------------------------- | ------------------------------------------- |
-| ![](assets/creatures/peasant/icon-small.png) | ![](assets/creatures/peasant/icon-tiny.png) |
+| Image                                             | Small Image                                       |
+| ------------------------------------------------- | ------------------------------------------------- |
+| ![](assets/creatures/peasant/mapObject/large.png) | ![](assets/creatures/peasant/mapObject/small.png) |
 
 | Frame | Image                                                   |
 | ----- | ------------------------------------------------------- |
@@ -122,9 +122,9 @@
 
 ### Map Object
 
-| Image                                       | Small Image                                |
-| ------------------------------------------- | ------------------------------------------ |
-| ![](assets/creatures/archer/icon-small.png) | ![](assets/creatures/archer/icon-tiny.png) |
+| Image                                            | Small Image                                      |
+| ------------------------------------------------ | ------------------------------------------------ |
+| ![](assets/creatures/archer/mapObject/large.png) | ![](assets/creatures/archer/mapObject/small.png) |
 
 | Frame | Image                                                  |
 | ----- | ------------------------------------------------------ |
@@ -227,9 +227,9 @@
 
 ### Map Object
 
-| Image                                        | Small Image                                 |
-| -------------------------------------------- | ------------------------------------------- |
-| ![](assets/creatures/pikeman/icon-small.png) | ![](assets/creatures/pikeman/icon-tiny.png) |
+| Image                                             | Small Image                                       |
+| ------------------------------------------------- | ------------------------------------------------- |
+| ![](assets/creatures/pikeman/mapObject/large.png) | ![](assets/creatures/pikeman/mapObject/small.png) |
 
 | Frame | Image                                                   |
 | ----- | ------------------------------------------------------- |
@@ -314,9 +314,9 @@
 
 ### Map Object
 
-| Image                                          | Small Image                                   |
-| ---------------------------------------------- | --------------------------------------------- |
-| ![](assets/creatures/swordsman/icon-small.png) | ![](assets/creatures/swordsman/icon-tiny.png) |
+| Image                                               | Small Image                                         |
+| --------------------------------------------------- | --------------------------------------------------- |
+| ![](assets/creatures/swordsman/mapObject/large.png) | ![](assets/creatures/swordsman/mapObject/small.png) |
 
 | Frame | Image                                                     |
 | ----- | --------------------------------------------------------- |
@@ -401,9 +401,9 @@
 
 ### Map Object
 
-| Image                                        | Small Image                                 |
-| -------------------------------------------- | ------------------------------------------- |
-| ![](assets/creatures/cavalry/icon-small.png) | ![](assets/creatures/cavalry/icon-tiny.png) |
+| Image                                             | Small Image                                       |
+| ------------------------------------------------- | ------------------------------------------------- |
+| ![](assets/creatures/cavalry/mapObject/large.png) | ![](assets/creatures/cavalry/mapObject/small.png) |
 
 | Frame | Image                                                   |
 | ----- | ------------------------------------------------------- |
@@ -488,9 +488,9 @@
 
 ### Map Object
 
-| Image                                        | Small Image                                 |
-| -------------------------------------------- | ------------------------------------------- |
-| ![](assets/creatures/paladin/icon-small.png) | ![](assets/creatures/paladin/icon-tiny.png) |
+| Image                                             | Small Image                                       |
+| ------------------------------------------------- | ------------------------------------------------- |
+| ![](assets/creatures/paladin/mapObject/large.png) | ![](assets/creatures/paladin/mapObject/small.png) |
 
 | Frame | Image                                                   |
 | ----- | ------------------------------------------------------- |
@@ -575,9 +575,9 @@
 
 ### Map Object
 
-| Image                                       | Small Image                                |
-| ------------------------------------------- | ------------------------------------------ |
-| ![](assets/creatures/goblin/icon-small.png) | ![](assets/creatures/goblin/icon-tiny.png) |
+| Image                                            | Small Image                                      |
+| ------------------------------------------------ | ------------------------------------------------ |
+| ![](assets/creatures/goblin/mapObject/large.png) | ![](assets/creatures/goblin/mapObject/small.png) |
 
 | Frame | Image                                                  |
 | ----- | ------------------------------------------------------ |
@@ -662,9 +662,9 @@
 
 ### Map Object
 
-| Image                                    | Small Image                             |
-| ---------------------------------------- | --------------------------------------- |
-| ![](assets/creatures/orc/icon-small.png) | ![](assets/creatures/orc/icon-tiny.png) |
+| Image                                         | Small Image                                   |
+| --------------------------------------------- | --------------------------------------------- |
+| ![](assets/creatures/orc/mapObject/large.png) | ![](assets/creatures/orc/mapObject/small.png) |
 
 | Frame | Image                                               |
 | ----- | --------------------------------------------------- |
@@ -767,9 +767,9 @@
 
 ### Map Object
 
-| Image                                     | Small Image                              |
-| ----------------------------------------- | ---------------------------------------- |
-| ![](assets/creatures/wolf/icon-small.png) | ![](assets/creatures/wolf/icon-tiny.png) |
+| Image                                          | Small Image                                    |
+| ---------------------------------------------- | ---------------------------------------------- |
+| ![](assets/creatures/wolf/mapObject/large.png) | ![](assets/creatures/wolf/mapObject/small.png) |
 
 | Frame | Image                                                |
 | ----- | ---------------------------------------------------- |
@@ -853,9 +853,9 @@
 
 ### Map Object
 
-| Image                                     | Small Image                              |
-| ----------------------------------------- | ---------------------------------------- |
-| ![](assets/creatures/ogre/icon-small.png) | ![](assets/creatures/ogre/icon-tiny.png) |
+| Image                                          | Small Image                                    |
+| ---------------------------------------------- | ---------------------------------------------- |
+| ![](assets/creatures/ogre/mapObject/large.png) | ![](assets/creatures/ogre/mapObject/small.png) |
 
 | Frame | Image                                                |
 | ----- | ---------------------------------------------------- |
@@ -940,9 +940,9 @@
 
 ### Map Object
 
-| Image                                      | Small Image                               |
-| ------------------------------------------ | ----------------------------------------- |
-| ![](assets/creatures/troll/icon-small.png) | ![](assets/creatures/troll/icon-tiny.png) |
+| Image                                           | Small Image                                     |
+| ----------------------------------------------- | ----------------------------------------------- |
+| ![](assets/creatures/troll/mapObject/large.png) | ![](assets/creatures/troll/mapObject/small.png) |
 
 | Frame | Image                                                 |
 | ----- | ----------------------------------------------------- |
@@ -1045,9 +1045,9 @@
 
 ### Map Object
 
-| Image                                        | Small Image                                 |
-| -------------------------------------------- | ------------------------------------------- |
-| ![](assets/creatures/cyclops/icon-small.png) | ![](assets/creatures/cyclops/icon-tiny.png) |
+| Image                                             | Small Image                                       |
+| ------------------------------------------------- | ------------------------------------------------- |
+| ![](assets/creatures/cyclops/mapObject/large.png) | ![](assets/creatures/cyclops/mapObject/small.png) |
 
 | Frame | Image                                                   |
 | ----- | ------------------------------------------------------- |
@@ -1121,9 +1121,9 @@
 
 ### Map Object
 
-| Image                                       | Small Image                                |
-| ------------------------------------------- | ------------------------------------------ |
-| ![](assets/creatures/sprite/icon-small.png) | ![](assets/creatures/sprite/icon-tiny.png) |
+| Image                                            | Small Image                                      |
+| ------------------------------------------------ | ------------------------------------------------ |
+| ![](assets/creatures/sprite/mapObject/large.png) | ![](assets/creatures/sprite/mapObject/small.png) |
 
 | Frame | Image                                                  |
 | ----- | ------------------------------------------------------ |
@@ -1208,9 +1208,9 @@
 
 ### Map Object
 
-| Image                                      | Small Image                               |
-| ------------------------------------------ | ----------------------------------------- |
-| ![](assets/creatures/dwarf/icon-small.png) | ![](assets/creatures/dwarf/icon-tiny.png) |
+| Image                                           | Small Image                                     |
+| ----------------------------------------------- | ----------------------------------------------- |
+| ![](assets/creatures/dwarf/mapObject/large.png) | ![](assets/creatures/dwarf/mapObject/small.png) |
 
 | Frame | Image                                                 |
 | ----- | ----------------------------------------------------- |
@@ -1295,9 +1295,9 @@
 
 ### Map Object
 
-| Image                                    | Small Image                             |
-| ---------------------------------------- | --------------------------------------- |
-| ![](assets/creatures/elf/icon-small.png) | ![](assets/creatures/elf/icon-tiny.png) |
+| Image                                         | Small Image                                   |
+| --------------------------------------------- | --------------------------------------------- |
+| ![](assets/creatures/elf/mapObject/large.png) | ![](assets/creatures/elf/mapObject/small.png) |
 
 | Frame | Image                                               |
 | ----- | --------------------------------------------------- |
@@ -1400,9 +1400,9 @@
 
 ### Map Object
 
-| Image                                      | Small Image                               |
-| ------------------------------------------ | ----------------------------------------- |
-| ![](assets/creatures/druid/icon-small.png) | ![](assets/creatures/druid/icon-tiny.png) |
+| Image                                           | Small Image                                     |
+| ----------------------------------------------- | ----------------------------------------------- |
+| ![](assets/creatures/druid/mapObject/large.png) | ![](assets/creatures/druid/mapObject/small.png) |
 
 | Frame | Image                                                 |
 | ----- | ----------------------------------------------------- |
@@ -1505,9 +1505,9 @@
 
 ### Map Object
 
-| Image                                        | Small Image                                 |
-| -------------------------------------------- | ------------------------------------------- |
-| ![](assets/creatures/unicorn/icon-small.png) | ![](assets/creatures/unicorn/icon-tiny.png) |
+| Image                                             | Small Image                                       |
+| ------------------------------------------------- | ------------------------------------------------- |
+| ![](assets/creatures/unicorn/mapObject/large.png) | ![](assets/creatures/unicorn/mapObject/small.png) |
 
 | Frame | Image                                                   |
 | ----- | ------------------------------------------------------- |
@@ -1581,9 +1581,9 @@
 
 ### Map Object
 
-| Image                                        | Small Image                                 |
-| -------------------------------------------- | ------------------------------------------- |
-| ![](assets/creatures/phoenix/icon-small.png) | ![](assets/creatures/phoenix/icon-tiny.png) |
+| Image                                             | Small Image                                       |
+| ------------------------------------------------- | ------------------------------------------------- |
+| ![](assets/creatures/phoenix/mapObject/large.png) | ![](assets/creatures/phoenix/mapObject/small.png) |
 
 | Frame | Image                                                   |
 | ----- | ------------------------------------------------------- |
@@ -1668,9 +1668,9 @@
 
 ### Map Object
 
-| Image                                        | Small Image                                 |
-| -------------------------------------------- | ------------------------------------------- |
-| ![](assets/creatures/centaur/icon-small.png) | ![](assets/creatures/centaur/icon-tiny.png) |
+| Image                                             | Small Image                                       |
+| ------------------------------------------------- | ------------------------------------------------- |
+| ![](assets/creatures/centaur/mapObject/large.png) | ![](assets/creatures/centaur/mapObject/small.png) |
 
 | Frame | Image                                                   |
 | ----- | ------------------------------------------------------- |
@@ -1762,9 +1762,9 @@
 
 ### Map Object
 
-| Image                                         | Small Image                                  |
-| --------------------------------------------- | -------------------------------------------- |
-| ![](assets/creatures/gargoyle/icon-small.png) | ![](assets/creatures/gargoyle/icon-tiny.png) |
+| Image                                              | Small Image                                        |
+| -------------------------------------------------- | -------------------------------------------------- |
+| ![](assets/creatures/gargoyle/mapObject/large.png) | ![](assets/creatures/gargoyle/mapObject/small.png) |
 
 | Frame | Image                                                    |
 | ----- | -------------------------------------------------------- |
@@ -1837,9 +1837,9 @@
 
 ### Map Object
 
-| Image                                        | Small Image                                 |
-| -------------------------------------------- | ------------------------------------------- |
-| ![](assets/creatures/griffin/icon-small.png) | ![](assets/creatures/griffin/icon-tiny.png) |
+| Image                                             | Small Image                                       |
+| ------------------------------------------------- | ------------------------------------------------- |
+| ![](assets/creatures/griffin/mapObject/large.png) | ![](assets/creatures/griffin/mapObject/small.png) |
 
 | Frame | Image                                                   |
 | ----- | ------------------------------------------------------- |
@@ -1923,9 +1923,9 @@
 
 ### Map Object
 
-| Image                                         | Small Image                                  |
-| --------------------------------------------- | -------------------------------------------- |
-| ![](assets/creatures/minotaur/icon-small.png) | ![](assets/creatures/minotaur/icon-tiny.png) |
+| Image                                              | Small Image                                        |
+| -------------------------------------------------- | -------------------------------------------------- |
+| ![](assets/creatures/minotaur/mapObject/large.png) | ![](assets/creatures/minotaur/mapObject/small.png) |
 
 | Frame | Image                                                    |
 | ----- | -------------------------------------------------------- |
@@ -2010,9 +2010,9 @@
 
 ### Map Object
 
-| Image                                      | Small Image                               |
-| ------------------------------------------ | ----------------------------------------- |
-| ![](assets/creatures/hydra/icon-small.png) | ![](assets/creatures/hydra/icon-tiny.png) |
+| Image                                           | Small Image                                     |
+| ----------------------------------------------- | ----------------------------------------------- |
+| ![](assets/creatures/hydra/mapObject/large.png) | ![](assets/creatures/hydra/mapObject/small.png) |
 
 | Frame | Image                                                 |
 | ----- | ----------------------------------------------------- |
@@ -2085,9 +2085,9 @@
 
 ### Map Object
 
-| Image                                       | Small Image                                |
-| ------------------------------------------- | ------------------------------------------ |
-| ![](assets/creatures/dragon/icon-small.png) | ![](assets/creatures/dragon/icon-tiny.png) |
+| Image                                            | Small Image                                      |
+| ------------------------------------------------ | ------------------------------------------------ |
+| ![](assets/creatures/dragon/mapObject/large.png) | ![](assets/creatures/dragon/mapObject/small.png) |
 
 | Frame | Image                                                  |
 | ----- | ------------------------------------------------------ |
@@ -2172,9 +2172,9 @@
 
 ### Map Object
 
-| Image                                      | Small Image                               |
-| ------------------------------------------ | ----------------------------------------- |
-| ![](assets/creatures/rogue/icon-small.png) | ![](assets/creatures/rogue/icon-tiny.png) |
+| Image                                           | Small Image                                     |
+| ----------------------------------------------- | ----------------------------------------------- |
+| ![](assets/creatures/rogue/mapObject/large.png) | ![](assets/creatures/rogue/mapObject/small.png) |
 
 | Frame | Image                                                 |
 | ----- | ----------------------------------------------------- |
@@ -2259,9 +2259,9 @@
 
 ### Map Object
 
-| Image                                      | Small Image                               |
-| ------------------------------------------ | ----------------------------------------- |
-| ![](assets/creatures/nomad/icon-small.png) | ![](assets/creatures/nomad/icon-tiny.png) |
+| Image                                           | Small Image                                     |
+| ----------------------------------------------- | ----------------------------------------------- |
+| ![](assets/creatures/nomad/mapObject/large.png) | ![](assets/creatures/nomad/mapObject/small.png) |
 
 | Frame | Image                                                 |
 | ----- | ----------------------------------------------------- |
@@ -2335,9 +2335,9 @@
 
 ### Map Object
 
-| Image                                      | Small Image                               |
-| ------------------------------------------ | ----------------------------------------- |
-| ![](assets/creatures/ghost/icon-small.png) | ![](assets/creatures/ghost/icon-tiny.png) |
+| Image                                           | Small Image                                     |
+| ----------------------------------------------- | ----------------------------------------------- |
+| ![](assets/creatures/ghost/mapObject/large.png) | ![](assets/creatures/ghost/mapObject/small.png) |
 
 | Frame | Image                                                 |
 | ----- | ----------------------------------------------------- |
@@ -2411,9 +2411,9 @@
 
 ### Map Object
 
-| Image                                      | Small Image                               |
-| ------------------------------------------ | ----------------------------------------- |
-| ![](assets/creatures/genie/icon-small.png) | ![](assets/creatures/genie/icon-tiny.png) |
+| Image                                           | Small Image                                     |
+| ----------------------------------------------- | ----------------------------------------------- |
+| ![](assets/creatures/genie/mapObject/large.png) | ![](assets/creatures/genie/mapObject/small.png) |
 
 | Frame | Image                                                 |
 | ----- | ----------------------------------------------------- |
