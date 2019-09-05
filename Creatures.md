@@ -39,15 +39,15 @@
 | -------------------------------------------- | ------------------------------------------- |
 | ![](assets/creatures/peasant/icon-small.png) | ![](assets/creatures/peasant/icon-tiny.png) |
 
-| Frame | Image                                         |
-| ----- | --------------------------------------------- |
-| 0     | ![](assets/creatures/peasant/mapObject/0.png) |
-| 1     | ![](assets/creatures/peasant/mapObject/1.png) |
-| 2     | ![](assets/creatures/peasant/mapObject/2.png) |
-| 3     | ![](assets/creatures/peasant/mapObject/3.png) |
-| 4     | ![](assets/creatures/peasant/mapObject/4.png) |
-| 5     | ![](assets/creatures/peasant/mapObject/5.png) |
-| 6     | ![](assets/creatures/peasant/mapObject/6.png) |
+| Frame | Image                                                   |
+| ----- | ------------------------------------------------------- |
+| 0     | ![](assets/creatures/peasant/mapObject/animation/0.png) |
+| 1     | ![](assets/creatures/peasant/mapObject/animation/1.png) |
+| 2     | ![](assets/creatures/peasant/mapObject/animation/2.png) |
+| 3     | ![](assets/creatures/peasant/mapObject/animation/3.png) |
+| 4     | ![](assets/creatures/peasant/mapObject/animation/4.png) |
+| 5     | ![](assets/creatures/peasant/mapObject/animation/5.png) |
+| 6     | ![](assets/creatures/peasant/mapObject/animation/6.png) |
 
 ### Combat
 
@@ -126,15 +126,15 @@
 | ------------------------------------------- | ------------------------------------------ |
 | ![](assets/creatures/archer/icon-small.png) | ![](assets/creatures/archer/icon-tiny.png) |
 
-| Frame | Image                                        |
-| ----- | -------------------------------------------- |
-| 0     | ![](assets/creatures/archer/mapObject/0.png) |
-| 1     | ![](assets/creatures/archer/mapObject/1.png) |
-| 2     | ![](assets/creatures/archer/mapObject/2.png) |
-| 3     | ![](assets/creatures/archer/mapObject/3.png) |
-| 4     | ![](assets/creatures/archer/mapObject/4.png) |
-| 5     | ![](assets/creatures/archer/mapObject/5.png) |
-| 6     | ![](assets/creatures/archer/mapObject/6.png) |
+| Frame | Image                                                  |
+| ----- | ------------------------------------------------------ |
+| 0     | ![](assets/creatures/archer/mapObject/animation/0.png) |
+| 1     | ![](assets/creatures/archer/mapObject/animation/1.png) |
+| 2     | ![](assets/creatures/archer/mapObject/animation/2.png) |
+| 3     | ![](assets/creatures/archer/mapObject/animation/3.png) |
+| 4     | ![](assets/creatures/archer/mapObject/animation/4.png) |
+| 5     | ![](assets/creatures/archer/mapObject/animation/5.png) |
+| 6     | ![](assets/creatures/archer/mapObject/animation/6.png) |
 
 ### Combat
 
@@ -231,15 +231,15 @@
 | -------------------------------------------- | ------------------------------------------- |
 | ![](assets/creatures/pikeman/icon-small.png) | ![](assets/creatures/pikeman/icon-tiny.png) |
 
-| Frame | Image                                         |
-| ----- | --------------------------------------------- |
-| 0     | ![](assets/creatures/pikeman/mapObject/0.png) |
-| 1     | ![](assets/creatures/pikeman/mapObject/1.png) |
-| 2     | ![](assets/creatures/pikeman/mapObject/2.png) |
-| 3     | ![](assets/creatures/pikeman/mapObject/3.png) |
-| 4     | ![](assets/creatures/pikeman/mapObject/4.png) |
-| 5     | ![](assets/creatures/pikeman/mapObject/5.png) |
-| 6     | ![](assets/creatures/pikeman/mapObject/6.png) |
+| Frame | Image                                                   |
+| ----- | ------------------------------------------------------- |
+| 0     | ![](assets/creatures/pikeman/mapObject/animation/0.png) |
+| 1     | ![](assets/creatures/pikeman/mapObject/animation/1.png) |
+| 2     | ![](assets/creatures/pikeman/mapObject/animation/2.png) |
+| 3     | ![](assets/creatures/pikeman/mapObject/animation/3.png) |
+| 4     | ![](assets/creatures/pikeman/mapObject/animation/4.png) |
+| 5     | ![](assets/creatures/pikeman/mapObject/animation/5.png) |
+| 6     | ![](assets/creatures/pikeman/mapObject/animation/6.png) |
 
 ### Combat
 
@@ -318,15 +318,15 @@
 | ---------------------------------------------- | --------------------------------------------- |
 | ![](assets/creatures/swordsman/icon-small.png) | ![](assets/creatures/swordsman/icon-tiny.png) |
 
-| Frame | Image                                           |
-| ----- | ----------------------------------------------- |
-| 0     | ![](assets/creatures/swordsman/mapObject/0.png) |
-| 1     | ![](assets/creatures/swordsman/mapObject/1.png) |
-| 2     | ![](assets/creatures/swordsman/mapObject/2.png) |
-| 3     | ![](assets/creatures/swordsman/mapObject/3.png) |
-| 4     | ![](assets/creatures/swordsman/mapObject/4.png) |
-| 5     | ![](assets/creatures/swordsman/mapObject/5.png) |
-| 6     | ![](assets/creatures/swordsman/mapObject/6.png) |
+| Frame | Image                                                     |
+| ----- | --------------------------------------------------------- |
+| 0     | ![](assets/creatures/swordsman/mapObject/animation/0.png) |
+| 1     | ![](assets/creatures/swordsman/mapObject/animation/1.png) |
+| 2     | ![](assets/creatures/swordsman/mapObject/animation/2.png) |
+| 3     | ![](assets/creatures/swordsman/mapObject/animation/3.png) |
+| 4     | ![](assets/creatures/swordsman/mapObject/animation/4.png) |
+| 5     | ![](assets/creatures/swordsman/mapObject/animation/5.png) |
+| 6     | ![](assets/creatures/swordsman/mapObject/animation/6.png) |
 
 ### Combat
 
@@ -405,15 +405,15 @@
 | -------------------------------------------- | ------------------------------------------- |
 | ![](assets/creatures/cavalry/icon-small.png) | ![](assets/creatures/cavalry/icon-tiny.png) |
 
-| Frame | Image                                         |
-| ----- | --------------------------------------------- |
-| 0     | ![](assets/creatures/cavalry/mapObject/0.png) |
-| 1     | ![](assets/creatures/cavalry/mapObject/1.png) |
-| 2     | ![](assets/creatures/cavalry/mapObject/2.png) |
-| 3     | ![](assets/creatures/cavalry/mapObject/3.png) |
-| 4     | ![](assets/creatures/cavalry/mapObject/4.png) |
-| 5     | ![](assets/creatures/cavalry/mapObject/5.png) |
-| 6     | ![](assets/creatures/cavalry/mapObject/6.png) |
+| Frame | Image                                                   |
+| ----- | ------------------------------------------------------- |
+| 0     | ![](assets/creatures/cavalry/mapObject/animation/0.png) |
+| 1     | ![](assets/creatures/cavalry/mapObject/animation/1.png) |
+| 2     | ![](assets/creatures/cavalry/mapObject/animation/2.png) |
+| 3     | ![](assets/creatures/cavalry/mapObject/animation/3.png) |
+| 4     | ![](assets/creatures/cavalry/mapObject/animation/4.png) |
+| 5     | ![](assets/creatures/cavalry/mapObject/animation/5.png) |
+| 6     | ![](assets/creatures/cavalry/mapObject/animation/6.png) |
 
 ### Combat
 
@@ -492,15 +492,15 @@
 | -------------------------------------------- | ------------------------------------------- |
 | ![](assets/creatures/paladin/icon-small.png) | ![](assets/creatures/paladin/icon-tiny.png) |
 
-| Frame | Image                                         |
-| ----- | --------------------------------------------- |
-| 0     | ![](assets/creatures/paladin/mapObject/0.png) |
-| 1     | ![](assets/creatures/paladin/mapObject/1.png) |
-| 2     | ![](assets/creatures/paladin/mapObject/2.png) |
-| 3     | ![](assets/creatures/paladin/mapObject/3.png) |
-| 4     | ![](assets/creatures/paladin/mapObject/4.png) |
-| 5     | ![](assets/creatures/paladin/mapObject/5.png) |
-| 6     | ![](assets/creatures/paladin/mapObject/6.png) |
+| Frame | Image                                                   |
+| ----- | ------------------------------------------------------- |
+| 0     | ![](assets/creatures/paladin/mapObject/animation/0.png) |
+| 1     | ![](assets/creatures/paladin/mapObject/animation/1.png) |
+| 2     | ![](assets/creatures/paladin/mapObject/animation/2.png) |
+| 3     | ![](assets/creatures/paladin/mapObject/animation/3.png) |
+| 4     | ![](assets/creatures/paladin/mapObject/animation/4.png) |
+| 5     | ![](assets/creatures/paladin/mapObject/animation/5.png) |
+| 6     | ![](assets/creatures/paladin/mapObject/animation/6.png) |
 
 ### Combat
 
@@ -579,15 +579,15 @@
 | ------------------------------------------- | ------------------------------------------ |
 | ![](assets/creatures/goblin/icon-small.png) | ![](assets/creatures/goblin/icon-tiny.png) |
 
-| Frame | Image                                        |
-| ----- | -------------------------------------------- |
-| 0     | ![](assets/creatures/goblin/mapObject/0.png) |
-| 1     | ![](assets/creatures/goblin/mapObject/1.png) |
-| 2     | ![](assets/creatures/goblin/mapObject/2.png) |
-| 3     | ![](assets/creatures/goblin/mapObject/3.png) |
-| 4     | ![](assets/creatures/goblin/mapObject/4.png) |
-| 5     | ![](assets/creatures/goblin/mapObject/5.png) |
-| 6     | ![](assets/creatures/goblin/mapObject/6.png) |
+| Frame | Image                                                  |
+| ----- | ------------------------------------------------------ |
+| 0     | ![](assets/creatures/goblin/mapObject/animation/0.png) |
+| 1     | ![](assets/creatures/goblin/mapObject/animation/1.png) |
+| 2     | ![](assets/creatures/goblin/mapObject/animation/2.png) |
+| 3     | ![](assets/creatures/goblin/mapObject/animation/3.png) |
+| 4     | ![](assets/creatures/goblin/mapObject/animation/4.png) |
+| 5     | ![](assets/creatures/goblin/mapObject/animation/5.png) |
+| 6     | ![](assets/creatures/goblin/mapObject/animation/6.png) |
 
 ### Combat
 
@@ -666,15 +666,15 @@
 | ---------------------------------------- | --------------------------------------- |
 | ![](assets/creatures/orc/icon-small.png) | ![](assets/creatures/orc/icon-tiny.png) |
 
-| Frame | Image                                     |
-| ----- | ----------------------------------------- |
-| 0     | ![](assets/creatures/orc/mapObject/0.png) |
-| 1     | ![](assets/creatures/orc/mapObject/1.png) |
-| 2     | ![](assets/creatures/orc/mapObject/2.png) |
-| 3     | ![](assets/creatures/orc/mapObject/3.png) |
-| 4     | ![](assets/creatures/orc/mapObject/4.png) |
-| 5     | ![](assets/creatures/orc/mapObject/5.png) |
-| 6     | ![](assets/creatures/orc/mapObject/6.png) |
+| Frame | Image                                               |
+| ----- | --------------------------------------------------- |
+| 0     | ![](assets/creatures/orc/mapObject/animation/0.png) |
+| 1     | ![](assets/creatures/orc/mapObject/animation/1.png) |
+| 2     | ![](assets/creatures/orc/mapObject/animation/2.png) |
+| 3     | ![](assets/creatures/orc/mapObject/animation/3.png) |
+| 4     | ![](assets/creatures/orc/mapObject/animation/4.png) |
+| 5     | ![](assets/creatures/orc/mapObject/animation/5.png) |
+| 6     | ![](assets/creatures/orc/mapObject/animation/6.png) |
 
 ### Combat
 
@@ -771,15 +771,15 @@
 | ----------------------------------------- | ---------------------------------------- |
 | ![](assets/creatures/wolf/icon-small.png) | ![](assets/creatures/wolf/icon-tiny.png) |
 
-| Frame | Image                                      |
-| ----- | ------------------------------------------ |
-| 0     | ![](assets/creatures/wolf/mapObject/0.png) |
-| 1     | ![](assets/creatures/wolf/mapObject/1.png) |
-| 2     | ![](assets/creatures/wolf/mapObject/2.png) |
-| 3     | ![](assets/creatures/wolf/mapObject/3.png) |
-| 4     | ![](assets/creatures/wolf/mapObject/4.png) |
-| 5     | ![](assets/creatures/wolf/mapObject/5.png) |
-| 6     | ![](assets/creatures/wolf/mapObject/6.png) |
+| Frame | Image                                                |
+| ----- | ---------------------------------------------------- |
+| 0     | ![](assets/creatures/wolf/mapObject/animation/0.png) |
+| 1     | ![](assets/creatures/wolf/mapObject/animation/1.png) |
+| 2     | ![](assets/creatures/wolf/mapObject/animation/2.png) |
+| 3     | ![](assets/creatures/wolf/mapObject/animation/3.png) |
+| 4     | ![](assets/creatures/wolf/mapObject/animation/4.png) |
+| 5     | ![](assets/creatures/wolf/mapObject/animation/5.png) |
+| 6     | ![](assets/creatures/wolf/mapObject/animation/6.png) |
 
 ### Combat
 
@@ -857,15 +857,15 @@
 | ----------------------------------------- | ---------------------------------------- |
 | ![](assets/creatures/ogre/icon-small.png) | ![](assets/creatures/ogre/icon-tiny.png) |
 
-| Frame | Image                                      |
-| ----- | ------------------------------------------ |
-| 0     | ![](assets/creatures/ogre/mapObject/0.png) |
-| 1     | ![](assets/creatures/ogre/mapObject/1.png) |
-| 2     | ![](assets/creatures/ogre/mapObject/2.png) |
-| 3     | ![](assets/creatures/ogre/mapObject/3.png) |
-| 4     | ![](assets/creatures/ogre/mapObject/4.png) |
-| 5     | ![](assets/creatures/ogre/mapObject/5.png) |
-| 6     | ![](assets/creatures/ogre/mapObject/6.png) |
+| Frame | Image                                                |
+| ----- | ---------------------------------------------------- |
+| 0     | ![](assets/creatures/ogre/mapObject/animation/0.png) |
+| 1     | ![](assets/creatures/ogre/mapObject/animation/1.png) |
+| 2     | ![](assets/creatures/ogre/mapObject/animation/2.png) |
+| 3     | ![](assets/creatures/ogre/mapObject/animation/3.png) |
+| 4     | ![](assets/creatures/ogre/mapObject/animation/4.png) |
+| 5     | ![](assets/creatures/ogre/mapObject/animation/5.png) |
+| 6     | ![](assets/creatures/ogre/mapObject/animation/6.png) |
 
 ### Combat
 
@@ -944,15 +944,15 @@
 | ------------------------------------------ | ----------------------------------------- |
 | ![](assets/creatures/troll/icon-small.png) | ![](assets/creatures/troll/icon-tiny.png) |
 
-| Frame | Image                                       |
-| ----- | ------------------------------------------- |
-| 0     | ![](assets/creatures/troll/mapObject/0.png) |
-| 1     | ![](assets/creatures/troll/mapObject/1.png) |
-| 2     | ![](assets/creatures/troll/mapObject/2.png) |
-| 3     | ![](assets/creatures/troll/mapObject/3.png) |
-| 4     | ![](assets/creatures/troll/mapObject/4.png) |
-| 5     | ![](assets/creatures/troll/mapObject/5.png) |
-| 6     | ![](assets/creatures/troll/mapObject/6.png) |
+| Frame | Image                                                 |
+| ----- | ----------------------------------------------------- |
+| 0     | ![](assets/creatures/troll/mapObject/animation/0.png) |
+| 1     | ![](assets/creatures/troll/mapObject/animation/1.png) |
+| 2     | ![](assets/creatures/troll/mapObject/animation/2.png) |
+| 3     | ![](assets/creatures/troll/mapObject/animation/3.png) |
+| 4     | ![](assets/creatures/troll/mapObject/animation/4.png) |
+| 5     | ![](assets/creatures/troll/mapObject/animation/5.png) |
+| 6     | ![](assets/creatures/troll/mapObject/animation/6.png) |
 
 ### Combat
 
@@ -1049,15 +1049,15 @@
 | -------------------------------------------- | ------------------------------------------- |
 | ![](assets/creatures/cyclops/icon-small.png) | ![](assets/creatures/cyclops/icon-tiny.png) |
 
-| Frame | Image                                         |
-| ----- | --------------------------------------------- |
-| 0     | ![](assets/creatures/cyclops/mapObject/0.png) |
-| 1     | ![](assets/creatures/cyclops/mapObject/1.png) |
-| 2     | ![](assets/creatures/cyclops/mapObject/2.png) |
-| 3     | ![](assets/creatures/cyclops/mapObject/3.png) |
-| 4     | ![](assets/creatures/cyclops/mapObject/4.png) |
-| 5     | ![](assets/creatures/cyclops/mapObject/5.png) |
-| 6     | ![](assets/creatures/cyclops/mapObject/6.png) |
+| Frame | Image                                                   |
+| ----- | ------------------------------------------------------- |
+| 0     | ![](assets/creatures/cyclops/mapObject/animation/0.png) |
+| 1     | ![](assets/creatures/cyclops/mapObject/animation/1.png) |
+| 2     | ![](assets/creatures/cyclops/mapObject/animation/2.png) |
+| 3     | ![](assets/creatures/cyclops/mapObject/animation/3.png) |
+| 4     | ![](assets/creatures/cyclops/mapObject/animation/4.png) |
+| 5     | ![](assets/creatures/cyclops/mapObject/animation/5.png) |
+| 6     | ![](assets/creatures/cyclops/mapObject/animation/6.png) |
 
 ### Combat
 
@@ -1125,15 +1125,15 @@
 | ------------------------------------------- | ------------------------------------------ |
 | ![](assets/creatures/sprite/icon-small.png) | ![](assets/creatures/sprite/icon-tiny.png) |
 
-| Frame | Image                                        |
-| ----- | -------------------------------------------- |
-| 0     | ![](assets/creatures/sprite/mapObject/0.png) |
-| 1     | ![](assets/creatures/sprite/mapObject/1.png) |
-| 2     | ![](assets/creatures/sprite/mapObject/2.png) |
-| 3     | ![](assets/creatures/sprite/mapObject/3.png) |
-| 4     | ![](assets/creatures/sprite/mapObject/4.png) |
-| 5     | ![](assets/creatures/sprite/mapObject/5.png) |
-| 6     | ![](assets/creatures/sprite/mapObject/6.png) |
+| Frame | Image                                                  |
+| ----- | ------------------------------------------------------ |
+| 0     | ![](assets/creatures/sprite/mapObject/animation/0.png) |
+| 1     | ![](assets/creatures/sprite/mapObject/animation/1.png) |
+| 2     | ![](assets/creatures/sprite/mapObject/animation/2.png) |
+| 3     | ![](assets/creatures/sprite/mapObject/animation/3.png) |
+| 4     | ![](assets/creatures/sprite/mapObject/animation/4.png) |
+| 5     | ![](assets/creatures/sprite/mapObject/animation/5.png) |
+| 6     | ![](assets/creatures/sprite/mapObject/animation/6.png) |
 
 ### Combat
 
@@ -1212,15 +1212,15 @@
 | ------------------------------------------ | ----------------------------------------- |
 | ![](assets/creatures/dwarf/icon-small.png) | ![](assets/creatures/dwarf/icon-tiny.png) |
 
-| Frame | Image                                       |
-| ----- | ------------------------------------------- |
-| 0     | ![](assets/creatures/dwarf/mapObject/0.png) |
-| 1     | ![](assets/creatures/dwarf/mapObject/1.png) |
-| 2     | ![](assets/creatures/dwarf/mapObject/2.png) |
-| 3     | ![](assets/creatures/dwarf/mapObject/3.png) |
-| 4     | ![](assets/creatures/dwarf/mapObject/4.png) |
-| 5     | ![](assets/creatures/dwarf/mapObject/5.png) |
-| 6     | ![](assets/creatures/dwarf/mapObject/6.png) |
+| Frame | Image                                                 |
+| ----- | ----------------------------------------------------- |
+| 0     | ![](assets/creatures/dwarf/mapObject/animation/0.png) |
+| 1     | ![](assets/creatures/dwarf/mapObject/animation/1.png) |
+| 2     | ![](assets/creatures/dwarf/mapObject/animation/2.png) |
+| 3     | ![](assets/creatures/dwarf/mapObject/animation/3.png) |
+| 4     | ![](assets/creatures/dwarf/mapObject/animation/4.png) |
+| 5     | ![](assets/creatures/dwarf/mapObject/animation/5.png) |
+| 6     | ![](assets/creatures/dwarf/mapObject/animation/6.png) |
 
 ### Combat
 
@@ -1299,15 +1299,15 @@
 | ---------------------------------------- | --------------------------------------- |
 | ![](assets/creatures/elf/icon-small.png) | ![](assets/creatures/elf/icon-tiny.png) |
 
-| Frame | Image                                     |
-| ----- | ----------------------------------------- |
-| 0     | ![](assets/creatures/elf/mapObject/0.png) |
-| 1     | ![](assets/creatures/elf/mapObject/1.png) |
-| 2     | ![](assets/creatures/elf/mapObject/2.png) |
-| 3     | ![](assets/creatures/elf/mapObject/3.png) |
-| 4     | ![](assets/creatures/elf/mapObject/4.png) |
-| 5     | ![](assets/creatures/elf/mapObject/5.png) |
-| 6     | ![](assets/creatures/elf/mapObject/6.png) |
+| Frame | Image                                               |
+| ----- | --------------------------------------------------- |
+| 0     | ![](assets/creatures/elf/mapObject/animation/0.png) |
+| 1     | ![](assets/creatures/elf/mapObject/animation/1.png) |
+| 2     | ![](assets/creatures/elf/mapObject/animation/2.png) |
+| 3     | ![](assets/creatures/elf/mapObject/animation/3.png) |
+| 4     | ![](assets/creatures/elf/mapObject/animation/4.png) |
+| 5     | ![](assets/creatures/elf/mapObject/animation/5.png) |
+| 6     | ![](assets/creatures/elf/mapObject/animation/6.png) |
 
 ### Combat
 
@@ -1404,15 +1404,15 @@
 | ------------------------------------------ | ----------------------------------------- |
 | ![](assets/creatures/druid/icon-small.png) | ![](assets/creatures/druid/icon-tiny.png) |
 
-| Frame | Image                                       |
-| ----- | ------------------------------------------- |
-| 0     | ![](assets/creatures/druid/mapObject/0.png) |
-| 1     | ![](assets/creatures/druid/mapObject/1.png) |
-| 2     | ![](assets/creatures/druid/mapObject/2.png) |
-| 3     | ![](assets/creatures/druid/mapObject/3.png) |
-| 4     | ![](assets/creatures/druid/mapObject/4.png) |
-| 5     | ![](assets/creatures/druid/mapObject/5.png) |
-| 6     | ![](assets/creatures/druid/mapObject/6.png) |
+| Frame | Image                                                 |
+| ----- | ----------------------------------------------------- |
+| 0     | ![](assets/creatures/druid/mapObject/animation/0.png) |
+| 1     | ![](assets/creatures/druid/mapObject/animation/1.png) |
+| 2     | ![](assets/creatures/druid/mapObject/animation/2.png) |
+| 3     | ![](assets/creatures/druid/mapObject/animation/3.png) |
+| 4     | ![](assets/creatures/druid/mapObject/animation/4.png) |
+| 5     | ![](assets/creatures/druid/mapObject/animation/5.png) |
+| 6     | ![](assets/creatures/druid/mapObject/animation/6.png) |
 
 ### Combat
 
@@ -1509,15 +1509,15 @@
 | -------------------------------------------- | ------------------------------------------- |
 | ![](assets/creatures/unicorn/icon-small.png) | ![](assets/creatures/unicorn/icon-tiny.png) |
 
-| Frame | Image                                         |
-| ----- | --------------------------------------------- |
-| 0     | ![](assets/creatures/unicorn/mapObject/0.png) |
-| 1     | ![](assets/creatures/unicorn/mapObject/1.png) |
-| 2     | ![](assets/creatures/unicorn/mapObject/2.png) |
-| 3     | ![](assets/creatures/unicorn/mapObject/3.png) |
-| 4     | ![](assets/creatures/unicorn/mapObject/4.png) |
-| 5     | ![](assets/creatures/unicorn/mapObject/5.png) |
-| 6     | ![](assets/creatures/unicorn/mapObject/6.png) |
+| Frame | Image                                                   |
+| ----- | ------------------------------------------------------- |
+| 0     | ![](assets/creatures/unicorn/mapObject/animation/0.png) |
+| 1     | ![](assets/creatures/unicorn/mapObject/animation/1.png) |
+| 2     | ![](assets/creatures/unicorn/mapObject/animation/2.png) |
+| 3     | ![](assets/creatures/unicorn/mapObject/animation/3.png) |
+| 4     | ![](assets/creatures/unicorn/mapObject/animation/4.png) |
+| 5     | ![](assets/creatures/unicorn/mapObject/animation/5.png) |
+| 6     | ![](assets/creatures/unicorn/mapObject/animation/6.png) |
 
 ### Combat
 
@@ -1585,15 +1585,15 @@
 | -------------------------------------------- | ------------------------------------------- |
 | ![](assets/creatures/phoenix/icon-small.png) | ![](assets/creatures/phoenix/icon-tiny.png) |
 
-| Frame | Image                                         |
-| ----- | --------------------------------------------- |
-| 0     | ![](assets/creatures/phoenix/mapObject/0.png) |
-| 1     | ![](assets/creatures/phoenix/mapObject/1.png) |
-| 2     | ![](assets/creatures/phoenix/mapObject/2.png) |
-| 3     | ![](assets/creatures/phoenix/mapObject/3.png) |
-| 4     | ![](assets/creatures/phoenix/mapObject/4.png) |
-| 5     | ![](assets/creatures/phoenix/mapObject/5.png) |
-| 6     | ![](assets/creatures/phoenix/mapObject/6.png) |
+| Frame | Image                                                   |
+| ----- | ------------------------------------------------------- |
+| 0     | ![](assets/creatures/phoenix/mapObject/animation/0.png) |
+| 1     | ![](assets/creatures/phoenix/mapObject/animation/1.png) |
+| 2     | ![](assets/creatures/phoenix/mapObject/animation/2.png) |
+| 3     | ![](assets/creatures/phoenix/mapObject/animation/3.png) |
+| 4     | ![](assets/creatures/phoenix/mapObject/animation/4.png) |
+| 5     | ![](assets/creatures/phoenix/mapObject/animation/5.png) |
+| 6     | ![](assets/creatures/phoenix/mapObject/animation/6.png) |
 
 ### Combat
 
@@ -1672,15 +1672,15 @@
 | -------------------------------------------- | ------------------------------------------- |
 | ![](assets/creatures/centaur/icon-small.png) | ![](assets/creatures/centaur/icon-tiny.png) |
 
-| Frame | Image                                         |
-| ----- | --------------------------------------------- |
-| 0     | ![](assets/creatures/centaur/mapObject/0.png) |
-| 1     | ![](assets/creatures/centaur/mapObject/1.png) |
-| 2     | ![](assets/creatures/centaur/mapObject/2.png) |
-| 3     | ![](assets/creatures/centaur/mapObject/3.png) |
-| 4     | ![](assets/creatures/centaur/mapObject/4.png) |
-| 5     | ![](assets/creatures/centaur/mapObject/5.png) |
-| 6     | ![](assets/creatures/centaur/mapObject/6.png) |
+| Frame | Image                                                   |
+| ----- | ------------------------------------------------------- |
+| 0     | ![](assets/creatures/centaur/mapObject/animation/0.png) |
+| 1     | ![](assets/creatures/centaur/mapObject/animation/1.png) |
+| 2     | ![](assets/creatures/centaur/mapObject/animation/2.png) |
+| 3     | ![](assets/creatures/centaur/mapObject/animation/3.png) |
+| 4     | ![](assets/creatures/centaur/mapObject/animation/4.png) |
+| 5     | ![](assets/creatures/centaur/mapObject/animation/5.png) |
+| 6     | ![](assets/creatures/centaur/mapObject/animation/6.png) |
 
 ### Combat
 
@@ -1766,15 +1766,15 @@
 | --------------------------------------------- | -------------------------------------------- |
 | ![](assets/creatures/gargoyle/icon-small.png) | ![](assets/creatures/gargoyle/icon-tiny.png) |
 
-| Frame | Image                                          |
-| ----- | ---------------------------------------------- |
-| 0     | ![](assets/creatures/gargoyle/mapObject/0.png) |
-| 1     | ![](assets/creatures/gargoyle/mapObject/1.png) |
-| 2     | ![](assets/creatures/gargoyle/mapObject/2.png) |
-| 3     | ![](assets/creatures/gargoyle/mapObject/3.png) |
-| 4     | ![](assets/creatures/gargoyle/mapObject/4.png) |
-| 5     | ![](assets/creatures/gargoyle/mapObject/5.png) |
-| 6     | ![](assets/creatures/gargoyle/mapObject/6.png) |
+| Frame | Image                                                    |
+| ----- | -------------------------------------------------------- |
+| 0     | ![](assets/creatures/gargoyle/mapObject/animation/0.png) |
+| 1     | ![](assets/creatures/gargoyle/mapObject/animation/1.png) |
+| 2     | ![](assets/creatures/gargoyle/mapObject/animation/2.png) |
+| 3     | ![](assets/creatures/gargoyle/mapObject/animation/3.png) |
+| 4     | ![](assets/creatures/gargoyle/mapObject/animation/4.png) |
+| 5     | ![](assets/creatures/gargoyle/mapObject/animation/5.png) |
+| 6     | ![](assets/creatures/gargoyle/mapObject/animation/6.png) |
 
 ### Combat
 
@@ -1841,15 +1841,15 @@
 | -------------------------------------------- | ------------------------------------------- |
 | ![](assets/creatures/griffin/icon-small.png) | ![](assets/creatures/griffin/icon-tiny.png) |
 
-| Frame | Image                                         |
-| ----- | --------------------------------------------- |
-| 0     | ![](assets/creatures/griffin/mapObject/0.png) |
-| 1     | ![](assets/creatures/griffin/mapObject/1.png) |
-| 2     | ![](assets/creatures/griffin/mapObject/2.png) |
-| 3     | ![](assets/creatures/griffin/mapObject/3.png) |
-| 4     | ![](assets/creatures/griffin/mapObject/4.png) |
-| 5     | ![](assets/creatures/griffin/mapObject/5.png) |
-| 6     | ![](assets/creatures/griffin/mapObject/6.png) |
+| Frame | Image                                                   |
+| ----- | ------------------------------------------------------- |
+| 0     | ![](assets/creatures/griffin/mapObject/animation/0.png) |
+| 1     | ![](assets/creatures/griffin/mapObject/animation/1.png) |
+| 2     | ![](assets/creatures/griffin/mapObject/animation/2.png) |
+| 3     | ![](assets/creatures/griffin/mapObject/animation/3.png) |
+| 4     | ![](assets/creatures/griffin/mapObject/animation/4.png) |
+| 5     | ![](assets/creatures/griffin/mapObject/animation/5.png) |
+| 6     | ![](assets/creatures/griffin/mapObject/animation/6.png) |
 
 ### Combat
 
@@ -1927,15 +1927,15 @@
 | --------------------------------------------- | -------------------------------------------- |
 | ![](assets/creatures/minotaur/icon-small.png) | ![](assets/creatures/minotaur/icon-tiny.png) |
 
-| Frame | Image                                          |
-| ----- | ---------------------------------------------- |
-| 0     | ![](assets/creatures/minotaur/mapObject/0.png) |
-| 1     | ![](assets/creatures/minotaur/mapObject/1.png) |
-| 2     | ![](assets/creatures/minotaur/mapObject/2.png) |
-| 3     | ![](assets/creatures/minotaur/mapObject/3.png) |
-| 4     | ![](assets/creatures/minotaur/mapObject/4.png) |
-| 5     | ![](assets/creatures/minotaur/mapObject/5.png) |
-| 6     | ![](assets/creatures/minotaur/mapObject/6.png) |
+| Frame | Image                                                    |
+| ----- | -------------------------------------------------------- |
+| 0     | ![](assets/creatures/minotaur/mapObject/animation/0.png) |
+| 1     | ![](assets/creatures/minotaur/mapObject/animation/1.png) |
+| 2     | ![](assets/creatures/minotaur/mapObject/animation/2.png) |
+| 3     | ![](assets/creatures/minotaur/mapObject/animation/3.png) |
+| 4     | ![](assets/creatures/minotaur/mapObject/animation/4.png) |
+| 5     | ![](assets/creatures/minotaur/mapObject/animation/5.png) |
+| 6     | ![](assets/creatures/minotaur/mapObject/animation/6.png) |
 
 ### Combat
 
@@ -2014,15 +2014,15 @@
 | ------------------------------------------ | ----------------------------------------- |
 | ![](assets/creatures/hydra/icon-small.png) | ![](assets/creatures/hydra/icon-tiny.png) |
 
-| Frame | Image                                       |
-| ----- | ------------------------------------------- |
-| 0     | ![](assets/creatures/hydra/mapObject/0.png) |
-| 1     | ![](assets/creatures/hydra/mapObject/1.png) |
-| 2     | ![](assets/creatures/hydra/mapObject/2.png) |
-| 3     | ![](assets/creatures/hydra/mapObject/3.png) |
-| 4     | ![](assets/creatures/hydra/mapObject/4.png) |
-| 5     | ![](assets/creatures/hydra/mapObject/5.png) |
-| 6     | ![](assets/creatures/hydra/mapObject/6.png) |
+| Frame | Image                                                 |
+| ----- | ----------------------------------------------------- |
+| 0     | ![](assets/creatures/hydra/mapObject/animation/0.png) |
+| 1     | ![](assets/creatures/hydra/mapObject/animation/1.png) |
+| 2     | ![](assets/creatures/hydra/mapObject/animation/2.png) |
+| 3     | ![](assets/creatures/hydra/mapObject/animation/3.png) |
+| 4     | ![](assets/creatures/hydra/mapObject/animation/4.png) |
+| 5     | ![](assets/creatures/hydra/mapObject/animation/5.png) |
+| 6     | ![](assets/creatures/hydra/mapObject/animation/6.png) |
 
 ### Combat
 
@@ -2089,15 +2089,15 @@
 | ------------------------------------------- | ------------------------------------------ |
 | ![](assets/creatures/dragon/icon-small.png) | ![](assets/creatures/dragon/icon-tiny.png) |
 
-| Frame | Image                                        |
-| ----- | -------------------------------------------- |
-| 0     | ![](assets/creatures/dragon/mapObject/0.png) |
-| 1     | ![](assets/creatures/dragon/mapObject/1.png) |
-| 2     | ![](assets/creatures/dragon/mapObject/2.png) |
-| 3     | ![](assets/creatures/dragon/mapObject/3.png) |
-| 4     | ![](assets/creatures/dragon/mapObject/4.png) |
-| 5     | ![](assets/creatures/dragon/mapObject/5.png) |
-| 6     | ![](assets/creatures/dragon/mapObject/6.png) |
+| Frame | Image                                                  |
+| ----- | ------------------------------------------------------ |
+| 0     | ![](assets/creatures/dragon/mapObject/animation/0.png) |
+| 1     | ![](assets/creatures/dragon/mapObject/animation/1.png) |
+| 2     | ![](assets/creatures/dragon/mapObject/animation/2.png) |
+| 3     | ![](assets/creatures/dragon/mapObject/animation/3.png) |
+| 4     | ![](assets/creatures/dragon/mapObject/animation/4.png) |
+| 5     | ![](assets/creatures/dragon/mapObject/animation/5.png) |
+| 6     | ![](assets/creatures/dragon/mapObject/animation/6.png) |
 
 ### Combat
 
@@ -2176,15 +2176,15 @@
 | ------------------------------------------ | ----------------------------------------- |
 | ![](assets/creatures/rogue/icon-small.png) | ![](assets/creatures/rogue/icon-tiny.png) |
 
-| Frame | Image                                       |
-| ----- | ------------------------------------------- |
-| 0     | ![](assets/creatures/rogue/mapObject/0.png) |
-| 1     | ![](assets/creatures/rogue/mapObject/1.png) |
-| 2     | ![](assets/creatures/rogue/mapObject/2.png) |
-| 3     | ![](assets/creatures/rogue/mapObject/3.png) |
-| 4     | ![](assets/creatures/rogue/mapObject/4.png) |
-| 5     | ![](assets/creatures/rogue/mapObject/5.png) |
-| 6     | ![](assets/creatures/rogue/mapObject/6.png) |
+| Frame | Image                                                 |
+| ----- | ----------------------------------------------------- |
+| 0     | ![](assets/creatures/rogue/mapObject/animation/0.png) |
+| 1     | ![](assets/creatures/rogue/mapObject/animation/1.png) |
+| 2     | ![](assets/creatures/rogue/mapObject/animation/2.png) |
+| 3     | ![](assets/creatures/rogue/mapObject/animation/3.png) |
+| 4     | ![](assets/creatures/rogue/mapObject/animation/4.png) |
+| 5     | ![](assets/creatures/rogue/mapObject/animation/5.png) |
+| 6     | ![](assets/creatures/rogue/mapObject/animation/6.png) |
 
 ### Combat
 
@@ -2263,15 +2263,15 @@
 | ------------------------------------------ | ----------------------------------------- |
 | ![](assets/creatures/nomad/icon-small.png) | ![](assets/creatures/nomad/icon-tiny.png) |
 
-| Frame | Image                                       |
-| ----- | ------------------------------------------- |
-| 0     | ![](assets/creatures/nomad/mapObject/0.png) |
-| 1     | ![](assets/creatures/nomad/mapObject/1.png) |
-| 2     | ![](assets/creatures/nomad/mapObject/2.png) |
-| 3     | ![](assets/creatures/nomad/mapObject/3.png) |
-| 4     | ![](assets/creatures/nomad/mapObject/4.png) |
-| 5     | ![](assets/creatures/nomad/mapObject/5.png) |
-| 6     | ![](assets/creatures/nomad/mapObject/6.png) |
+| Frame | Image                                                 |
+| ----- | ----------------------------------------------------- |
+| 0     | ![](assets/creatures/nomad/mapObject/animation/0.png) |
+| 1     | ![](assets/creatures/nomad/mapObject/animation/1.png) |
+| 2     | ![](assets/creatures/nomad/mapObject/animation/2.png) |
+| 3     | ![](assets/creatures/nomad/mapObject/animation/3.png) |
+| 4     | ![](assets/creatures/nomad/mapObject/animation/4.png) |
+| 5     | ![](assets/creatures/nomad/mapObject/animation/5.png) |
+| 6     | ![](assets/creatures/nomad/mapObject/animation/6.png) |
 
 ### Combat
 
@@ -2339,15 +2339,15 @@
 | ------------------------------------------ | ----------------------------------------- |
 | ![](assets/creatures/ghost/icon-small.png) | ![](assets/creatures/ghost/icon-tiny.png) |
 
-| Frame | Image                                       |
-| ----- | ------------------------------------------- |
-| 0     | ![](assets/creatures/ghost/mapObject/0.png) |
-| 1     | ![](assets/creatures/ghost/mapObject/1.png) |
-| 2     | ![](assets/creatures/ghost/mapObject/2.png) |
-| 3     | ![](assets/creatures/ghost/mapObject/3.png) |
-| 4     | ![](assets/creatures/ghost/mapObject/4.png) |
-| 5     | ![](assets/creatures/ghost/mapObject/5.png) |
-| 6     | ![](assets/creatures/ghost/mapObject/6.png) |
+| Frame | Image                                                 |
+| ----- | ----------------------------------------------------- |
+| 0     | ![](assets/creatures/ghost/mapObject/animation/0.png) |
+| 1     | ![](assets/creatures/ghost/mapObject/animation/1.png) |
+| 2     | ![](assets/creatures/ghost/mapObject/animation/2.png) |
+| 3     | ![](assets/creatures/ghost/mapObject/animation/3.png) |
+| 4     | ![](assets/creatures/ghost/mapObject/animation/4.png) |
+| 5     | ![](assets/creatures/ghost/mapObject/animation/5.png) |
+| 6     | ![](assets/creatures/ghost/mapObject/animation/6.png) |
 
 ### Combat
 
@@ -2415,15 +2415,15 @@
 | ------------------------------------------ | ----------------------------------------- |
 | ![](assets/creatures/genie/icon-small.png) | ![](assets/creatures/genie/icon-tiny.png) |
 
-| Frame | Image                                       |
-| ----- | ------------------------------------------- |
-| 0     | ![](assets/creatures/genie/mapObject/0.png) |
-| 1     | ![](assets/creatures/genie/mapObject/1.png) |
-| 2     | ![](assets/creatures/genie/mapObject/2.png) |
-| 3     | ![](assets/creatures/genie/mapObject/3.png) |
-| 4     | ![](assets/creatures/genie/mapObject/4.png) |
-| 5     | ![](assets/creatures/genie/mapObject/5.png) |
-| 6     | ![](assets/creatures/genie/mapObject/6.png) |
+| Frame | Image                                                 |
+| ----- | ----------------------------------------------------- |
+| 0     | ![](assets/creatures/genie/mapObject/animation/0.png) |
+| 1     | ![](assets/creatures/genie/mapObject/animation/1.png) |
+| 2     | ![](assets/creatures/genie/mapObject/animation/2.png) |
+| 3     | ![](assets/creatures/genie/mapObject/animation/3.png) |
+| 4     | ![](assets/creatures/genie/mapObject/animation/4.png) |
+| 5     | ![](assets/creatures/genie/mapObject/animation/5.png) |
+| 6     | ![](assets/creatures/genie/mapObject/animation/6.png) |
 
 ### Combat
 
