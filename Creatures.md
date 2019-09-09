@@ -18,9 +18,9 @@
 | Special     | None     |
 | Cost        | 20 gold  |
 
-| Medium Image                                  |
-| --------------------------------------------- |
-| ![](assets/creatures/peasant/icon-medium.png) |
+| Image                                  |
+| -------------------------------------- |
+| ![](assets/creatures/peasant/icon.png) |
 
 ### Walk In Place
 
@@ -105,9 +105,9 @@
 | Special     | None     |
 | Cost        | 150 gold |
 
-| Medium Image                                 |
-| -------------------------------------------- |
-| ![](assets/creatures/archer/icon-medium.png) |
+| Image                                 |
+| ------------------------------------- |
+| ![](assets/creatures/archer/icon.png) |
 
 ### Walk In Place
 
@@ -210,9 +210,9 @@
 | Special     | None     |
 | Cost        | 200 gold |
 
-| Medium Image                                  |
-| --------------------------------------------- |
-| ![](assets/creatures/pikeman/icon-medium.png) |
+| Image                                  |
+| -------------------------------------- |
+| ![](assets/creatures/pikeman/icon.png) |
 
 ### Walk In Place
 
@@ -297,9 +297,9 @@
 | Special     | None      |
 | Cost        | 250 gold  |
 
-| Medium Image                                    |
-| ----------------------------------------------- |
-| ![](assets/creatures/swordsman/icon-medium.png) |
+| Image                                    |
+| ---------------------------------------- |
+| ![](assets/creatures/swordsman/icon.png) |
 
 ### Walk In Place
 
@@ -384,9 +384,9 @@
 | Special     | None      |
 | Cost        | 300 gold  |
 
-| Medium Image                                  |
-| --------------------------------------------- |
-| ![](assets/creatures/cavalry/icon-medium.png) |
+| Image                                  |
+| -------------------------------------- |
+| ![](assets/creatures/cavalry/icon.png) |
 
 ### Walk In Place
 
@@ -471,9 +471,9 @@
 | Special     | Attacks twice |
 | Cost        | 600 gold      |
 
-| Medium Image                                  |
-| --------------------------------------------- |
-| ![](assets/creatures/paladin/icon-medium.png) |
+| Image                                  |
+| -------------------------------------- |
+| ![](assets/creatures/paladin/icon.png) |
 
 ### Walk In Place
 
@@ -558,9 +558,9 @@
 | Special     | None    |
 | Cost        | 40 gold |
 
-| Medium Image                                 |
-| -------------------------------------------- |
-| ![](assets/creatures/goblin/icon-medium.png) |
+| Image                                 |
+| ------------------------------------- |
+| ![](assets/creatures/goblin/icon.png) |
 
 ### Walk In Place
 
@@ -645,9 +645,9 @@
 | Special     | None     |
 | Cost        | 140 gold |
 
-| Medium Image                              |
-| ----------------------------------------- |
-| ![](assets/creatures/orc/icon-medium.png) |
+| Image                              |
+| ---------------------------------- |
+| ![](assets/creatures/orc/icon.png) |
 
 ### Walk In Place
 
@@ -750,9 +750,9 @@
 | Special     | Attacks twice |
 | Cost        | 200 gold      |
 
-| Medium Image                               |
-| ------------------------------------------ |
-| ![](assets/creatures/wolf/icon-medium.png) |
+| Image                               |
+| ----------------------------------- |
+| ![](assets/creatures/wolf/icon.png) |
 
 ### Walk In Place
 
@@ -836,9 +836,9 @@
 | Special     | None     |
 | Cost        | 300 gold |
 
-| Medium Image                               |
-| ------------------------------------------ |
-| ![](assets/creatures/ogre/icon-medium.png) |
+| Image                               |
+| ----------------------------------- |
+| ![](assets/creatures/ogre/icon.png) |
 
 ### Walk In Place
 
@@ -923,9 +923,9 @@
 | Special     | Regeneration |
 | Cost        | 600 gold     |
 
-| Medium Image                                |
-| ------------------------------------------- |
-| ![](assets/creatures/troll/icon-medium.png) |
+| Image                                |
+| ------------------------------------ |
+| ![](assets/creatures/troll/icon.png) |
 
 ### Walk In Place
 
@@ -1028,9 +1028,9 @@
 | Special     | 20% chance to paralyze (for 3 turns)<br/>Breath attack |
 | Cost        | 750 gold + 1 crystal                                   |
 
-| Medium Image                                  |
-| --------------------------------------------- |
-| ![](assets/creatures/cyclops/icon-medium.png) |
+| Image                                  |
+| -------------------------------------- |
+| ![](assets/creatures/cyclops/icon.png) |
 
 ### Walk In Place
 
@@ -1115,9 +1115,9 @@
 | Special     | Flying<br/>No retaliation |
 | Cost        | 50 golf                   |
 
-| Medium Image                                 |
-| -------------------------------------------- |
-| ![](assets/creatures/sprite/icon-medium.png) |
+| Image                                 |
+| ------------------------------------- |
+| ![](assets/creatures/sprite/icon.png) |
 
 ### Map Object
 
@@ -1191,9 +1191,9 @@
 | Special     | Resistant to magic |
 | Cost        | 200 gold           |
 
-| Medium Image                                |
-| ------------------------------------------- |
-| ![](assets/creatures/dwarf/icon-medium.png) |
+| Image                                |
+| ------------------------------------ |
+| ![](assets/creatures/dwarf/icon.png) |
 
 ### Walk In Place
 
@@ -1278,9 +1278,9 @@
 | Special     | Shoots twice |
 | Cost        | 250 gold     |
 
-| Medium Image                              |
-| ----------------------------------------- |
-| ![](assets/creatures/elf/icon-medium.png) |
+| Image                              |
+| ---------------------------------- |
+| ![](assets/creatures/elf/icon.png) |
 
 ### Walk In Place
 
@@ -1383,9 +1383,9 @@
 | Special     | None     |
 | Cost        | 350 gold |
 
-| Medium Image                                |
-| ------------------------------------------- |
-| ![](assets/creatures/druid/icon-medium.png) |
+| Image                                |
+| ------------------------------------ |
+| ![](assets/creatures/druid/icon.png) |
 
 ### Walk In Place
 
@@ -1488,9 +1488,9 @@
 | Special     | 20% chance to blind (for 3 turns) |
 | Cost        | 500 gold                          |
 
-| Medium Image                                  |
-| --------------------------------------------- |
-| ![](assets/creatures/unicorn/icon-medium.png) |
+| Image                                  |
+| -------------------------------------- |
+| ![](assets/creatures/unicorn/icon.png) |
 
 ### Walk In Place
 
@@ -1575,9 +1575,9 @@
 | Special     | Flying<br/>Breath attack |
 | Cost        | 1500 gold + 1 mercury    |
 
-| Medium Image                                  |
-| --------------------------------------------- |
-| ![](assets/creatures/phoenix/icon-medium.png) |
+| Image                                  |
+| -------------------------------------- |
+| ![](assets/creatures/phoenix/icon.png) |
 
 ### Map Object
 
@@ -1651,9 +1651,9 @@
 | Special     | None     |
 | Cost        | 60 gold  |
 
-| Medium Image                                  |
-| --------------------------------------------- |
-| ![](assets/creatures/centaur/icon-medium.png) |
+| Image                                  |
+| -------------------------------------- |
+| ![](assets/creatures/centaur/icon.png) |
 
 ### Walk In Place
 
@@ -1756,9 +1756,9 @@
 | Special     | Flying    |
 | Cost        | 200 gold  |
 
-| Medium Image                                   |
-| ---------------------------------------------- |
-| ![](assets/creatures/gargoyle/icon-medium.png) |
+| Image                                   |
+| --------------------------------------- |
+| ![](assets/creatures/gargoyle/icon.png) |
 
 ### Map Object
 
@@ -1831,9 +1831,9 @@
 | Special     | Flying<br/>Always retaliates |
 | Cost        | 300 gold                     |
 
-| Medium Image                                  |
-| --------------------------------------------- |
-| ![](assets/creatures/griffin/icon-medium.png) |
+| Image                                  |
+| -------------------------------------- |
+| ![](assets/creatures/griffin/icon.png) |
 
 ### Map Object
 
@@ -1906,9 +1906,9 @@
 | Special     | None      |
 | Cost        | 400 gold  |
 
-| Medium Image                                   |
-| ---------------------------------------------- |
-| ![](assets/creatures/minotaur/icon-medium.png) |
+| Image                                   |
+| --------------------------------------- |
+| ![](assets/creatures/minotaur/icon.png) |
 
 ### Walk In Place
 
@@ -1993,9 +1993,9 @@
 | Special     | Attacks all adjacent enemies<br/>No retaliation |
 | Cost        | 800 gold                                        |
 
-| Medium Image                                |
-| ------------------------------------------- |
-| ![](assets/creatures/hydra/icon-medium.png) |
+| Image                                |
+| ------------------------------------ |
+| ![](assets/creatures/hydra/icon.png) |
 
 ### Walk In Place
 
@@ -2079,9 +2079,9 @@
 | Special     | Flying<br/>Immune to magic<br/>Breath attack |
 | Cost        | 3000 gold + 1 sulfur                         |
 
-| Medium Image                                 |
-| -------------------------------------------- |
-| ![](assets/creatures/dragon/icon-medium.png) |
+| Image                                 |
+| ------------------------------------- |
+| ![](assets/creatures/dragon/icon.png) |
 
 ### Map Object
 
@@ -2155,9 +2155,9 @@
 | Special     | No retaliation |
 | Cost        | 50 gold        |
 
-| Medium Image                                |
-| ------------------------------------------- |
-| ![](assets/creatures/rogue/icon-medium.png) |
+| Image                                |
+| ------------------------------------ |
+| ![](assets/creatures/rogue/icon.png) |
 
 ### Walk In Place
 
@@ -2242,9 +2242,9 @@
 | Special     | None     |
 | Cost        | 200 gold |
 
-| Medium Image                                |
-| ------------------------------------------- |
-| ![](assets/creatures/nomad/icon-medium.png) |
+| Image                                |
+| ------------------------------------ |
+| ![](assets/creatures/nomad/icon.png) |
 
 ### Walk In Place
 
@@ -2329,9 +2329,9 @@
 | Special     | Undead<br/>Killed units become ghosts |
 | Cost        | N/A                                   |
 
-| Medium Image                                |
-| ------------------------------------------- |
-| ![](assets/creatures/ghost/icon-medium.png) |
+| Image                                |
+| ------------------------------------ |
+| ![](assets/creatures/ghost/icon.png) |
 
 ### Map Object
 
@@ -2405,9 +2405,9 @@
 | Special     | Flying<br/>20% chance to halve enemy troop |
 | Cost        | 650 gold + 1 gems                          |
 
-| Medium Image                                |
-| ------------------------------------------- |
-| ![](assets/creatures/genie/icon-medium.png) |
+| Image                                |
+| ------------------------------------ |
+| ![](assets/creatures/genie/icon.png) |
 
 ### Map Object
 
