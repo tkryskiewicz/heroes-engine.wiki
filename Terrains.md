@@ -315,7 +315,7 @@ Other transitions use grass terrain assets.
 
 ### Obstacles
 
-Uses grass terrain obstacles???
+Uses grass terrain obstacles.
 
 ### Editor
 
