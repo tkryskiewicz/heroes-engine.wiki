@@ -353,9 +353,117 @@
 
 ## Mountain
 
+| Field | Value    |
+| ----- | -------- |
+| Name  | Mountain |
+
+| Town Locator                                | Castle Locator                                |
+| ------------------------------------------- | --------------------------------------------- |
+| ![](assets/towns/mountain/town-locator.jpg) | ![](assets/towns/mountain/castle-locator.jpg) |
+
+| -   | Image                                           |
+| --- | ----------------------------------------------- |
+| -   | ![](assets/towns/mountain/troop-background.jpg) |
+
+### Structures
+
+| -   | Background                                |
+| --- | ----------------------------------------- |
+| -   | ![](assets/towns/mountain/background.jpg) |
+
+#### Castle
+
+| Icon                                                  | Placeholder                                                  | Image                                                  |
+| ----------------------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------ |
+| ![](assets/towns/mountain/structures/castle/icon.jpg) | ![](assets/towns/mountain/structures/castle/placeholder.png) | ![](assets/towns/mountain/structures/castle/image.png) |
+
+#### Cave
+
+| Field    | Value    |
+| -------- | -------- |
+| Name     | Cave     |
+| Cost     | 500 Gold |
+| Creature | Centaur  |
+| Growth   | 8        |
+
+| Icon                                                | Image                                                |
+| --------------------------------------------------- | ---------------------------------------------------- |
+| ![](assets/towns/mountain/structures/cave/icon.jpg) | ![](assets/towns/mountain/structures/cave/image.png) |
+
+#### Crypt
+
+| Field    | Value              |
+| -------- | ------------------ |
+| Name     | Crypt              |
+| Cost     | 10 Ore + 1000 Gold |
+| Creature | Gargoyle           |
+| Growth   | 6                  |
+
+| Icon                                                 | Image                                                 |
+| ---------------------------------------------------- | ----------------------------------------------------- |
+| ![](assets/towns/mountain/structures/crypt/icon.jpg) | ![](assets/towns/mountain/structures/crypt/image.png) |
+
+#### Nest
+
+| Field    | Value     |
+| -------- | --------- |
+| Name     | Nest      |
+| Cost     | 2000 Gold |
+| Creature | Griffin   |
+| Growth   | 4         |
+
+| Icon                                                | Image                                                |
+| --------------------------------------------------- | ---------------------------------------------------- |
+| ![](assets/towns/mountain/structures/nest/icon.jpg) | ![](assets/towns/mountain/structures/nest/image.png) |
+
+#### Maze
+
+| Field    | Value               |
+| -------- | ------------------- |
+| Name     | Maze                |
+| Cost     | 10 Gems + 3000 Gold |
+| Creature | Minotaur            |
+| Growth   | 3                   |
+
+| Icon                                                | Image                                                |
+| --------------------------------------------------- | ---------------------------------------------------- |
+| ![](assets/towns/mountain/structures/maze/icon.jpg) | ![](assets/towns/mountain/structures/maze/image.png) |
+
+#### Swamp
+
+| Field    | Value                 |
+| -------- | --------------------- |
+| Name     | Swamp                 |
+| Cost     | 10 Sulfur + 4000 Gold |
+| Creature | Hydra                 |
+| Growth   | 2                     |
+
+| Icon                                                 | Image                                                 |
+| ---------------------------------------------------- | ----------------------------------------------------- |
+| ![](assets/towns/mountain/structures/swamp/icon.jpg) | ![](assets/towns/mountain/structures/swamp/image.png) |
+
+#### Black Tower
+
+| Field    | Value                           |
+| -------- | ------------------------------- |
+| Name     | Black Tower                     |
+| Cost     | 30 Ore + 20 Sulfur + 15000 Gold |
+| Creature | Dragon                          |
+| Growth   | 1                               |
+
+| Icon                                                       | Image                                                       |
+| ---------------------------------------------------------- | ----------------------------------------------------------- |
+| ![](assets/towns/mountain/structures/black-tower/icon.jpg) | ![](assets/towns/mountain/structures/black-tower/image.png) |
+
+### Kingdom Overview
+
+| Town Icon                                         | Castle Icon                                         |
+| ------------------------------------------------- | --------------------------------------------------- |
+| ![](assets/towns/mountain/town-overview-icon.png) | ![](assets/towns/mountain/castle-overview-icon.png) |
+
 ### Map Object
 
-|        | Image                                                  | Small Image                                            |
-| ------ | ------------------------------------------------------ | ------------------------------------------------------ |
-| Town   | ![](assets/towns/mountains/mapObject/town/large.png)   | ![](assets/towns/mountains/mapObject/town/small.png)   |
-| Castle | ![](assets/towns/mountains/mapObject/castle/large.png) | ![](assets/towns/mountains/mapObject/castle/small.png) |
+|        | Image                                                 | Small Image                                           |
+| ------ | ----------------------------------------------------- | ----------------------------------------------------- |
+| Town   | ![](assets/towns/mountain/mapObject/town/large.png)   | ![](assets/towns/mountain/mapObject/town/small.png)   |
+| Castle | ![](assets/towns/mountain/mapObject/castle/large.png) | ![](assets/towns/mountain/mapObject/castle/small.png) |
