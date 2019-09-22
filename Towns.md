@@ -236,6 +236,114 @@
 
 ## Forest
 
+| Field | Value  |
+| ----- | ------ |
+| Name  | Forest |
+
+| Town Locator                              | Castle Locator                              |
+| ----------------------------------------- | ------------------------------------------- |
+| ![](assets/towns/forest/town-locator.jpg) | ![](assets/towns/forest/castle-locator.jpg) |
+
+| -   | Image                                         |
+| --- | --------------------------------------------- |
+| -   | ![](assets/towns/forest/troop-background.jpg) |
+
+### Structures
+
+| -   | Background                              |
+| --- | --------------------------------------- |
+| -   | ![](assets/towns/forest/background.jpg) |
+
+#### Castle
+
+| Icon                                                | Placeholder                                                | Image                                                |
+| --------------------------------------------------- | ---------------------------------------------------------- | ---------------------------------------------------- |
+| ![](assets/towns/forest/structures/castle/icon.jpg) | ![](assets/towns/forest/structures/castle/placeholder.png) | ![](assets/towns/forest/structures/castle/image.png) |
+
+#### Treehouse
+
+| Field    | Value             |
+| -------- | ----------------- |
+| Name     | Treehouse         |
+| Cost     | 5 Wood + 500 Gold |
+| Creature | Sprite            |
+| Growth   | 8                 |
+
+| Icon                                                   | Image                                                   |
+| ------------------------------------------------------ | ------------------------------------------------------- |
+| ![](assets/towns/forest/structures/treehouse/icon.jpg) | ![](assets/towns/forest/structures/treehouse/image.png) |
+
+#### Cottage
+
+| Field    | Value              |
+| -------- | ------------------ |
+| Name     | Cottage            |
+| Cost     | 5 Wood + 1000 Gold |
+| Creature | Dwarf              |
+| Growth   | 6                  |
+
+| Icon                                                 | Image                                                 |
+| ---------------------------------------------------- | ----------------------------------------------------- |
+| ![](assets/towns/forest/structures/cottage/icon.jpg) | ![](assets/towns/forest/structures/cottage/image.png) |
+
+#### Archery Range
+
+| Field    | Value         |
+| -------- | ------------- |
+| Name     | Archery Range |
+| Cost     | 1500 Gold     |
+| Creature | Elf           |
+| Growth   | 4             |
+
+| Icon                                                       | Image                                                       |
+| ---------------------------------------------------------- | ----------------------------------------------------------- |
+| ![](assets/towns/forest/structures/archery-range/icon.jpg) | ![](assets/towns/forest/structures/archery-range/image.png) |
+
+#### Stonehenge
+
+| Field    | Value                           |
+| -------- | ------------------------------- |
+| Name     | Stonehenge                      |
+| Cost     | 10 Mercury + 10 Ore + 2500 Gold |
+| Creature | Druid                           |
+| Growth   | 3                               |
+
+| Icon                                                    | Image                                                    |
+| ------------------------------------------------------- | -------------------------------------------------------- |
+| ![](assets/towns/forest/structures/stonehenge/icon.jpg) | ![](assets/towns/forest/structures/stonehenge/image.png) |
+
+#### Fenced Meadow
+
+| Field    | Value                         |
+| -------- | ----------------------------- |
+| Name     | Fenced Meadow                 |
+| Cost     | 10 Wood + 10 Gems + 3000 Gold |
+| Creature | Unicorn                       |
+| Growth   | 2                             |
+
+| Icon                                                       | Image                                                       |
+| ---------------------------------------------------------- | ----------------------------------------------------------- |
+| ![](assets/towns/forest/structures/fenced-meadow/icon.jpg) | ![](assets/towns/forest/structures/fenced-meadow/image.png) |
+
+#### Red Tower
+
+| Field    | Value                            |
+| -------- | -------------------------------- |
+| Name     | Red Tower                        |
+| Cost     | 20 Mercury + 30 Ore + 10000 Gold |
+| Creature | Phoenix                          |
+| Growth   | 1                                |
+
+| Icon                                                   | Image                                                   |
+| ------------------------------------------------------ | ------------------------------------------------------- |
+| ![](assets/towns/forest/structures/red-tower/icon.jpg) | ![](assets/towns/forest/structures/red-tower/image.png) |
+
+### Kingdom Overview
+
+| Town Icon                                       | Castle Icon                                       |
+| ----------------------------------------------- | ------------------------------------------------- |
+| ![](assets/towns/forest/town-overview-icon.png) | ![](assets/towns/forest/castle-overview-icon.png) |
+
 ### Map Object
 
 |        | Image                                               | Small Image                                         |
