@@ -119,6 +119,114 @@
 
 ## Plains
 
+| Field | Value  |
+| ----- | ------ |
+| Name  | Plains |
+
+| Town Locator                              | Castle Locator                              |
+| ----------------------------------------- | ------------------------------------------- |
+| ![](assets/towns/plains/town-locator.jpg) | ![](assets/towns/plains/castle-locator.jpg) |
+
+| -   | Image                                         |
+| --- | --------------------------------------------- |
+| -   | ![](assets/towns/plains/troop-background.jpg) |
+
+### Structures
+
+| -   | Background                              |
+| --- | --------------------------------------- |
+| -   | ![](assets/towns/plains/background.jpg) |
+
+#### Castle
+
+| Icon                                                | Placeholder                                                | Image                                                |
+| --------------------------------------------------- | ---------------------------------------------------------- | ---------------------------------------------------- |
+| ![](assets/towns/plains/structures/castle/icon.jpg) | ![](assets/towns/plains/structures/castle/placeholder.png) | ![](assets/towns/plains/structures/castle/image.png) |
+
+#### Hut
+
+| Field    | Value    |
+| -------- | -------- |
+| Name     | Hut      |
+| Cost     | 300 Gold |
+| Creature | Goblin   |
+| Growth   | 10       |
+
+| Icon                                             | Image                                             |
+| ------------------------------------------------ | ------------------------------------------------- |
+| ![](assets/towns/plains/structures/hut/icon.jpg) | ![](assets/towns/plains/structures/hut/image.png) |
+
+#### Stick Hut
+
+| Field    | Value             |
+| -------- | ----------------- |
+| Name     | Stick Hut         |
+| Cost     | 5 Wood + 800 Gold |
+| Creature | Orc               |
+| Growth   | 8                 |
+
+| Icon                                                   | Image                                                   |
+| ------------------------------------------------------ | ------------------------------------------------------- |
+| ![](assets/towns/plains/structures/stick-hut/icon.jpg) | ![](assets/towns/plains/structures/stick-hut/image.png) |
+
+#### Den
+
+| Field    | Value     |
+| -------- | --------- |
+| Name     | Den       |
+| Cost     | 1000 Gold |
+| Creature | Wolf      |
+| Growth   | 5         |
+
+| Icon                                             | Image                                             |
+| ------------------------------------------------ | ------------------------------------------------- |
+| ![](assets/towns/plains/structures/den/icon.jpg) | ![](assets/towns/plains/structures/den/image.png) |
+
+#### Adobe
+
+| Field    | Value                        |
+| -------- | ---------------------------- |
+| Name     | Adobe                        |
+| Cost     | 10 Ore + 10 Wood + 2000 Gold |
+| Creature | Ogre                         |
+| Growth   | 4                            |
+
+| Icon                                               | Image                                               |
+| -------------------------------------------------- | --------------------------------------------------- |
+| ![](assets/towns/plains/structures/adobe/icon.jpg) | ![](assets/towns/plains/structures/adobe/image.png) |
+
+#### Bridge
+
+| Field    | Value              |
+| -------- | ------------------ |
+| Name     | Bridge             |
+| Cost     | 20 Ore + 3000 Gold |
+| Creature | Troll              |
+| Growth   | 3                  |
+
+| Icon                                                | Image                                                |
+| --------------------------------------------------- | ---------------------------------------------------- |
+| ![](assets/towns/plains/structures/bridge/icon.jpg) | ![](assets/towns/plains/structures/bridge/image.png) |
+
+#### Pyramid
+
+| Field    | Value                           |
+| -------- | ------------------------------- |
+| Name     | Pyramid                         |
+| Cost     | 20 Ore + 20 Crystal + 6000 Gold |
+| Creature | Cyclops                         |
+| Growth   | 2                               |
+
+| Icon                                                 | Image                                                 |
+| ---------------------------------------------------- | ----------------------------------------------------- |
+| ![](assets/towns/plains/structures/pyramid/icon.jpg) | ![](assets/towns/plains/structures/pyramid/image.png) |
+
+### Kingdom Overview
+
+| Town Icon                                       | Castle Icon                                       |
+| ----------------------------------------------- | ------------------------------------------------- |
+| ![](assets/towns/plains/town-overview-icon.png) | ![](assets/towns/plains/castle-overview-icon.png) |
+
 ### Map Object
 
 |        | Image                                               | Small Image                                         |
