@@ -40,36 +40,6 @@
 | True Compass of Mobility         | ![](assets/artifacts/true-compass-of-mobility/mapObject/large.png)         | ![](assets/artifacts/true-compass-of-mobility/mapObject/small.png)         |
 | Sailor's Astrolabe of Mobility   | ![](assets/artifacts/sailors-astrolabe-of-mobility/mapObject/large.png)    | ![](assets/artifacts/sailors-astrolabe-of-mobility/mapObject/small.png)    |
 
-## Towns
-
-### Farm
-
-|        | Image                                             | Small Image                                       |
-| ------ | ------------------------------------------------- | ------------------------------------------------- |
-| Town   | ![](assets/towns/farm/mapObject/town/large.png)   | ![](assets/towns/farm/mapObject/town/small.png)   |
-| Castle | ![](assets/towns/farm/mapObject/castle/large.png) | ![](assets/towns/farm/mapObject/castle/small.png) |
-
-### Plains
-
-|        | Image                                               | Small Image                                         |
-| ------ | --------------------------------------------------- | --------------------------------------------------- |
-| Town   | ![](assets/towns/plains/mapObject/town/large.png)   | ![](assets/towns/plains/mapObject/town/small.png)   |
-| Castle | ![](assets/towns/plains/mapObject/castle/large.png) | ![](assets/towns/plains/mapObject/castle/small.png) |
-
-### Forest
-
-|        | Image                                               | Small Image                                         |
-| ------ | --------------------------------------------------- | --------------------------------------------------- |
-| Town   | ![](assets/towns/forest/mapObject/town/large.png)   | ![](assets/towns/forest/mapObject/town/small.png)   |
-| Castle | ![](assets/towns/forest/mapObject/castle/large.png) | ![](assets/towns/forest/mapObject/castle/small.png) |
-
-### Mountain
-
-|        | Image                                                  | Small Image                                            |
-| ------ | ------------------------------------------------------ | ------------------------------------------------------ |
-| Town   | ![](assets/towns/mountains/mapObject/town/large.png)   | ![](assets/towns/mountains/mapObject/town/small.png)   |
-| Castle | ![](assets/towns/mountains/mapObject/castle/large.png) | ![](assets/towns/mountains/mapObject/castle/small.png) |
-
 ## Mines
 
 ### Generic
