@@ -1,5 +1,74 @@
 # Towns
 
+## Common
+
+### Structures
+
+#### Mage Guild
+
+| Field        | Value                                                                      |
+| ------------ | -------------------------------------------------------------------------- |
+| Name         | Mage Guild                                                                 |
+| Level 1 Cost | 5 Wood + 5 Ore + 2000 Gold                                                 |
+| Level 2 Cost | 5 Wood + 5 Ore + 4 Crystal + 4 Sulfur + 4 Gems + 4 Mercury + 2000 Gold     |
+| Level 3 Cost | 5 Wood + 5 Ore + 6 Crystal + 6 Sulfur + 6 Gems + 6 Mercury + 2000 Gold     |
+| Level 4 Cost | 5 Wood + 5 Ore + 10 Crystal + 10 Sulfur + 10 Gems + 10 Mercury + 2000 Gold |
+
+| Icon                                                    |
+| ------------------------------------------------------- |
+| ![](assets/towns/common/structures/mage-guild/icon.jpg) |
+
+| Level | Image                                                                                                                     |
+| ----- | ------------------------------------------------------------------------------------------------------------------------- |
+| 1     | ![](assets/towns/common/structures/mage-guild/level-1.png) ![](assets/towns/common/structures/mage-guild/level-1-top.png) |
+| 2     | ![](assets/towns/common/structures/mage-guild/level-2.png) ![](assets/towns/common/structures/mage-guild/level-2-top.png) |
+| 3     | ![](assets/towns/common/structures/mage-guild/level-3.png) ![](assets/towns/common/structures/mage-guild/level-3-top.png) |
+| 4     | ![](assets/towns/common/structures/mage-guild/level-4.png) ![](assets/towns/common/structures/mage-guild/level-4-top.png) |
+
+#### Thieves' Guild
+
+| Field | Value             |
+| ----- | ----------------- |
+| Name  | Thieves' Guild    |
+| Cost  | 5 Wood + 750 Gold |
+
+| Icon                                                       | Image                                                       |
+| ---------------------------------------------------------- | ----------------------------------------------------------- |
+| ![](assets/towns/common/structures/thieves-guild/icon.jpg) | ![](assets/towns/common/structures/thieves-guild/image.png) |
+
+#### Tavern
+
+| Field | Value             |
+| ----- | ----------------- |
+| Name  | Tavern            |
+| Cost  | 5 Wood + 500 Gold |
+
+| Icon                                                | Image                                                |
+| --------------------------------------------------- | ---------------------------------------------------- |
+| ![](assets/towns/common/structures/tavern/icon.jpg) | ![](assets/towns/common/structures/tavern/image.png) |
+
+#### Shipyard
+
+| Field | Value               |
+| ----- | ------------------- |
+| Name  | Shipyard            |
+| Cost  | 20 Wood + 2000 Gold |
+
+| Icon                                                  | Image                                                  |
+| ----------------------------------------------------- | ------------------------------------------------------ |
+| ![](assets/towns/common/structures/shipyard/icon.jpg) | ![](assets/towns/common/structures/shipyard/image.png) |
+
+#### Well
+
+| Field | Value    |
+| ----- | -------- |
+| Name  | Well     |
+| Cost  | 500 Gold |
+
+| Icon                                              | Image                                              |
+| ------------------------------------------------- | -------------------------------------------------- |
+| ![](assets/towns/common/structures/well/icon.jpg) | ![](assets/towns/common/structures/well/image.png) |
+
 ## Farm
 
 | Field | Value |
@@ -10,15 +79,15 @@
 | --------------------------------------- | ----------------------------------------- |
 | ![](assets/towns/farm/town-locator.jpg) | ![](assets/towns/farm/castle-locator.jpg) |
 
-| -   | Image                                       |
-| --- | ------------------------------------------- |
-| -   | ![](assets/towns/farm/troop-background.jpg) |
+| Image                                       |
+| ------------------------------------------- |
+| ![](assets/towns/farm/troop-background.jpg) |
 
 ### Structures
 
-| -   | Background                            |
-| --- | ------------------------------------- |
-| -   | ![](assets/towns/farm/background.jpg) |
+| Background                            |
+| ------------------------------------- |
+| ![](assets/towns/farm/background.jpg) |
 
 #### Castle
 
@@ -127,15 +196,15 @@
 | ----------------------------------------- | ------------------------------------------- |
 | ![](assets/towns/plains/town-locator.jpg) | ![](assets/towns/plains/castle-locator.jpg) |
 
-| -   | Image                                         |
-| --- | --------------------------------------------- |
-| -   | ![](assets/towns/plains/troop-background.jpg) |
+| Image                                         |
+| --------------------------------------------- |
+| ![](assets/towns/plains/troop-background.jpg) |
 
 ### Structures
 
-| -   | Background                              |
-| --- | --------------------------------------- |
-| -   | ![](assets/towns/plains/background.jpg) |
+| Background                              |
+| --------------------------------------- |
+| ![](assets/towns/plains/background.jpg) |
 
 #### Castle
 
@@ -244,15 +313,15 @@
 | ----------------------------------------- | ------------------------------------------- |
 | ![](assets/towns/forest/town-locator.jpg) | ![](assets/towns/forest/castle-locator.jpg) |
 
-| -   | Image                                         |
-| --- | --------------------------------------------- |
-| -   | ![](assets/towns/forest/troop-background.jpg) |
+| Image                                         |
+| --------------------------------------------- |
+| ![](assets/towns/forest/troop-background.jpg) |
 
 ### Structures
 
-| -   | Background                              |
-| --- | --------------------------------------- |
-| -   | ![](assets/towns/forest/background.jpg) |
+| Background                              |
+| --------------------------------------- |
+| ![](assets/towns/forest/background.jpg) |
 
 #### Castle
 
@@ -361,15 +430,15 @@
 | ------------------------------------------- | --------------------------------------------- |
 | ![](assets/towns/mountain/town-locator.jpg) | ![](assets/towns/mountain/castle-locator.jpg) |
 
-| -   | Image                                           |
-| --- | ----------------------------------------------- |
-| -   | ![](assets/towns/mountain/troop-background.jpg) |
+| Image                                           |
+| ----------------------------------------------- |
+| ![](assets/towns/mountain/troop-background.jpg) |
 
 ### Structures
 
-| -   | Background                                |
-| --- | ----------------------------------------- |
-| -   | ![](assets/towns/mountain/background.jpg) |
+| Background                                |
+| ----------------------------------------- |
+| ![](assets/towns/mountain/background.jpg) |
 
 #### Castle
 
